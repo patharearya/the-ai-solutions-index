@@ -196,7 +196,7 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **What settled it:** Reading the study's results tables, not its summary. On sorting dangerous passes from safe ones, the main job, the AI and the simple rule both scored 0.734. The 74% covered a subgroup of about 42 passes. The fact checker found the same thing separately.
 
-**Fix:** The story now gives the tie and the small number. Arya approved the label "Not working yet." One paper we couldn't open could still change it: https://doi.org/10.1016/j.actaastro.2026.08.013
+**Fix:** The story now gives the tie and the small number. Arya approved the label "Not working yet." One more paper is behind a paywall, so Arya decided not to use it. The label is final.
 
 **Watch for:** A study's summary picks its best number. Find the table row for the main job before rating.
 
@@ -224,9 +224,11 @@ Arya decided on 2026-12-29 that all 271 problems get a full story before the sit
 The first full batch with the rating step (P239, P261, P065) is finished, and its labels and data fixes are in the workbook. Next is another batch of three:
 
 1. When Arya says go, run a batch of three with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
-2. P108 is pending. If Arya saves the UiTM paper (https://ir.uitm.edu.my/id/eprint/149263/) in the research folder, read it and rate P108 again. This doesn't hold up the batches. P065 is the same: it waits on https://doi.org/10.1016/j.actaastro.2026.08.013, which Arya can't open either.
+2. P108 is pending. If Arya saves the UiTM paper (https://ir.uitm.edu.my/id/eprint/149263/) in the research folder, read it and rate P108 again. This doesn't hold up the batches.
 
 The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.
+
+New in the next batch: blocked pages may be read in Arya's Chrome, and each story gets a record of how its sources were read. Both rules are in `../problem-site-handoff/docs/source-rules.md`. The Chrome route hasn't been tried yet, so test it on one page before starting the writers.
 
 **Read first:**
 

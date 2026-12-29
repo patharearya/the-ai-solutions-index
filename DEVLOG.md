@@ -150,21 +150,18 @@ A separate reviewer (the Impeccable finish reviewer) worked from screenshots of 
 
 Not a defect. All 271 problem pages, the design review fixes and `DESIGN.md` are on GitHub (`745f797`). Arya tried the site on a phone after the review fixes, including the new field names, and it looks good. Only P106 has a story.
 
-## Next: the launch stories
+## Next: a story for every problem
 
-Not started. Arya wants to begin these in a new session. The launch fields have 24 problems, and none has a story:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. P106 is written, so 270 are left. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
-- **Chips & quantum (3):** P132, P133, P178
-- **Government (9):** P058, P059, P060, P061, P062, P063, P064, P275, P276
-- **Consumer & media (12):** P117, P118, P119, P144, P155, P156, P157, P182, P193, P194, P195, P243
-
-**Start here:** read the sources for the three Chips & quantum problems, suggest which one to write first and its main idea, and wait for Arya's OK before writing. This was suggested on 2026-12-29 but not agreed yet. Finish one story and get it approved before starting more.
+- **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
+- **January 6 to 7, 2027:** the launch target.
 
 **Read first:**
 
 - `posts/P106.md`: the approved example, about 1,150 words, built around one idea
 - `../problem-site-handoff/docs/blog-template.md` and `source-rules.md`
-- The problem's entry in `website-data/problems.json`. Never change that file.
+- The problem's entry in `website-data/problems.json`. Never edit that file by hand.
 
 **For each story:**
 
@@ -173,8 +170,6 @@ Not started. Arya wants to begin these in a new session. The launch fields have 
 3. Run `python tools/check_posts.py posts --links`. It checks length, sections, startups and numbers. It can't tell whether a story is true.
 4. Run `npm run build` and look for "Complete!". The page, its "Read the story" button and its smaller sources list update on their own.
 5. Show Arya the page with `npm run dev -- --port 4391`.
-
-**Using several agents:** Arya asked about this. The suggestion was to try two or three stories first and check the quality, because each one still needs a careful review. Not decided.
 
 **Also open:**
 

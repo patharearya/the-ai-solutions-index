@@ -170,7 +170,11 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **What settled it:** Reading the reasons given for all 72 "Needs improvement" labels.
 
-**Fix:** `RATING.md` is a draft checklist. It will be tested on a few problems before any label changes. Arya wants all 271 rated again with it.
+**Fix:** `RATING.md` is a written checklist, tested twice by pairs of raters who couldn't see our labels or each other's answers. They gave the same label on 10 of 10 problems, then on 9 of 10 with a revised version. Agreement isn't proof of being right, because all the raters were the same AI model.
+
+**What the tests showed:** Three of six problems picked at random got a new label from both raters, so Arya's plan to rate all 271 again is worth doing. Each problem is now rated before its story is written. The first draft's rules also forced labels the raters thought were wrong, even when both agreed, so ask raters what was unclear as well as what they answered.
+
+**Still open:** No label has changed yet. The last four small fixes haven't been tested. P248 is waiting on a New York Thruway report that wouldn't open for our tools.
 
 ## Next: a story for every problem
 
@@ -179,13 +183,24 @@ Arya decided on 2026-12-29 that all 271 problems get a full story before the sit
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
 
+**Start here in the next session:** No batch is running. Batches need Arya's go.
+
+1. Settle the labels for the 16 problems used in the checklist tests: `../problem-site-handoff/ratings/test-results.md`. Six were rated only with the first draft of `RATING.md`, so recheck those from the evidence already collected. Arya approves every label change.
+2. P248 waits for the New York Thruway report, which Arya will try to save as a PDF.
+3. Fix the data mistakes listed in that same file, once Arya's edits are done.
+4. Run the next batch with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
+
+The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.
+
 **Read first:**
 
+- `../problem-site-handoff/docs/batch-process.md`, `writer-brief.md` and `rater-brief.md`
+- `RATING.md`: how "Is it working?" is decided
 - `posts/P106.md`: the approved example, about 1,150 words, built around one idea
 - `../problem-site-handoff/docs/blog-template.md` and `source-rules.md`
 - The problem's entry in `website-data/problems.json`. Never edit that file by hand.
 
-**For each story:**
+**For each story, if one is written on its own:**
 
 1. Open and read every source it uses. Look for the sample size and the study's own warnings. P106 had a date we couldn't support and a study that was weaker than it sounded.
 2. Write `posts/<id>.md` with the same fields at the top as P106. Put sources that aren't in `problems.json` under `sources`.

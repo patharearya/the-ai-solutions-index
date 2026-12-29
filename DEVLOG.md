@@ -73,3 +73,46 @@ The entries dated 2026-12-28 were written on 2026-12-29 from the saved session t
 **What settled it:** `gh auth status` showed `AryaPathare` as the active account, and the private repo belongs to `patharearya`. Pushing with the `patharearya` login worked.
 
 **Fix:** `gh auth switch --user patharearya`. GitHub says "not found" for a private repo the account cannot see, so check the account before the address.
+
+## 2026-12-29: the Ford story had a date we could not support
+
+**What broke:** P106 said Ford stopped building the F-150 "on May 21, 2026", and that the stop could leave it "more than 2,500" trucks behind. The two articles it linked to would not open for a script, so neither claim could be rechecked there.
+
+**First diagnosis:** None. It came up while rereading sources for the longer version.
+
+**What settled it:** Reading other reports. They disagree on the day: CBT News says Wednesday evening (May 20), Marklines says May 21, and Carscoops says Thursday evening (May 21). Carscoops says "up to 2,500" trucks.
+
+**Fix:** The post says "In May 2026" and "up to 2,500 trucks", and links to the Carscoops article, which was read in full.
+
+## 2026-12-29: a key study was weaker than P106 made it sound
+
+**What broke:** P106 used the "3.3 times more downtime" figure from the $119.1 billion government study without saying how small the study was.
+
+**First diagnosis:** None. The short notes in `problems.json` do not mention it.
+
+**What settled it:** Reading the study itself. It got 85 responses, some of which were dropped, and its authors call comparisons like this one anecdotal.
+
+**Fix:** "Is it working?" now says so. For later posts, read the source itself and look for its sample size and its own warnings.
+
+## 2026-12-29: what changed and what was decided
+
+Not a defect. This is where the project stands at commit `191d4a3`.
+
+- **P106** was rewritten, from 590 to about 1,150 words, around one idea: a breakdown is easy to see, but a prevented one is not.
+- **Post length** is now about 1,000 to 1,500 words. `tools/check_posts.py` enforces it.
+- **Pages without a post** have an approved layout: eight labeled facts, key findings, funding, more problems, sources. No "Last checked" date. P006 is the example.
+- **Quick look** on every page shows the problem, how AI is used, who's on it and whether it's working. Without a post, "The problem" is `rootCause`.
+- **Sources** are small, in columns, at the end of the page. Links already under Funding are skipped, and a post lists only what it cites. Extra sources for a post go in its front matter.
+- **Dealroom** is credited on the About page only. Arya asked them, and they said one mention there is enough.
+
+**Tested on all 271 problems** in a temporary build: every page builds with no missing text, no page is too wide at 390 px, and the tallest Quick look box is 629 px, which fits a 725 px high window. Not tested on a real phone. The full Impeccable finish review has not been run, and there is no `DESIGN.md` yet.
+
+## Next: the other 269 problem pages
+
+Not started. Every problem will then have a page, so the checks for "does this one have a page?" can go:
+
+1. `src/pages/problems/[slug].astro`: `getStaticPaths` builds only problems with a post, plus the `example` list. Build all of them. The "More problems" list links only to problems with a post. Link them all.
+2. `src/pages/fields/[slug].astro`: `ready` decides which titles are links, and `waiting` shows the "Titles without a link" note. Link every title and drop the note.
+3. `src/pages/index.astro` and `src/scripts/home.js`: `ready` decides whether a city card links to its page or says "This page isn't built yet." Link every card. The link says "Read the story", which does not fit a page without a story.
+
+Then check that the build has 271 problem pages and that no link on the site is broken. Preview with `npm run dev -- --port 4391`.

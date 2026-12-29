@@ -23,8 +23,7 @@ function showCard(i) {
   const status = el("p", "card-status"); status.append(dot(p.s), statuses[p.s]);
   card.replaceChildren(status, el("p", "card-title", p.t), el("p", "card-meta", `${listNames(p.w)} · ${fields[p.f].name}`));
   if (pinned >= 0) {
-    if (p.ready) { const a = el("a", "card-link", "Read the story"); a.href = `${base}/problems/${p.slug}/`; card.append(a); }
-    else card.append(el("p", "card-soon", "This page isn't built yet."));
+    const a = el("a", "card-link", p.story ? "Read the story" : "See the problem"); a.href = `${base}/problems/${p.slug}/`; card.append(a);
     const x = el("button", "card-close", "Close"); x.type = "button"; x.onclick = closeProblem; card.append(x);
   }
 }

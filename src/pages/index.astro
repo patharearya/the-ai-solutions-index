@@ -17,7 +17,7 @@ const data = {
   fields: fields.map((f) => ({ name: f.name, slug: f.slug, count: f.problemCount, topics: f.topics.length })),
   problems: problems.map((p) => ({
     t: p.problem, slug: p.slug, topic: p.topic, f: fields.findIndex((f) => f.name === p.field), s: statusOf(p),
-    w: p.startups.map((s) => splitName(s.name).name), ready: posts.includes(p.id),
+    w: p.startups.map((s) => splitName(s.name).name), story: posts.includes(p.id),
   })),
 };
 const [line1, line2] = TAGLINE.replace("'", "’").split(", ");
@@ -187,10 +187,9 @@ const lede = `Explore ${total} real problems in ${fields.length} fields, and the
   #card .card-status { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; font-weight: 600; }
   #card .dot { box-shadow: inset 0 0 0 1px rgb(12 42 38 / 0.35); }
   #card .card-title { margin: 0.5rem 0 0.6rem; font: 450 1.25rem/1.25 var(--serif); text-wrap: pretty; }
-  #card .card-meta, #card .card-soon { font-size: 0.875rem; color: #41605a; }
+  #card .card-meta { font-size: 0.875rem; color: #41605a; }
   .card-link { display: inline-block; margin: 0.9rem 1rem 0 0; padding: 0.55rem 1rem; background: #14532d; color: #fff; border-radius: 0.35rem; font-weight: 600; text-decoration: none; }
   .card-link:hover { background: #0d3b20; }
-  #card .card-soon { margin-top: 0.6rem; }
   .card-close { margin-top: 0.75rem; padding: 0.5rem 0; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
   #card :focus-visible { outline-color: #14532d; }
 

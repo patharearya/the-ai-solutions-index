@@ -8,10 +8,8 @@ export function getStaticPaths() {
   return fields.map((field) => ({ params: { slug: field.slug }, props: { field } }));
 }
 const { field } = Astro.props;
-const posts = Object.keys(import.meta.glob("../../../posts/*.md")).map((f) => f.match(/(P\d+)\.md$/)[1]);
 const byId = Object.fromEntries(problems.map((p) => [p.id, p]));
-const topics = field.topics.map((t) => ({ ...t, problems: t.problems.map((id) => ({ ...byId[id], ready: posts.includes(id) })) }));
-const waiting = topics.some((t) => t.problems.some((p) => !p.ready));
+const topics = field.topics.map((t) => ({ ...t, problems: t.problems.map((id) => byId[id]) }));
 const count = `${field.problemCount} problems in ${topics.length} ${topics.length === 1 ? "topic" : "topics"}`;
 ---
 <Page title={field.name} description={`${field.name}: ${count}, and the US startups using AI to work on them.`}>
@@ -20,11 +18,10 @@ const count = `${field.problemCount} problems in ${topics.length} ${topics.lengt
     <h1>{field.name}</h1>
     <p>{count}</p>
   </Fragment>
-    {waiting && <p class="soon">Titles without a link don’t have a page yet.</p>}
     {topics.map((t) => (
       <section id={t.slug}>
         <h2>{t.name}</h2>
-        <ul>{t.problems.map((p) => <li>{p.ready ? <a href={url(`/problems/${p.slug}/`)}>{p.problem}</a> : p.problem}</li>)}</ul>
+        <ul>{t.problems.map((p) => <li><a href={url(`/problems/${p.slug}/`)}>{p.problem}</a></li>)}</ul>
       </section>
     ))}
   <a slot="foot" href={url("/#fields")}>See all {fields.length} fields</a>
@@ -32,7 +29,6 @@ const count = `${field.problemCount} problems in ${topics.length} ${topics.lengt
 
 <style>
   ul { list-style: none; margin: 0; padding: 0; }
-  .soon { margin: 0 0 1.5rem; font-size: 0.9375rem; color: #34524b; }
   section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 0.5rem clamp(1.5rem, 4vw, 4rem); padding: 1.6rem 0 2rem; background: linear-gradient(90deg, #1f5a4c, #e0a27c 55%, rgb(224 162 124 / 0.45)) top / 100% 2px no-repeat; scroll-margin-top: 1rem; }
   h2 { margin: 0; font-size: 1.75rem; font-weight: 400; line-height: 1.2; text-wrap: balance; color: #1f5a4c; }
   section li { position: relative; max-width: 44rem; padding: 0.3rem 0 0.3rem 1.4rem; }

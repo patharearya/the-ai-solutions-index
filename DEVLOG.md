@@ -119,12 +119,17 @@ Not a defect. This is where the project stands at commit `191d4a3`.
 
 **Tested on all 271 problems** in a temporary build: every page builds with no missing text, no page is too wide at 390 px, and the tallest Quick look box is 629 px, which fits a 725 px high window. Not tested on a real phone. The full Impeccable finish review has not been run, and there is no `DESIGN.md` yet.
 
-## Next: the other 269 problem pages
+## 2026-12-29: all 271 problem pages built and linked
 
-Not started. Every problem will then have a page, so the checks for "does this one have a page?" can go:
+Not a defect. Every problem now has a page, and the "does this one have a page?" checks are gone.
 
-1. `src/pages/problems/[slug].astro`: `getStaticPaths` builds only problems with a post, plus the `example` list. Build all of them. The "More problems" list links only to problems with a post. Link them all.
-2. `src/pages/fields/[slug].astro`: `ready` decides which titles are links, and `waiting` shows the "Titles without a link" note. Link every title and drop the note.
-3. `src/pages/index.astro` and `src/scripts/home.js`: `ready` decides whether a city card links to its page or says "This page isn't built yet." Link every card. The link says "Read the story", which does not fit a page without a story.
+- Field pages and "More problems" link every title. City cards say "Read the story" for a problem with a post and "See the problem" for the rest.
+- **Checked on the full build:** 271 problem pages, 3,090 internal links, none broken. The link checker did fail when one page was removed from a copy. On all 271 pages, at 1288 x 720 and 390 x 800, Quick look stays clear of the Sources line and nothing is too wide.
+- **City cards:** all 271 lead to the right page. That test ran in a hidden browser, which showed the plain version of the home page instead of the 3D city. One card was then tested in the 3D city in a normal browser window.
 
-Then check that the build has 271 problem pages and that no link on the site is broken. Preview with `npm run dev -- --port 4391`.
+## Next
+
+1. "Report a mistake" form link on the About page.
+2. Test on a real phone.
+3. Impeccable finish review and `DESIGN.md`.
+4. Posts for the launch topics: Chips & quantum, Government, Consumer & media.

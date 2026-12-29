@@ -8,10 +8,7 @@ const posts = import.meta.glob("../../../posts/*.md", { eager: true });
 const postFor = (id) => posts[`../../../posts/${id}.md`];
 
 export function getStaticPaths() {
-  // a problem gets a page once its post is in posts/ (Astro runs this alone, so the lookup has to live in here)
-  const written = import.meta.glob("../../../posts/*.md");
-  const example = ["P006"]; // the one page without a post, until its layout is approved
-  return problems.filter((p) => `../../../posts/${p.id}.md` in written || example.includes(p.id)).map((p) => ({ params: { slug: p.slug }, props: { p } }));
+  return problems.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 }
 
 const { p } = Astro.props;
@@ -119,7 +116,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
       <>
         <h2>More problems in {p.topic}</h2>
         <ul class="more">
-          {more.map((m) => <li>{postFor(m.id) ? <a href={url(`/problems/${m.slug}/`)}>{m.problem}</a> : m.problem}</li>)}
+          {more.map((m) => <li><a href={url(`/problems/${m.slug}/`)}>{m.problem}</a></li>)}
         </ul>
       </>
     )}

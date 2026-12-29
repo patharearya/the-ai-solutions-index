@@ -117,24 +117,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
 </Page>
 
 <style>
-  /* one column on phones; on wider screens Quick look sits to the right and stays in view */
-  .grid { display: grid; grid-template-columns: minmax(0, 42rem); justify-content: center; gap: 2rem clamp(2rem, 4vw, 4rem); align-items: start; }
-  :global([data-layout="story"] .head), :global([data-layout="story"] footer) { max-width: 42rem; margin-inline: auto; }
-  :global([data-layout="story"] .head h1) { font-size: clamp(2.2rem, 4.2vw, 3.75rem); line-height: 1.04; }
   .crumbs span { margin-right: 0.3rem; }
-  .quick { border-radius: 0.45rem; overflow: hidden; background: var(--panel); }
-  .quick h2 { margin: 0; padding: 0.8rem 1.25rem; font-size: 1.3rem; font-weight: 400; background: #1f5a4c; color: #f1f4e8; }
-  .quick dl { margin: 0; padding: 1rem 1.25rem 1.15rem; }
-  .quick dt { font-size: 0.9375rem; color: var(--soft); }
-  .quick dd { margin: 0 0 0.8rem; font-weight: 500; }
-  .quick dd:last-child { margin: 0; }
-  .dot { display: inline-block; width: 0.6rem; height: 0.8rem; margin-right: 0.5rem; border-radius: 1px; background: var(--c); box-shadow: 0 0 0 1px rgb(11 41 37 / 0.45); }
-  @media (min-width: 1000px) {
-    :global([data-layout="story"] .head), :global([data-layout="story"] footer), .grid { max-width: 66rem; margin-inline: auto; }
-    .grid { grid-template-columns: minmax(0, 42rem) 19rem; justify-content: space-between; }
-    .story { grid-area: 1 / 1; }
-    .quick { grid-area: 1 / 2; position: sticky; top: 1.5rem; }
-  }
   .prose { font-size: 1.125rem; line-height: 1.7; }
   .prose :global(h2) { margin: 2.25rem 0 0.5rem; font-size: 1.75rem; font-weight: 400; line-height: 1.2; }
   .prose :global(p) { margin: 0 0 1.1rem; }

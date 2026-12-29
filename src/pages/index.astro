@@ -74,11 +74,10 @@ const lede = `Explore ${total} real problems in ${fields.length} fields, and the
 
     <footer>
       <div class="key">
-        <p>Each lit window is one problem. Is the AI working?</p>
+        <p>Each lit window is one problem.</p>
         <ul>{key.map((k) => <li><i class="dot" style={`--c:${k.color}`}></i>{k.name} <span class="n">{k.n}</span></li>)}</ul>
       </div>
       <div class="side">
-        <p class="hint">Scroll for sunrise <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6" /></svg></p>
         <p class="note">For information only, not advice.</p>
       </div>
     </footer>
@@ -216,10 +215,6 @@ const lede = `Explore ${total} real problems in ${fields.length} fields, and the
   footer { position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; padding: 1.25rem clamp(1.25rem, 4.5vw, 4.5rem); font-size: 0.875rem; z-index: 2; pointer-events: none; color: var(--on); }
   footer .n, footer .note { color: var(--on-soft); }
   .side { display: flex; flex-direction: column; align-items: flex-end; gap: 0.35rem; }
-  .hint { display: flex; white-space: nowrap; align-items: center; gap: 0.35rem; font-weight: 500; opacity: clamp(0, 1 - var(--day) * 9, 1); }
-  .hint svg { width: 1.1rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; animation: nudge 2.4s var(--out) infinite; }
-  @keyframes nudge { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(0.3rem); } }
-  .stage:not([data-view="city"]) .hint { display: none; }
   .dawn .dot { box-shadow: 0 0 0 1px rgb(11 41 37 / 0.45); }
   footer p { margin: 0; }
   .key { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; }

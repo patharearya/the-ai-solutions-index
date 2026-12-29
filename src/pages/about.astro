@@ -2,21 +2,30 @@
 import Page from "../layouts/Page.astro";
 import problems from "../../website-data/problems.json";
 import fields from "../../website-data/fields.json";
-import { url } from "../lib/site.js";
+import { STATUSES, STATUS_COLORS, url } from "../lib/site.js";
 const startups = new Map(problems.flatMap((p) => p.startups.map((s) => [s.name, s])));
 const onMap = [...startups.values()].filter((s) => s.foundOnDealroomMap).length;
 const sources = new Set(problems.flatMap((p) => p.sources.map((s) => s.link))).size;
 const maps = new Set(problems.flatMap((p) => p.dealroomMaps.map((m) => m.link))).size;
-const unproven = problems.filter((p) => p.isItWorking === "Not proven yet").length;
+const answers = [3, 1, 0, 2].map((i) => ({ name: STATUSES[i], color: STATUS_COLORS[i], n: problems.filter((p) => p.isItWorking === STATUSES[i]).length })); // same order as the city's key
+const unproven = answers.find((a) => a.name === "Not proven yet").n;
 const num = (n) => n.toLocaleString("en-US");
+const totals = [[problems.length, "problems"], [fields.length, "fields"], [startups.size, "startups"], [sources, "sources"]];
 ---
-<Page title="About" description="What The Problem Index is, how the research was done, and what it can’t tell you.">
+<Page title="About" description="What The Problem Index is, how the research was done, and what it can’t tell you." layout="story">
   <Fragment slot="head">
     <nav class="crumbs" aria-label="Breadcrumb"><a href={url("/#fields")}>Home</a> <span aria-hidden="true">›</span> <span aria-current="page">About</span></nav>
     <h1>About</h1>
     <p>What this site is, and how we did the research.</p>
   </Fragment>
-  <div class="text">
+  <div class="grid">
+  <aside class="quick" aria-label="At a glance">
+    <h2>At a glance</h2>
+    <ul class="totals">{totals.map(([n, what]) => <li><b>{num(n)}</b> {what}</li>)}</ul>
+    <p>Is the AI working?</p>
+    <ul class="answers">{answers.map((a) => <li><i class="dot" style={`--c:${a.color}`}></i>{a.name} <b>{a.n}</b></li>)}</ul>
+  </aside>
+  <div class="story text">
     <h2>What this is</h2>
     <p>The Problem Index is a free website about real problems people face at work and in daily life, and the US startups using AI to work on them. It covers {num(problems.length)} problems in {fields.length} fields and {num(startups.size)} startups. It’s for students and people starting a company.</p>
 
@@ -37,9 +46,18 @@ const num = (n) => n.toLocaleString("en-US");
     <h2 id="report">Report a mistake</h2>
     <p>We’re setting up a form for this. It isn’t ready yet.</p>
   </div>
+  </div>
 </Page>
 <style>
-  .text { max-width: 42rem; }
-  h2 { margin: 2rem 0 0.4rem; font-size: 1.6rem; font-weight: 400; line-height: 1.2; }
-  p { margin: 0 0 0.9rem; line-height: 1.65; }
+  .text h2 { margin: 2rem 0 0.4rem; font-size: 1.6rem; font-weight: 400; line-height: 1.2; }
+  .text h2:first-child { margin-top: 0; }
+  .text p { margin: 0 0 0.9rem; line-height: 1.65; }
+  .quick ul { list-style: none; margin: 0; padding: 1rem 1.25rem 0; }
+  .quick p { margin: 1rem 1.25rem 0; padding-top: 0.9rem; border-top: 1px solid rgb(11 41 37 / 0.15); font-size: 0.9375rem; color: var(--soft); }
+  .quick b { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .totals li { display: grid; grid-template-columns: 3.6rem 1fr; align-items: baseline; padding: 0.15rem 0; }
+  .totals b { font-size: 1.1875rem; color: #1f5a4c; }
+  .quick .answers { padding: 0.4rem 1.25rem 1.15rem; }
+  .answers li { display: flex; align-items: center; padding: 0.15rem 0; }
+  .answers b { margin-left: auto; }
 </style>

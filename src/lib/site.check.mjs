@@ -1,0 +1,25 @@
+// Run: node src/lib/site.check.mjs
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { money, splitName } from "./site.js";
+
+const expected = {
+  "ASI (formerly Air Space Intelligence)": ["ASI", "formerly Air Space Intelligence"],
+  "Air (formerly Govini)": ["Air", "formerly Govini"],
+  "Character.ai (sold in bankruptcy, Dec 2026)": ["Character.ai", "sold in bankruptcy, Dec 2026"],
+  "Scale AI (Physical AI Data Engine)": ["Scale AI", "Physical AI Data Engine"],
+  "Vantaca (powered by HOAi)": ["Vantaca", "powered by HOAi"],
+};
+
+// Every bracketed name in the real data must be one of the five, and split as expected.
+const problems = JSON.parse(readFileSync(new URL("../../website-data/problems.json", import.meta.url), "utf8"));
+const names = new Set(problems.flatMap((p) => p.startups.map((s) => s.name)));
+const bracketed = [...names].filter((n) => n.includes("("));
+assert.deepEqual(bracketed.sort(), Object.keys(expected).sort());
+for (const [raw, [name, note]] of Object.entries(expected)) assert.deepEqual(splitName(raw), { name, note });
+for (const n of names) if (!n.includes("(")) assert.deepEqual(splitName(n), { name: n, note: null });
+
+assert.equal(money(130000000), "$130 million");
+assert.equal(money(3600000000), "$3.6 billion");
+assert.equal(money(null), "Amount not disclosed");
+console.log(`ok: ${names.size} names, ${bracketed.length} with notes`);

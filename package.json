@@ -1,0 +1,14 @@
+{
+  "name": "the-problem-index",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node src/lib/site.check.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "astro": "^7.5.4"
+  }
+}

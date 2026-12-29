@@ -150,9 +150,31 @@ A separate reviewer (the Impeccable finish reviewer) worked from screenshots of 
 
 Not a defect. All 271 problem pages, the design review fixes and `DESIGN.md` are on GitHub (`745f797`). Arya tried the site on a phone after the review fixes, including the new field names, and it looks good. Only P106 has a story.
 
+## 2026-12-29: first batch of stories, and what the fact check found
+
+Four stories were added: P206 on its own, then P113, P053 and P248 as a trial batch with three writing agents and one checking agent.
+
+**What was wrong:** All three batch stories passed `check_posts.py`, but the checking agent found real problems. P113 left out that a power line started the fire. P053 described a court ruling too narrowly and left out the university's side. P248 suggested a hands-on inspection had missed a crack, when the state said that inspection wasn't done properly.
+
+**First diagnosis:** None. The writers' own reports didn't flag P248's wrong conclusion.
+
+**What settled it:** A separate agent that opened the sources without seeing the writers' reports. The main fixes were then checked against the sources again, except two CBS pages that wouldn't open.
+
+**Repeated wording:** The first fix covered only the repeats noticed while reading. Comparing every phrase across all five stories found more. A script now does this for each batch.
+
+**Still open:** Some wording was changed after the fact check, so the checker hasn't seen it. From the next batch on, rewording comes before the fact check. The notes for these three problems in `problems.json` have mistakes that still need fixing in the workbook.
+
+## 2026-12-29: "Is it working?" had no written rules
+
+**What broke:** The four labels weren't defined in the project docs or site code we searched. Some tools were marked down because the problem is still big, even though the tool did its job.
+
+**What settled it:** Reading the reasons given for all 72 "Needs improvement" labels.
+
+**Fix:** `RATING.md` is a draft checklist. It will be tested on a few problems before any label changes. Arya wants all 271 rated again with it.
+
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. P106 is written, so 270 are left. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. P106, P206, P113, P053 and P248 are written, so 266 are left. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.

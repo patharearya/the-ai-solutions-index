@@ -144,9 +144,10 @@ A separate reviewer (the Impeccable finish reviewer) worked from screenshots of 
 
 **Our own fixes caused three small problems:** a cut-off field name under the search list on a short phone, a shadow that dimmed the color key, and a stray dot starting a line under "Key findings". The first came up when checking the new screenshots, and the reviewer found the other two. Look again after every round of fixes.
 
+`DESIGN.md` now records the colors, fonts, layout rules and choices to keep. Update it when the look changes.
+
 ## Next
 
 1. "Report a mistake" form link on the About page.
-2. Write `DESIGN.md`.
-3. Look at the new field names on a real phone. Arya opened the site on a phone on 2026-12-29, before these fixes, and it worked.
-4. Posts for the launch topics: Chips & quantum, Government, Consumer & media.
+2. Look at the new field names on a real phone. Arya opened the site on a phone on 2026-12-29, before these fixes, and it worked.
+3. Posts for the launch topics: Chips & quantum, Government, Consumer & media.

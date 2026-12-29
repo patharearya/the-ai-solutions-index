@@ -224,16 +224,28 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **Watch for:** "At best", "only" and "never" need a search of the whole paper.
 
+## 2026-12-29: the missing conditions weren't a reading problem
+
+**What broke:** The fact checker found numbers missing their conditions in all ten batches of the first away run, though each batch added more lessons for writers to read.
+
+**First diagnosis:** Writers needed more lessons.
+
+**What settled it:** Reading that run's notes from start to finish. The lessons kept growing and the same kind of mistake kept coming back. Second raters also found important tests after the stories were already written.
+
+**Fix:** Writers now fill in the conditions beside every number. Second raters start with the writers, and their evidence arrives before the fact check. This was tried on one batch (P040, P100, P063) with nothing to compare it with. The checker still found mistakes in all three stories, so we can't say yet that it helps.
+
+**Watch for:** Two news pages were wrong where an original was open. One said 33% where the institute's own page says 27%. The other said the FDA had cleared no tool that writes reports, when it had cleared one in July.
+
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 38 are written, so 233 are left. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 41 are written, so 230 are left. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
 
 **Start here in the next session:** No batch is running. Batches need Arya's go.
 
-Batches 2 to 11 (30 stories) are finished, and their 16 label changes and data fixes are in the workbook. Next is another batch of three:
+Batches 2 to 12 are finished. All their label changes and data fixes are in the workbook. Batch 12 (P040, P100, P063) changed no labels. Next is another batch of three:
 
 1. When Arya says go, run a batch of three with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
 2. Skip P196 (drones near airports). A safety filter stopped its writer partway, and Arya chose to leave it for now.

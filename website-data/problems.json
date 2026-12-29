@@ -3844,11 +3844,11 @@
   "topic": "Medical imaging AI",
   "rankInTopic": 1,
   "problem": "Radiologists can't keep up with the number of scans",
-  "whoHasIt": "Patients waiting for scan results, and the radiologists who read them. A 2026 study of 2.6 million Medicare scans found results took about twice as long in 2023 as in 2014. A follow-up found waits rose another 33% in 2024, about 177% above 2014.",
+  "whoHasIt": "Patients waiting for scan results, and the radiologists who read them. A 2026 study of 2.6 million Medicare scans found results took about twice as long in 2023 as in 2014. These were scans done outside hospital stays. A follow-up found waits rose another 27% in 2024, about 177% above 2014.",
   "rootCause": "The number of scans has grown faster than the number of radiologists. Radiologists also now leave the job at more than twice the rate of about ten years ago.",
   "currentSolutions": "Hiring, sending scans to outside readers, more training spots, and AI that flags problems or drafts reports.",
   "whyTheyFallShort": "Training takes years. The slowdown is recent and steep: 87% of the increase in wait time came in 2022 and 2023. CT results had the biggest jump.",
-  "whyNow": "Stronger evidence for AI. In a Swedish trial of more than 100,000 women, AI cut the work of reading mammograms by 44% and helped find more cancers.",
+  "whyNow": "Stronger evidence for AI. In a Swedish trial of more than 100,000 women, AI cut mammogram readings by 44%, compared with two readings each, and helped find more cancers.",
   "whatsUnsolved": "Proof beyond mammograms, and in US hospitals. Experts also disagree on the shortage. A Harvard economist wrote in 2026 that scan use is falling, and radiology researchers say he used old data.",
   "howAIIsUsed": "AI drafts reports from X-rays and scans and flags urgent problems, so radiologists can read more scans.",
   "isItWorking": "Needs improvement",
@@ -3859,12 +3859,12 @@
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 60000000,
+     "amountUSD": 68000000,
      "round": "Series C",
      "leadInvestor": "Transformation Capital",
-     "otherInvestors": "Cone Health, World Innovation Lab, Khosla Ventures, Kickstart Fund, UP2398, OCV Partners",
-     "date": "Jan 30, 2025",
-     "source": "https://www.mobihealthnews.com/news/rad-ai-scores-60m-boosting-its-valuation-525m",
+     "otherInvestors": "Cone Health, World Innovation Lab, Khosla Ventures, Kickstart Fund, UP2398, OCV Partners, and four health systems that added $8M in May 2025",
+     "date": "May 2025",
+     "source": "https://radiologybusiness.com/topics/artificial-intelligence/top-health-systems-help-balloon-rad-ais-fundraising-round-68m",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -3927,11 +3927,11 @@
     "type": "Research"
    },
    {
-    "supports": "Imaging turnaround times for Medicare patients rose 33.4% in 2024 and are up 177% since 2014 (JACR follow-up study)",
-    "publisher": "AuntMinnie",
-    "link": "https://www.auntminnie.com/practice-management/administration/article/15831662/imaging-turnaround-times-continued-to-climb-in-2024",
-    "date": "Aug 2026",
-    "type": "News"
+    "supports": "Medicare scan wait times rose 27% in 2024 and 177% since 2014",
+    "publisher": "Neiman Health Policy Institute",
+    "link": "https://www.neimanhpi.org/press-releases/imaging-interpretation-turnaround-time-continued-to-increase-in-2024-by-27/",
+    "date": "Aug 4, 2026",
+    "type": "Research"
    },
    {
     "supports": "Microsoft sunsetting PowerScribe 360, which held 75-80% of the US radiology reporting market at its peak",
@@ -13784,13 +13784,13 @@
   "topic": "Food and agriculture",
   "rankInTopic": 1,
   "problem": "Weeds are learning to survive weed killer",
-  "whoHasIt": "Farmers across the US. Even with weed control, weeds still cut harvests by about 10% for corn and 8% for soybeans.",
+  "whoHasIt": "Farmers who grow crops like corn and soybeans. Even with weed control, weeds cut harvests by about 10% for corn and 8% for soybeans, by a worldwide estimate for 2001 to 2003.",
   "rootCause": "Farmers have used the same weed killers over and over. Weeds that survive spread, and some began adapting within 2 to 3 years after matching crops went on sale.",
   "currentSolutions": "Mixing different weed killers, plowing, hand weeding, sprayers that aim only at weeds, and robots that kill weeds with lasers.",
-  "whyTheyFallShort": "Sprays work less well over time. With glyphosate, a common weed killer, control fell by 2.4% to 31.6% every 10 years, depending on the weed.",
-  "whyNow": "Options are shrinking. Few sprays used after soybeans come up still kill the toughest weeds, so farmers are using more costly mixes.",
+  "whyTheyFallShort": "Sprays work less well over time. Where glyphosate, a common weed killer, was used alone, control fell by 2.4% to 31.6% every 10 years, depending on the weed.",
+  "whyNow": "Options are shrinking. Few sprays used after soybeans come up still kill the toughest weeds, so soybean farmers are spending more.",
   "whatsUnsolved": "A low-cost fix for big corn and soybean farms. Aimed sprayers use less weed killer, but overusing one product would still let weeds adapt.",
-  "howAIIsUsed": "Robots use cameras and AI to tell crops from weeds, then kill each weed with a laser or a tiny spray, with no broad weed killer.",
+  "howAIIsUsed": "Robots use cameras and AI to tell crops from weeds, then kill each weed with a laser or a tiny shot of weed killer, instead of spraying the whole field.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "The robots work on many farms, but they're costly and slow over large fields, and a 2023 study notes limits of aimed spraying.",
   "startups": [
@@ -13799,12 +13799,12 @@
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 20850000,
+     "amountUSD": 20000000,
      "round": "Series D extension",
-     "leadInvestor": null,
-     "otherInvestors": "Giant Ventures, Anthos Capital, Bond, Ignition Partners, Sozo Ventures, Voyager Capital",
+     "leadInvestor": "Giant Ventures",
+     "otherInvestors": "Anthos Capital, Bond, Ignition Partners, Sozo Ventures, Voyager Capital",
      "date": "Oct 22, 2025",
-     "source": "https://www.cbinsights.com/company/maka-autonomous-robotic-systems/financials",
+     "source": "https://www.geekwire.com/2025/carbon-robotics-raises-20m-as-laserweeder-maker-plans-secretive-new-ai-robot-for-farms/",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -31659,9 +31659,9 @@
   "rootCause": "Distracted drivers, dark roads and big vehicles. In 2024, 77% of these deaths happened after dark, and distraction was a factor in about 22%.",
   "currentSolutions": "Police traffic stops, speed bumps, better lights and crossings, and cameras that catch speeding or drivers who skip stop signs.",
   "whyTheyFallShort": "Cameras are not allowed everywhere. State laws often limit them to certain places, such as school zones, and some states ban them.",
-  "whyNow": "Cameras can work. In a Maryland county, speed cameras cut the chance that a crash caused a death or serious injury by 39%. Newer AI cameras also watch stop signs.",
+  "whyNow": "Cameras can work. In a Maryland county, ordinary speed cameras, not AI ones, cut the chance that a crash caused a death or serious injury by 39%. Newer AI cameras also watch stop signs.",
   "whatsUnsolved": "Trust. People worry about privacy and about tickets being used to make money. Results for stop sign cameras so far come from the company that sells them.",
-  "howAIIsUsed": "AI cameras on buses and poles spot drivers who speed, run stop signs or block bus lanes, and send the evidence to a person to review.",
+  "howAIIsUsed": "AI cameras on buses and poles spot drivers who speed, run stop signs or block bus lanes, and send the evidence to people to review, such as company staff and police.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "New York's transit agency says buses run 5% faster on routes with AI cameras, but there's little outside study, and many state laws limit where cameras can go.",
   "startups": [

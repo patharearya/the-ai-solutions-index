@@ -94,6 +94,18 @@ The entries dated 2026-12-28 were written on 2026-12-29 from the saved session t
 
 **Fix:** "Is it working?" now says so. For later posts, read the source itself and look for its sample size and its own warnings.
 
+## 2026-12-29: Quick look slid over the Sources line
+
+**What broke:** At the bottom of a problem page, the Quick look box crossed the line above Sources. Arya spotted it on P106.
+
+**First diagnosis:** Quick look can slide anywhere inside its parent grid, not just its own row, and Sources was in that grid. This one was right.
+
+**What settled it:** Measuring the box against the line at every 20 px of scrolling, on both problem pages. Before, it went 65 to 92 px past the line in windows about 720 px high. After, it stops 32 px above. A 1,000 px high window never showed the bug, so check short windows too.
+
+**Fix:** Sources now sits below the grid instead of inside it (`src/pages/problems/[slug].astro`).
+
+**Still open:** The measuring script was temporary and is not in this repo.
+
 ## 2026-12-29: what changed and what was decided
 
 Not a defect. This is where the project stands at commit `191d4a3`.

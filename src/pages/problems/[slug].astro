@@ -125,16 +125,16 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     )}
   </section>
     </div>
+  </div>
 
-    <section class="refs">
+  <section class="refs">
     <h2 id="sources">Sources</h2>
     <ol class="sources">
       {sources.map((s) => (
         <li><a href={s.link}>{s.publisher}</a>{s.date && <span class="date"> · {s.date}</span>}</li>
       ))}
     </ol>
-    </section>
-  </div>
+  </section>
   <a slot="foot" href={url(`/fields/${field.slug}/`)}>See all problems in {field.name}</a>
 </Page>
 
@@ -164,8 +164,10 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
   .caveat { font-size: 0.9375rem; }
   .more, .findings { padding-left: 1.25rem; margin: 0; }
   .more li, .findings li { margin: 0.3rem 0; }
-  /* like the references in a research paper: small, in columns, across the full page width */
-  .refs { grid-column: 1 / -1; padding-top: 1.25rem; border-top: 1px solid rgb(11 41 37 / 0.35); }
+  /* like the references in a research paper: small, in columns, across the full page width.
+     Kept outside .grid: Quick look can slide anywhere inside .grid, so in there it would cross this line */
+  .refs { max-width: 42rem; margin: 2rem auto 0; padding-top: 1.25rem; border-top: 1px solid rgb(11 41 37 / 0.35); }
+  @media (min-width: 1000px) { .refs { max-width: 66rem; } }
   .refs h2 { margin: 0 0 0.6rem; font-size: 1.25rem; font-weight: 400; }
   .sources { margin: 0; padding-left: 1.6rem; columns: 17rem 3; column-gap: 2.5rem; font-size: 0.875rem; line-height: 1.45; }
   .sources li { margin: 0 0 0.35rem; break-inside: avoid; }

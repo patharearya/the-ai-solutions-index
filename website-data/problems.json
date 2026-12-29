@@ -1093,8 +1093,8 @@
   "whyNow": "FDA-cleared quick EEG headsets and AI seizure alerts now let nurses start monitoring without a technician.",
   "whatsUnsolved": "Whether faster detection with AI headsets improves patient outcomes, and how often the alerts are wrong.",
   "howAIIsUsed": "A headset that nurses can put on in minutes streams brain signals to the cloud, where AI flags likely seizures and status epilepticus for doctors to review.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The devices are FDA cleared, but we found no independent study showing better outcomes from Zeto's AI alerts.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In an outside test of a similar product, AI was good at ruling out the most dangerous long seizures but missed about a third of recordings with seizures. We found no independent test in intensive care of the AI in Zeto's headset.",
   "startups": [
    {
     "name": "Zeto",
@@ -1153,6 +1153,13 @@
     "link": "https://s3.amazonaws.com/nursing-network/production/attachments/281786/original/ZETO_One_Brochure_v8-FINAL.pdf",
     "date": "2024",
     "type": "Company announcement"
+   },
+   {
+    "supports": "Outside test of a similar product, Ceribell's AI, at three hospitals",
+    "publisher": "Epilepsia",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13592501/",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -10234,8 +10241,8 @@
   "whyNow": "Stores want to fix this. In the 2025 survey, 64% of sellers said improving returns in the next six months was a priority.",
   "whatsUnsolved": "Stopping returns before they happen. Both startups mostly make returns easier to handle after a shopper decides to send something back.",
   "howAIIsUsed": "AI checks returned items and flags returns that look like fraud.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "85% of retailers said they use AI against return fraud, but about 9% of returns were still fraud.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "The only results come from sellers and one customer. We found no outside test comparing AI return checks with the usual checks.",
   "startups": [
    {
     "name": "Loop Returns",
@@ -15143,15 +15150,15 @@
   "topic": "Wildfire prevention and response",
   "rankInTopic": 1,
   "problem": "Wildfires are often spotted too late to stop",
-  "whoHasIt": "Fire crews, power companies and people who live in fire areas. The fastest-moving fires are only 3% of US wildfires but cause 89% of the damage.",
+  "whoHasIt": "Fire crews, power companies and people who live in fire areas. The fastest-moving fires are only 2.7% of US wildfires but cause nearly 90% of the damage.",
   "rootCause": "Many fires start far from people, so nobody calls 911 right away. US government satellites were not built to find small new fires.",
   "currentSolutions": "911 calls, lookout planes, AI cameras on towers, and new satellites made to find fires.",
   "whyTheyFallShort": "Satellites that watch all day are too far away to see small fires. Closer ones can see them but pass over only three or four times a day.",
-  "whyNow": "New tools are arriving. The first three FireSat satellites launched in July 2026, and 50 are planned by 2030.",
+  "whyNow": "New tools are arriving. The first three operational FireSat satellites launched in July 2026, and 50 are planned by 2030.",
   "whatsUnsolved": "Knowing which mix of cameras, sensors and satellites works best for the money. A government watchdog listed this as an open question in 2025.",
   "howAIIsUsed": "AI watches camera feeds from towers around the clock, spots smoke within minutes and pinpoints the fire for crews. New satellites also use AI to find fires.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Utilities credit AI cameras with catching fires early, like Colorado's Bear Creek Fire, but cameras can't see everywhere and satellites miss small fires.",
+  "whyThatAnswer": "Utilities credit AI cameras with catching fires early, like Colorado's Bear Creek Fire, though the US Forest Service spotted that one at the same time. Cameras can't see everywhere and satellites miss small fires.",
   "startups": [
    {
     "name": "Pano AI",
@@ -15184,18 +15191,18 @@
   ],
   "keyFindings": [
    {
-    "finding": "The fastest-moving fires are only 3% of US wildfires but cause 89% of the damage",
-    "publisher": "US Fire Administration",
-    "link": "https://www.usfa.fema.gov/blog/nasa-satellite-images-identify-a-destructive-wildfire-metric/"
+    "finding": "The fastest-moving fires are only 2.7% of US wildfires but cause nearly 90% of the damage",
+    "publisher": "CU Boulder (CIRES)",
+    "link": "https://cires.colorado.edu/news/fire-speed-not-size-drives-threat-people-infrastructure"
    }
   ],
   "sources": [
    {
     "supports": "Damage from the fastest fires",
-    "publisher": "US Fire Administration",
-    "link": "https://www.usfa.fema.gov/blog/nasa-satellite-images-identify-a-destructive-wildfire-metric/",
-    "date": "Jan 17, 2025",
-    "type": "Government"
+    "publisher": "CU Boulder (CIRES)",
+    "link": "https://cires.colorado.edu/news/fire-speed-not-size-drives-threat-people-infrastructure",
+    "date": "Checked Dec 2026",
+    "type": "Research"
    },
    {
     "supports": "Limits of current detection, and the 2030 plan",
@@ -19819,11 +19826,11 @@
   "rootCause": "The work is repetitive and stressful, and pay is low. Each time someone leaves, a new person must learn the products, rules and systems from scratch.",
   "currentSolutions": "Training classes, scripts and knowledge bases, coaching by managers, and AI that listens to calls and suggests what to say next.",
   "whyTheyFallShort": "Training is slow and costly, and scripts can't cover every question. Managers can only listen to a small share of calls.",
-  "whyNow": "Large language models can now follow a live call and suggest answers. A study of 5,179 agents found AI help raised issues solved per hour by 14%.",
+  "whyNow": "Large language models can now follow a live call and suggest answers. A study of 5,172 agents found AI help raised issues solved per hour by 15%.",
   "whatsUnsolved": "Results for top workers, who gained very little in the study, and whether AI help keeps people in the job over years, not months.",
   "howAIIsUsed": "AI listens to live calls and chats, suggests answers and next steps to the worker, and checks every call for quality instead of a small sample.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A peer-reviewed study of 5,179 agents found 14% more issues solved per hour, 34% for new workers, and better customer mood. Top workers gained little. It is one study at one company, and we found no second study yet.",
+  "isItWorking": "Working well",
+  "whyThatAnswer": "In a study of 5,172 agents, AI suggestions led to 15% more issues solved per hour, and new workers gained most. Studies at two other companies also found gains, but the best workers got slightly worse, and these tests covered text chat, not phone calls.",
   "startups": [
    {
     "name": "Observe.AI",
@@ -19842,9 +19849,9 @@
   ],
   "keyFindings": [
    {
-    "finding": "An AI helper raised the number of customer issues solved per hour by 14% in a study of 5,179 support agents",
+    "finding": "An AI helper raised the number of customer issues solved per hour by 15% in a study of 5,172 support agents",
     "publisher": "Quarterly Journal of Economics (Brynjolfsson, Li, Raymond)",
-    "link": "https://www.nber.org/papers/w31161"
+    "link": "https://arxiv.org/abs/2304.11771"
    }
   ],
   "sources": [
@@ -19863,9 +19870,9 @@
     "type": "Industry survey"
    },
    {
-    "supports": "AI help raised productivity 14%, 34% for new workers",
+    "supports": "AI help raised issues solved per hour 15%, about 30% for newer and less skilled workers",
     "publisher": "Quarterly Journal of Economics (Brynjolfsson, Li, Raymond)",
-    "link": "https://www.nber.org/papers/w31161",
+    "link": "https://arxiv.org/abs/2304.11771",
     "date": "2025",
     "type": "Research"
    },
@@ -19875,6 +19882,20 @@
     "link": "https://techcrunch.com/2022/04/12/observe-ai-raises-125m-adding-zoom-as-an-investor-to-supercharge-the-contact-center-market",
     "date": "Apr 12, 2022",
     "type": "News"
+   },
+   {
+    "supports": "AI suggestions helped newer and weaker chat agents most at Alibaba, while the best got worse",
+    "publisher": "Alibaba field experiment (preprint)",
+    "link": "https://arxiv.org/abs/2603.29888",
+    "date": "Dec 1, 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Gains from AI chat suggestions at a meal delivery company",
+    "publisher": "Harvard Business School",
+    "link": "https://www.library.hbs.edu/working-knowledge/when-ai-chatbots-help-people-be-more-human",
+    "date": "May 27, 2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -23002,13 +23023,13 @@
   "problem": "Schools can't reliably tell when students use AI",
   "whoHasIt": "Teachers and students. The share of students who use AI for homework rose from 48% to 62% between May and December 2025, according to RAND.",
   "rootCause": "AI writing looks like human writing, and many schools have no clear rules about when AI is allowed.",
-  "currentSolutions": "AI detectors, writing done in class, checking a document's edit history, and changing assignments. In one survey, 43% of grade 6 to 12 teachers used detectors regularly.",
-  "whyTheyFallShort": "Detectors make mistakes. A study of 14 tools found that about 20% of AI writing was missed, rising to about 52% after a person edited it.",
+  "currentSolutions": "AI detectors, writing done in class, checking a document's edit history, and changing assignments. In one survey, more than 40% of grade 6 to 12 teachers had used detectors during the last school year.",
+  "whyTheyFallShort": "Detectors make mistakes. A study of 14 tools found that about 20% of AI writing was missed, rising to about half after a person edited it.",
   "whyNow": "Students are worried too. In the RAND survey, 67% said using AI for schoolwork harms critical thinking.",
-  "whatsUnsolved": "Fairness. In one study, detectors wrongly flagged an average of 61.3% of writing by people who are not native English speakers. Newer tools say they do better, but need outside tests.",
+  "whatsUnsolved": "Fairness. In one small 2023 study, detectors wrongly flagged an average of 61.3% of 91 English-test essays from a Chinese forum. Some newer tools have done better in outside tests.",
   "howAIIsUsed": "AI detectors scan student writing and estimate whether AI wrote it.",
-  "isItWorking": "Not working yet",
-  "whyThatAnswer": "Detectors miss a lot. In a study of 14 tools, about 20% of AI writing got through, and about half got through after a person edited it.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Results depend on the detector. Pangram did well in two outside tests, but others missed a lot of AI writing, and in another test light AI editing was often flagged while disguised AI text got through.",
   "startups": [
    {
     "name": "Pangram",
@@ -23041,9 +23062,9 @@
   ],
   "keyFindings": [
    {
-    "finding": "AI detectors wrongly flagged an average of 61.3% of essays by non-native English speakers in one study",
-    "publisher": "Fortune (from The Conversation)",
-    "link": "https://fortune.com/2026/07/16/school-ai-policy-detection-tools-failing/"
+    "finding": "In one small 2023 study, AI detectors wrongly flagged an average of 61.3% of 91 English-test essays from a Chinese forum",
+    "publisher": "Patterns (journal article by Weixin Liang and others)",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/"
    }
   ],
   "sources": [
@@ -23087,6 +23108,34 @@
     "publisher": "Fortune",
     "link": "https://fortune.com/2026/11/26/purdue-students-syntax-chatgpt-ai-cheating-writing-tracker-colleges/",
     "date": "Nov 26, 2026",
+    "type": "News"
+   },
+   {
+    "supports": "Outside test of four detectors on 160 academic papers",
+    "publisher": "International Journal for Educational Integrity",
+    "link": "https://link.springer.com/article/10.1007/s40979-026-00226-w",
+    "date": "Jun 29, 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Outside test of four detectors on 1,992 passages",
+    "publisher": "University of Chicago (Becker Friedman Institute)",
+    "link": "https://bfi.uchicago.edu/wp-content/uploads/2025/10/Artificial-Writing-and-Automated-Detection.pdf",
+    "date": "Oct 2025",
+    "type": "Research"
+   },
+   {
+    "supports": "Light AI editing was often flagged, while disguised AI text got through",
+    "publisher": "University of Notre Dame (preprint)",
+    "link": "https://arxiv.org/abs/2608.11256",
+    "date": "Oct 13, 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Share of teachers who used detectors last school year",
+    "publisher": "NPR",
+    "link": "https://www.npr.org/2025/12/16/nx-s1-5492397/ai-schools-teachers-students",
+    "date": "Dec 16, 2025",
     "type": "News"
    }
   ],
@@ -24774,8 +24823,8 @@
   "whyNow": "Drones that use AI to avoid obstacles can now fly under bridges without GPS, and many state transportation departments run drone programs.",
   "whatsUnsolved": "Drones help with visual checks but cannot replace hands-on testing, and rules still require qualified inspectors.",
   "howAIIsUsed": "Onboard AI lets drones see and avoid obstacles and fly close to structures on their own, including under bridges where GPS fails, while software turns images into 3D models.",
-  "isItWorking": "Working well",
-  "whyThatAnswer": "Government-reviewed trials found drones cut inspection costs: Minnesota saw about 40% average savings and a New York Thruway prototype cut one bridge's cost from $11,200 to $4,200.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "Studies of ordinary drones found lower costs on some bridges, but we found no outside test that fairly measures time, cost or lane closures for drones that steer themselves with AI.",
   "startups": [
    {
     "name": "Skydio",
@@ -24808,9 +24857,9 @@
   ],
   "keyFindings": [
    {
-    "finding": "Minnesota drone-assisted bridge inspections saved about 40% on average with no loss in quality",
-    "publisher": "US DOT ITS Knowledge Resources",
-    "link": "https://www.itskrs.its.dot.gov/2019-b01369"
+    "finding": "In 12 Minnesota case studies, inspecting bridges with drones was estimated to cost 40% less overall, though one bridge cost $780 more",
+    "publisher": "Minnesota Department of Transportation and Collins Engineers",
+    "link": "https://rosap.ntl.bts.gov/view/dot/64616"
    }
   ],
   "sources": [
@@ -24822,16 +24871,16 @@
     "type": "Government"
    },
    {
-    "supports": "Minnesota DOT found drone-assisted inspections of bridges saved $540 to $21,000 each, about 40% on average, without lower quality",
-    "publisher": "US DOT ITS Knowledge Resources",
-    "link": "https://www.itskrs.its.dot.gov/2019-b01369",
-    "date": "Apr 23, 2019",
+    "supports": "In 12 Minnesota case studies, inspecting with drones was estimated to cost 40% less overall, but one bridge cost $780 more and work hours rose about 2%",
+    "publisher": "Minnesota Department of Transportation and Collins Engineers",
+    "link": "https://rosap.ntl.bts.gov/view/dot/64616",
+    "date": "Jul 2018",
     "type": "Government"
    },
    {
-    "supports": "In a New York Thruway prototype, drone-assisted inspection cut one bridge inspection cost from $11,200 to $4,200 and reduced lane closures",
-    "publisher": "US DOT ITS Knowledge Resources",
-    "link": "https://www.itskrs.its.dot.gov/2026-b02062",
+    "supports": "The New York Thruway's estimate of drone inspection savings, which doesn't explain how they were worked out",
+    "publisher": "New York State Thruway Authority (report to US DOT)",
+    "link": "https://www.transportation.gov/sites/dot.gov/files/2026-05/NY%20Thruway%20SMART%20Grant%20FINAL%20Implementation%20Report%20-%2026-04-28508%20compliant.pdf",
     "date": "2026",
     "type": "Government"
    },
@@ -24843,14 +24892,14 @@
     "type": "News"
    },
    {
-    "supports": "North Carolina DOT was granted FAA approval to fly Skydio drones beyond visual line of sight for bridge inspections",
-    "publisher": "Aviation Today",
-    "link": "https://www.aviationtoday.com/2022/08/02/transportation-departments-using-advanced-drone-technology-infrastructure-inspections",
-    "date": "Aug 2, 2022",
+    "supports": "North Carolina DOT got FAA approval to fly Skydio drones under bridges where the pilot cannot see them",
+    "publisher": "AASHTO Journal",
+    "link": "https://aashtojournal.transportation.org/ncdot-wins-faa-drone-waiver-for-bridge-inspections/",
+    "date": "Oct 9, 2020",
     "type": "News"
    },
    {
-    "supports": "Stantec and Minnesota DOT cut inspection costs by 40% using drones",
+    "supports": "Skydio says Minnesota DOT and Collins Engineers cut inspection costs by 40% using drones",
     "publisher": "Skydio",
     "link": "https://www.skydio.com/resources/webinars/inspecting-the-robert-street-bridge-with-minnesota-dot-collins-engineers",
     "date": null,
@@ -30952,8 +31001,8 @@
   "whyNow": "Speech recognition can now separate speakers and handle legal terms well enough to draft transcripts for human review.",
   "whatsUnsolved": "Whether AI transcripts are accepted as the official record and meet accuracy rules.",
   "howAIIsUsed": "AI speech recognition drafts transcripts of hearings and depositions and identifies each speaker, and human editors correct them before they are certified.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Widely used for legal transcription, but courts still need human review, and many states limit AI-only records.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "Outside studies found uncorrected AI drafts of legal speech get about 12% to 18% of words wrong. We found no test of the corrected version against a court reporter.",
   "startups": [
    {
     "name": "Verbit",
@@ -31033,6 +31082,20 @@
     "link": "https://www.globallegalpost.com/news/court-reporting-and-litigation-services-firm-steno-raises-49m-in-funding-round-789984430",
     "date": "Mar 28, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Uncorrected AI drafts of French legal speech tested against court reporters",
+    "publisher": "Study of commercial speech recognition (preprint)",
+    "link": "https://arxiv.org/abs/2408.11940",
+    "date": "Aug 21, 2024",
+    "type": "Research"
+   },
+   {
+    "supports": "Uncorrected AI drafts of UK Supreme Court hearings",
+    "publisher": "Study of UK Supreme Court hearings (preprint)",
+    "link": "https://arxiv.org/abs/2211.17094",
+    "date": "Dec 22, 2022",
+    "type": "Research"
    }
   ],
   "dealroomMaps": []
@@ -31051,8 +31114,8 @@
   "whyNow": "Call centers are trying AI. Motorola bought Hyper, a startup that answers non-emergency calls, in April 2026.",
   "whatsUnsolved": "Safety. An AI must know when a 'non-emergency' call is really an emergency. We found no independent study of how often it gets this wrong.",
   "howAIIsUsed": "AI voice agents answer non-emergency calls, like noise complaints, take simple reports, and send any call that sounds like an emergency to a dispatcher.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A federal report found AI took 36% to 40% of non-emergency calls off staff at two centers. But it only handles the non-emergency line.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "A federal report says AI cut non-emergency calls by about a third at two centers, but it doesn't explain how that was measured, and we found no published count of mishandled emergencies.",
   "startups": [
    {
     "name": "Aurelian",

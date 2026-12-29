@@ -174,7 +174,19 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **What the tests showed:** Three of six problems picked at random got a new label from both raters, so Arya's plan to rate all 271 again is worth doing. Each problem is now rated before its story is written. The first draft's rules also forced labels the raters thought were wrong, even when both agreed, so ask raters what was unclear as well as what they answered.
 
-**Still open:** No label has changed yet. The last four small fixes haven't been tested. P248 is waiting on a New York Thruway report that wouldn't open for our tools.
+**Still open:** The last four small fixes haven't been tested.
+
+## 2026-12-29: the Thruway savings were not a measurement
+
+**What broke:** P248 (bridges) was labeled "Working well" partly because a New York Thruway report said a drone cut one bridge's inspection cost from $11,200 to $4,200.
+
+**First diagnosis:** The report was missing evidence that might support the label, since it wouldn't open for our tools.
+
+**What settled it:** Arya saved the PDF. Its results table is an image, so a text search misses it. Dividing the drone column by the usual column gave the same 37.5% for hours, traffic delay, carbon and cost. Separate measurements wouldn't match like that. The report gives no method and doesn't name the drone used.
+
+**Result:** Arya approved "Not proven yet" for P248 and six other label changes. Nine labels stay, with P108 pending. All are in the workbook and the site data, with the known data mistakes fixed. Rebuilding from the untouched workbook first gave exactly the old site data, so every difference afterward came from these edits: 8 problems changed, all on purpose.
+
+**Also fixed:** P248 said nobody independent had studied Skydio's bridge work. Georgia had, without comparing time or cost.
 
 ## Next: a story for every problem
 
@@ -185,10 +197,10 @@ Arya decided on 2026-12-29 that all 271 problems get a full story before the sit
 
 **Start here in the next session:** No batch is running. Batches need Arya's go.
 
-1. Settle the labels for the 16 problems used in the checklist tests: `../problem-site-handoff/ratings/test-results.md`. Six were rated only with the first draft of `RATING.md`, so recheck those from the evidence already collected. Arya approves every label change.
-2. P248 waits for the New York Thruway report, which Arya will try to save as a PDF.
-3. Fix the data mistakes listed in that same file, once Arya's edits are done.
-4. Run the next batch with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
+The 16 test labels, the workbook data fixes and the P248 and P053 stories are finished. Next is the first full batch with the new rating step:
+
+1. When Arya says go, run a batch of three with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
+2. P108 is pending. If Arya saves the UiTM paper (https://ir.uitm.edu.my/id/eprint/149263/) in the research folder, read it and rate P108 again. This doesn't hold up the batches.
 
 The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.
 

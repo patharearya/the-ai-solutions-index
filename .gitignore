@@ -1,0 +1,9 @@
+# Private research files: never publish
+private-do-not-publish/
+*.xlsx
+writer-notes.json
+launch-checks.md
+
+# Secrets
+.env
+.env.*

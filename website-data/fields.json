@@ -1,0 +1,790 @@
+[
+ {
+  "name": "Health & biotech",
+  "slug": "health-and-biotech",
+  "problemCount": 41,
+  "topics": [
+   {
+    "name": "AI drug discovery",
+    "slug": "ai-drug-discovery",
+    "problems": [
+     "P006",
+     "P007",
+     "P008",
+     "P009",
+     "P010",
+     "P048"
+    ]
+   },
+   {
+    "name": "Brain and nervous system care",
+    "slug": "brain-and-nervous-system-care",
+    "problems": [
+     "P205",
+     "P206",
+     "P207",
+     "P208"
+    ]
+   },
+   {
+    "name": "Care access and approvals",
+    "slug": "care-access-and-approvals",
+    "problems": [
+     "P021",
+     "P022",
+     "P270"
+    ]
+   },
+   {
+    "name": "Drug trial operations",
+    "slug": "drug-trial-operations",
+    "problems": [
+     "P073",
+     "P074",
+     "P075",
+     "P076",
+     "P077"
+    ]
+   },
+   {
+    "name": "Genetics and genomics",
+    "slug": "genetics-and-genomics",
+    "problems": [
+     "P214",
+     "P215",
+     "P223"
+    ]
+   },
+   {
+    "name": "Healthcare billing",
+    "slug": "healthcare-billing",
+    "problems": [
+     "P067",
+     "P068",
+     "P069",
+     "P070",
+     "P071",
+     "P072",
+     "P274"
+    ]
+   },
+   {
+    "name": "Hospital and clinic operations",
+    "slug": "hospital-and-clinic-operations",
+    "problems": [
+     "P020",
+     "P023",
+     "P024",
+     "P269"
+    ]
+   },
+   {
+    "name": "Medical imaging AI",
+    "slug": "medical-imaging-ai",
+    "problems": [
+     "P040",
+     "P267",
+     "P268"
+    ]
+   },
+   {
+    "name": "Peptide drugs",
+    "slug": "peptide-drugs",
+    "problems": [
+     "P235",
+     "P236",
+     "P247"
+    ]
+   },
+   {
+    "name": "Testing and diagnosis",
+    "slug": "testing-and-diagnosis",
+    "problems": [
+     "P078",
+     "P079",
+     "P080"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Finance & insurance",
+  "slug": "finance-and-insurance",
+  "problemCount": 33,
+  "topics": [
+   {
+    "name": "Accounting and audit",
+    "slug": "accounting-and-audit",
+    "problems": [
+     "P011",
+     "P012",
+     "P046",
+     "P222"
+    ]
+   },
+   {
+    "name": "CFO and accounting software",
+    "slug": "cfo-and-accounting-software",
+    "problems": [
+     "P013",
+     "P014",
+     "P015",
+     "P044"
+    ]
+   },
+   {
+    "name": "Fraud and scams",
+    "slug": "fraud-and-scams",
+    "problems": [
+     "P082",
+     "P239",
+     "P240",
+     "P293",
+     "P294"
+    ]
+   },
+   {
+    "name": "Insurance AI",
+    "slug": "insurance-ai",
+    "problems": [
+     "P025",
+     "P026",
+     "P027",
+     "P047",
+     "P049"
+    ]
+   },
+   {
+    "name": "Lending and credit",
+    "slug": "lending-and-credit",
+    "problems": [
+     "P081",
+     "P083",
+     "P241"
+    ]
+   },
+   {
+    "name": "Personal finance and investing",
+    "slug": "personal-finance-and-investing",
+    "problems": [
+     "P084",
+     "P219",
+     "P258"
+    ]
+   },
+   {
+    "name": "Private credit and markets tech",
+    "slug": "private-credit-and-markets-tech",
+    "problems": [
+     "P218",
+     "P257",
+     "P264"
+    ]
+   },
+   {
+    "name": "RegTech and compliance",
+    "slug": "regtech-and-compliance",
+    "problems": [
+     "P209",
+     "P210",
+     "P211"
+    ]
+   },
+   {
+    "name": "Stablecoins and crypto",
+    "slug": "stablecoins-and-crypto",
+    "problems": [
+     "P242",
+     "P251",
+     "P252"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Construction, real estate & logistics",
+  "slug": "construction-real-estate-and-logistics",
+  "problemCount": 31,
+  "topics": [
+   {
+    "name": "Construction planning and permits",
+    "slug": "construction-planning-and-permits",
+    "problems": [
+     "P036",
+     "P037",
+     "P038"
+    ]
+   },
+   {
+    "name": "Construction tech",
+    "slug": "construction-tech",
+    "problems": [
+     "P039",
+     "P050",
+     "P045"
+    ]
+   },
+   {
+    "name": "Factory operations",
+    "slug": "factory-operations",
+    "problems": [
+     "P106",
+     "P107",
+     "P108",
+     "P140"
+    ]
+   },
+   {
+    "name": "Logistics and supply chain",
+    "slug": "logistics-and-supply-chain",
+    "problems": [
+     "P102",
+     "P103",
+     "P104",
+     "P105",
+     "P136",
+     "P272"
+    ]
+   },
+   {
+    "name": "Road safety AI",
+    "slug": "road-safety-ai",
+    "problems": [
+     "P096",
+     "P237",
+     "P238"
+    ]
+   },
+   {
+    "name": "Self-driving and mobility",
+    "slug": "self-driving-and-mobility",
+    "problems": [
+     "P094",
+     "P095",
+     "P097",
+     "P098"
+    ]
+   },
+   {
+    "name": "Shipping and ports",
+    "slug": "shipping-and-ports",
+    "problems": [
+     "P030",
+     "P031",
+     "P032"
+    ]
+   },
+   {
+    "name": "Voice AI for property and home services",
+    "slug": "voice-ai-for-property-and-home-services",
+    "problems": [
+     "P159",
+     "P199",
+     "P200",
+     "P250",
+     "P260"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Energy, climate & materials",
+  "slug": "energy-climate-and-materials",
+  "problemCount": 29,
+  "topics": [
+   {
+    "name": "Data center power and cooling",
+    "slug": "data-center-power-and-cooling",
+    "problems": [
+     "P116",
+     "P137",
+     "P180"
+    ]
+   },
+   {
+    "name": "Discovering new materials",
+    "slug": "discovering-new-materials",
+    "problems": [
+     "P201",
+     "P202",
+     "P246"
+    ]
+   },
+   {
+    "name": "Energy tech",
+    "slug": "energy-tech",
+    "problems": [
+     "P016",
+     "P017",
+     "P018",
+     "P019",
+     "P273"
+    ]
+   },
+   {
+    "name": "Food and agriculture",
+    "slug": "food-and-agriculture",
+    "problems": [
+     "P100",
+     "P101",
+     "P139",
+     "P183"
+    ]
+   },
+   {
+    "name": "Mining and metals supply",
+    "slug": "mining-and-metals-supply",
+    "problems": [
+     "P115",
+     "P141",
+     "P152",
+     "P153"
+    ]
+   },
+   {
+    "name": "Waste and circular economy",
+    "slug": "waste-and-circular-economy",
+    "problems": [
+     "P111",
+     "P112",
+     "P143",
+     "P184"
+    ]
+   },
+   {
+    "name": "Water infrastructure",
+    "slug": "water-infrastructure",
+    "problems": [
+     "P281",
+     "P282",
+     "P283"
+    ]
+   },
+   {
+    "name": "Wildfire prevention and response",
+    "slug": "wildfire-prevention-and-response",
+    "problems": [
+     "P113",
+     "P114",
+     "P138"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "AI models & infrastructure",
+  "slug": "ai-models-and-infrastructure",
+  "problemCount": 26,
+  "topics": [
+   {
+    "name": "AI agent infrastructure",
+    "slug": "ai-agent-infrastructure",
+    "problems": [
+     "P129",
+     "P169",
+     "P170"
+    ]
+   },
+   {
+    "name": "AI inference and compute",
+    "slug": "ai-inference-and-compute",
+    "problems": [
+     "P130",
+     "P171",
+     "P172"
+    ]
+   },
+   {
+    "name": "AI search and data layer",
+    "slug": "ai-search-and-data-layer",
+    "problems": [
+     "P125",
+     "P128",
+     "P174",
+     "P175"
+    ]
+   },
+   {
+    "name": "AI testing and monitoring",
+    "slug": "ai-testing-and-monitoring",
+    "problems": [
+     "P126",
+     "P165",
+     "P166",
+     "P167"
+    ]
+   },
+   {
+    "name": "Data for building AI",
+    "slug": "data-for-building-ai",
+    "problems": [
+     "P127",
+     "P145",
+     "P176",
+     "P177"
+    ]
+   },
+   {
+    "name": "Foundation models and AI labs",
+    "slug": "foundation-models-and-ai-labs",
+    "problems": [
+     "P203",
+     "P255",
+     "P261",
+     "P262",
+     "P263"
+    ]
+   },
+   {
+    "name": "Private and on-device AI",
+    "slug": "private-and-on-device-ai",
+    "problems": [
+     "P173",
+     "P231",
+     "P259"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "AI agents & business software",
+  "slug": "ai-agents-and-business-software",
+  "problemCount": 24,
+  "topics": [
+   {
+    "name": "AI built for specific professions",
+    "slug": "ai-built-for-specific-professions",
+    "problems": [
+     "P134",
+     "P149",
+     "P164"
+    ]
+   },
+   {
+    "name": "AI for software development",
+    "slug": "ai-for-software-development",
+    "problems": [
+     "P148",
+     "P234",
+     "P256"
+    ]
+   },
+   {
+    "name": "AI phone agents and call centers",
+    "slug": "ai-phone-agents-and-call-centers",
+    "problems": [
+     "P120",
+     "P121",
+     "P158"
+    ]
+   },
+   {
+    "name": "AI services and rollups",
+    "slug": "ai-services-and-rollups",
+    "problems": [
+     "P123",
+     "P135",
+     "P162",
+     "P163"
+    ]
+   },
+   {
+    "name": "Enterprise AI software",
+    "slug": "enterprise-ai-software",
+    "problems": [
+     "P147",
+     "P212",
+     "P213",
+     "P216"
+    ]
+   },
+   {
+    "name": "Legal AI",
+    "slug": "legal-ai",
+    "problems": [
+     "P124",
+     "P284",
+     "P285",
+     "P286"
+    ]
+   },
+   {
+    "name": "Sales and marketing AI",
+    "slug": "sales-and-marketing-ai",
+    "problems": [
+     "P122",
+     "P160",
+     "P161"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Education & jobs",
+  "slug": "education-and-jobs",
+  "problemCount": 20,
+  "topics": [
+   {
+    "name": "College enrollment and student success",
+    "slug": "college-enrollment-and-student-success",
+    "problems": [
+     "P290",
+     "P291",
+     "P292"
+    ]
+   },
+   {
+    "name": "HR and recruiting",
+    "slug": "hr-and-recruiting",
+    "problems": [
+     "P085",
+     "P086",
+     "P087",
+     "P088",
+     "P221"
+    ]
+   },
+   {
+    "name": "Reading, teaching and tutoring",
+    "slug": "reading-teaching-and-tutoring",
+    "problems": [
+     "P051",
+     "P052",
+     "P053",
+     "P056",
+     "P190",
+     "P191"
+    ]
+   },
+   {
+    "name": "School operations",
+    "slug": "school-operations",
+    "problems": [
+     "P054",
+     "P055",
+     "P057"
+    ]
+   },
+   {
+    "name": "Workforce training",
+    "slug": "workforce-training",
+    "problems": [
+     "P110",
+     "P142",
+     "P181"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Robotics & physical AI",
+  "slug": "robotics-and-physical-ai",
+  "problemCount": 17,
+  "topics": [
+   {
+    "name": "Humanoid robots",
+    "slug": "humanoid-robots",
+    "problems": [
+     "P224",
+     "P225",
+     "P226",
+     "P227"
+    ]
+   },
+   {
+    "name": "Robot fleet management",
+    "slug": "robot-fleet-management",
+    "problems": [
+     "P232",
+     "P248",
+     "P249"
+    ]
+   },
+   {
+    "name": "Robots for hard manual jobs",
+    "slug": "robots-for-hard-manual-jobs",
+    "problems": [
+     "P001",
+     "P002",
+     "P003",
+     "P004",
+     "P041",
+     "P217",
+     "P265"
+    ]
+   },
+   {
+    "name": "Robots in factories and stores",
+    "slug": "robots-in-factories-and-stores",
+    "problems": [
+     "P228",
+     "P229",
+     "P266"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Consumer & media",
+  "slug": "consumer-and-media",
+  "problemCount": 12,
+  "topics": [
+   {
+    "name": "AI for everyday life",
+    "slug": "ai-for-everyday-life",
+    "problems": [
+     "P193",
+     "P194",
+     "P195",
+     "P243"
+    ]
+   },
+   {
+    "name": "Consumer tech",
+    "slug": "consumer-tech",
+    "problems": [
+     "P117",
+     "P118",
+     "P156",
+     "P157"
+    ]
+   },
+   {
+    "name": "Sports and fitness",
+    "slug": "sports-and-fitness",
+    "problems": [
+     "P119",
+     "P144",
+     "P155",
+     "P182"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Cybersecurity & AI safety",
+  "slug": "cybersecurity-and-ai-safety",
+  "problemCount": 13,
+  "topics": [
+   {
+    "name": "Cyber defense",
+    "slug": "cyber-defense",
+    "problems": [
+     "P089",
+     "P090",
+     "P091",
+     "P092",
+     "P093",
+     "P296"
+    ]
+   },
+   {
+    "name": "Online safety and AI risk",
+    "slug": "online-safety-and-ai-risk",
+    "problems": [
+     "P185",
+     "P186",
+     "P188"
+    ]
+   },
+   {
+    "name": "Securing AI at work",
+    "slug": "securing-ai-at-work",
+    "problems": [
+     "P033",
+     "P034",
+     "P035",
+     "P043"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Defense & space",
+  "slug": "defense-and-space",
+  "problemCount": 13,
+  "topics": [
+   {
+    "name": "Autonomous military systems",
+    "slug": "autonomous-military-systems",
+    "problems": [
+     "P287",
+     "P288",
+     "P289"
+    ]
+   },
+   {
+    "name": "Defense and national security",
+    "slug": "defense-and-national-security",
+    "problems": [
+     "P042",
+     "P196",
+     "P197"
+    ]
+   },
+   {
+    "name": "Military readiness and logistics",
+    "slug": "military-readiness-and-logistics",
+    "problems": [
+     "P278",
+     "P279",
+     "P280"
+    ]
+   },
+   {
+    "name": "Satellites and space operations",
+    "slug": "satellites-and-space-operations",
+    "problems": [
+     "P065",
+     "P151",
+     "P154",
+     "P198"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Government",
+  "slug": "government",
+  "problemCount": 9,
+  "topics": [
+   {
+    "name": "Government services and courts",
+    "slug": "government-services-and-courts",
+    "problems": [
+     "P058",
+     "P061",
+     "P062",
+     "P275",
+     "P276"
+    ]
+   },
+   {
+    "name": "Public safety AI",
+    "slug": "public-safety-ai",
+    "problems": [
+     "P059",
+     "P060",
+     "P063",
+     "P064"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Chips & quantum",
+  "slug": "chips-and-quantum",
+  "problemCount": 3,
+  "topics": [
+   {
+    "name": "Semiconductor design",
+    "slug": "semiconductor-design",
+    "problems": [
+     "P132",
+     "P133",
+     "P178"
+    ]
+   }
+  ]
+ }
+]

@@ -22,3 +22,7 @@ export function longDate(iso) {
 }
 
 export const url = (path) => import.meta.env.BASE_URL.replace(/\/$/, "") + path;
+
+// "Is it working?" answers, in the order of STATUS_COLORS.
+export const STATUSES = ["Not proven yet", "Needs improvement", "Not working yet", "Working well"];
+export const STATUS_COLORS = ["#ffb347", "#7cc4ff", "#ff5d4d", "#6dffb0"];

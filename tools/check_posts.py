@@ -5,7 +5,8 @@
 
 It can't tell whether a post reads well or whether a story is true. A person still has to read each one.
 """
-import json, re, sys, urllib.request
+import json, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,13 +60,19 @@ def check(path, test_links):
     for n in sorted(number_set(plain(body)) - data_numbers):
         look.append(f"number not in the data, check it against its source: {n}")
     if test_links:
-        for l in dict.fromkeys(links):
-            try:
-                req = urllib.request.Request(l, headers={"User-Agent": "Mozilla/5.0"})
-                urllib.request.urlopen(req, timeout=20).close()
-            except Exception as e:
-                look.append(f"link did not open for the script, click it by hand: {l} ({e})")
+        with ThreadPoolExecutor(8) as pool:
+            unique = list(dict.fromkeys(links))
+            for l, why in zip(unique, pool.map(link_problem, unique)):
+                if why: look.append(f"link did not open for the script, click it by hand: {l} ({why})")
     return bad, look
+
+def link_problem(link):
+    """None if the page opens. Uses curl because Python on this computer rejects good certificates as expired."""
+    r = subprocess.run(["curl", "-sSL", "-m", "25", "-A", "Mozilla/5.0", "-o", "-", "-w", "%{stderr}%{http_code}", "--", link],
+                       stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, errors="replace")
+    code = r.stderr.strip()[-3:]
+    if r.returncode: return r.stderr.strip()[:120]
+    return None if code.startswith("2") else f"HTTP {code}" + (", the site refuses scripts" if code == "403" else "")
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]

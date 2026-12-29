@@ -50,7 +50,7 @@ All five yes: **Working well.** Anything else: **Needs improvement.** The reason
 - If good studies disagree, give more weight to the larger ones with a fair comparison. If they're still split, it's "Needs improvement."
 - These don't lower a label: the problem is still big, few places use the tool, or it only covers part of the problem. The story should still say them.
 - Cost lowers a label only when saving money is the main job.
-- If a source won't open, it can't support a label. If it could change the label, mark the label **pending** and say which page a person needs to open. Pending is a note for us, not a fifth label on the site. The story isn't final until it's cleared.
+- If a source won't open, even in a normal browser, it can't support a label. If it could change the label, mark the label **pending** and say which page a person needs to open. Pending is a note for us, not a fifth label on the site. The story isn't final until it's cleared.
 - Never pick a label to reach a target number, and don't change the questions to rescue one.
 
 ## What to record for each problem

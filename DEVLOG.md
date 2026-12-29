@@ -188,19 +188,43 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **Also fixed:** P248 said nobody independent had studied Skydio's bridge work. Georgia had, without comparing time or cost.
 
+## 2026-12-29: the space junk story made a tie look like a win
+
+**What broke:** The first draft of P065 said a Singapore study's AI caught 74% of the most urgent close passes and a simple rule caught 43%. The first rater used that to choose "Needs improvement."
+
+**First diagnosis:** When the second rater said "Not working yet," it looked like a close call about how to weigh studies that disagree.
+
+**What settled it:** Reading the study's results tables, not its summary. On sorting dangerous passes from safe ones, the main job, the AI and the simple rule both scored 0.734. The 74% covered a subgroup of about 42 passes. The fact checker found the same thing separately.
+
+**Fix:** The story now gives the tie and the small number. Arya approved the label "Not working yet." One paper we couldn't open could still change it: https://doi.org/10.1016/j.actaastro.2026.08.013
+
+**Watch for:** A study's summary picks its best number. Find the table row for the main job before rating.
+
+## 2026-12-29: good links were reported as broken
+
+**What broke:** `check_posts.py --links` said 15 good links in the eight stories didn't open, with "certificate has expired."
+
+**First diagnosis:** The websites were blocking us, the same as the 403 pages.
+
+**What settled it:** `curl` opened the same NIST page with its certificate checked, while Python refused it. The fault is in how Python checks certificates on this computer, not in the sites.
+
+**Fix:** The checker now uses `curl`, still checks certificates, and tests eight links at a time. It was tried on a missing page, an expired certificate and a made-up address, and it flagged all three. The links it still flags are 403s, where the site refuses scripts.
+
+**Also found:** The workbook's log shows some sources from the first research were read only in search results and never opened. Most sources have no note either way. That's why each writer opens every source again.
+
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. P106, P206, P113, P053 and P248 are written, so 266 are left. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. P106, P206, P113, P053, P248, P239, P261 and P065 are written, so 263 are left. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
 
 **Start here in the next session:** No batch is running. Batches need Arya's go.
 
-The 16 test labels, the workbook data fixes and the P248 and P053 stories are finished. Next is the first full batch with the new rating step:
+The first full batch with the rating step (P239, P261, P065) is finished, and its labels and data fixes are in the workbook. Next is another batch of three:
 
 1. When Arya says go, run a batch of three with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
-2. P108 is pending. If Arya saves the UiTM paper (https://ir.uitm.edu.my/id/eprint/149263/) in the research folder, read it and rate P108 again. This doesn't hold up the batches.
+2. P108 is pending. If Arya saves the UiTM paper (https://ir.uitm.edu.my/id/eprint/149263/) in the research folder, read it and rate P108 again. This doesn't hold up the batches. P065 is the same: it waits on https://doi.org/10.1016/j.actaastro.2026.08.013, which Arya can't open either.
 
 The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.
 

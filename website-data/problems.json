@@ -5886,7 +5886,7 @@
   "topic": "Fraud and scams",
   "rankInTopic": 2,
   "problem": "Check fraud surged as criminals steal and alter checks from the mail, and banks struggle to catch fakes before money leaves",
-  "whoHasIt": "Banks, credit unions and their customers. Check fraud reports nearly doubled to over 680,000 in 2022. Banks and credit unions filed about 521,000 in 2024, the first drop since 2020.",
+  "whoHasIt": "Banks, credit unions and their customers. Check fraud reports nearly doubled to over 680,000 in 2022. By a different count, financial companies filed about 476,000 in 2025, 8.7% fewer than in 2024.",
   "rootCause": "Stolen checks are washed, altered or counterfeited and deposited through mobile apps; staff review images by hand and rules miss new patterns.",
   "currentSolutions": "Manual check review, positive pay services, holds on deposits, rules-based fraud systems, and AI that compares checks and flags altered ones.",
   "whyTheyFallShort": "Losses keep mounting, and reviewing every suspicious check by hand is slow and costly.",
@@ -5916,20 +5916,20 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 40000000,
-     "round": "Series C",
-     "leadInvestor": "Sequoia China",
-     "otherInvestors": "New Enterprise Associates, GSR Ventures",
-     "date": "Feb 12, 2018",
-     "source": "https://siliconangle.com/?p=425956",
+     "round": "Strategic growth investment",
+     "leadInvestor": "Brighton Park Capital",
+     "otherInvestors": "NewView Capital, GSR Ventures",
+     "date": "Dec 14, 2022",
+     "source": "https://www.bpc.com/insights/datavisor-announces-40-million-strategic-growth-investment-led-by-brighton-park-capital",
      "whatTheFigureIs": "Last round with a known amount"
     }
    }
   ],
   "keyFindings": [
    {
-    "finding": "Banks filed about 521,000 check fraud reports in 2024, the first drop since 2020",
-    "publisher": "American Banker (FinCEN data)",
-    "link": "https://www.americanbanker.com/news/fraud-and-scams-plateaued-but-got-more-expensive-in-2024"
+    "finding": "Financial companies filed about 476,000 check fraud reports in 2025, 8.7% fewer than in 2024",
+    "publisher": "EPCOR (FinCEN data)",
+    "link": "https://community.epcor.org/blogs/trevor-witchey/2026/03/02/2025-sar-data-across-payment-systems"
    }
   ],
   "sources": [
@@ -6002,6 +6002,27 @@
     "link": "https://www.corporateone.coop/resources/newsletter/march-2025-epcor-sar-data",
     "date": "Mar 31, 2025",
     "type": "Company or trade blog"
+   },
+   {
+    "supports": "475,878 suspicious activity reports about checks were filed in 2025, down 8.7%",
+    "publisher": "EPCOR (payments association)",
+    "link": "https://community.epcor.org/blogs/trevor-witchey/2026/03/02/2025-sar-data-across-payment-systems",
+    "date": "Mar 2, 2026",
+    "type": "Company or trade blog"
+   },
+   {
+    "supports": "Another count: 682,276 check fraud reports in 2024, up from 665,505 in 2023",
+    "publisher": "Thomson Reuters Institute",
+    "link": "https://www.thomsonreuters.com/en/institute/articles/sars-report-2024",
+    "date": null,
+    "type": "Company or trade blog"
+   },
+   {
+    "supports": "DataVisor: raised $40 million led by Brighton Park Capital",
+    "publisher": "Brighton Park Capital",
+    "link": "https://www.bpc.com/insights/datavisor-announces-40-million-strategic-growth-investment-led-by-brighton-park-capital",
+    "date": "Dec 14, 2022",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [
@@ -18236,9 +18257,9 @@
   "whyTheyFallShort": "Human narration is slow and costly, older computer voices are tiring to hear, and most backlist and niche titles never get an audio version.",
   "whyNow": "AI voices now sound close to human, and audiobook platforms have opened AI narration to publishers and authors.",
   "whatsUnsolved": "Whether listeners accept AI narration, and whether quality holds up for complex or emotional books.",
-  "howAIIsUsed": "AI voice models turn a book's text into natural-sounding narration in many voices and languages in hours, at a small part of studio cost.",
+  "howAIIsUsed": "AI voice models turn a book's text into natural-sounding narration in many voices and languages. Someone has to supply the book's text first.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "AI narration is spreading, but we found no independent study of how many more accessible books it has produced or how readers rate them.",
+  "whyThatAnswer": "AI narration is spreading, but we found no outside test of how well blind readers follow a book in an AI voice, and no count of how many more accessible books it has produced.",
   "startups": [
    {
     "name": "ElevenLabs",
@@ -18262,9 +18283,9 @@
      "amountUSD": null,
      "round": null,
      "leadInvestor": null,
-     "otherInvestors": null,
-     "date": null,
-     "source": "https://developer.apple.com/news/?id=xjifig9f",
+     "otherInvestors": "Dylan Field",
+     "date": "Dec 16, 2025",
+     "source": "https://speechify.com/en/news/speechify-welcomes-dylan-field-founder-and-ceo-of-figma-as-an-investor/",
      "whatTheFigureIs": "Not disclosed"
     }
    }
@@ -18318,6 +18339,13 @@
     "link": "https://developer.apple.com/news/?id=xjifig9f",
     "date": "Mar 3, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Speechify: raised money from Dylan Field, amount not disclosed",
+    "publisher": "Speechify",
+    "link": "https://speechify.com/en/news/speechify-welcomes-dylan-field-founder-and-ceo-of-figma-as-an-investor/",
+    "date": "Dec 16, 2025",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [
@@ -30134,12 +30162,12 @@
   "whoHasIt": "Anyone who uses satellites, including for GPS, weather and internet. A 2024 estimate counted about 54,000 objects bigger than 10 cm around Earth. Only about 9,300 were working satellites.",
   "rootCause": "Many more launches. In 2025, there were over 300 launches and 4,000 new satellites, and not enough old ones leave crowded orbits.",
   "currentSolutions": "Radar and telescopes that track objects, satellites that move out of the way, rules for removing old satellites, and cleanup missions.",
-  "whyTheyFallShort": "Dodging is becoming constant. SpaceX's Starlink satellites made about 207,000 avoidance moves in six months, up from about 149,000 in the six months before.",
+  "whyTheyFallShort": "Dodging is becoming constant. SpaceX's Starlink satellites made about 207,000 avoidance moves in six months, up from about 149,000 in the six months before. Some were around other satellites, not junk.",
   "whyNow": "The European Space Agency says junk would keep growing even if launches stopped, because old pieces break into more pieces.",
   "whatsUnsolved": "Small pieces and cleanup. About 1.2 million pieces are 1 to 10 cm wide, and most are too small to track. Removing junk is still mostly in testing.",
   "howAIIsUsed": "AI and machine learning help track junk with radar, predict close passes between objects and decide which ones to watch most closely.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Tracking companies say AI improves their data, but there is no outside study of results, and the number of dodges keeps rising.",
+  "isItWorking": "Not working yet",
+  "whyThatAnswer": "In outside tests by NASA, ESA and a Singapore university, AI was mostly no better than simple methods at telling dangerous close passes from safe ones. We found no outside test of the AI in the products on sale.",
   "startups": [
    {
     "name": "LeoLabs",
@@ -30212,6 +30240,27 @@
     "link": "https://www.cbinsights.com/compare/exoanalytic-solutions-vs-slingshot-aerospace",
     "date": "2026",
     "type": "Company database or review site"
+   },
+   {
+    "supports": "Tests of AI for sorting close passes, against current methods",
+    "publisher": "NASA",
+    "link": "https://ntrs.nasa.gov/citations/20250008251",
+    "date": "2025",
+    "type": "Government"
+   },
+   {
+    "supports": "Contest results: AI against a simple rule",
+    "publisher": "European Space Agency (preprint)",
+    "link": "https://arxiv.org/abs/2008.03069",
+    "date": "Oct 2020",
+    "type": "Research"
+   },
+   {
+    "supports": "AI and a simple rule tied at sorting dangerous passes from safe ones",
+    "publisher": "National University of Singapore (preprint)",
+    "link": "https://arxiv.org/abs/2612.29969",
+    "date": "Dec 18, 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [

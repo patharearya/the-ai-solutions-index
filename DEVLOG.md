@@ -146,8 +146,39 @@ A separate reviewer (the Impeccable finish reviewer) worked from screenshots of 
 
 `DESIGN.md` now records the colors, fonts, layout rules and choices to keep. Update it when the look changes.
 
-## Next
+## 2026-12-29: where the project stands
 
-1. "Report a mistake" form link on the About page.
-2. Look at the new field names on a real phone. Arya opened the site on a phone on 2026-12-29, before these fixes, and it worked.
-3. Posts for the launch topics: Chips & quantum, Government, Consumer & media.
+Not a defect. All 271 problem pages, the design review fixes and `DESIGN.md` are on GitHub (`745f797`). Arya tried the site on a phone after the review fixes, including the new field names, and it looks good. Only P106 has a story.
+
+## Next: the launch stories
+
+Not started. Arya wants to begin these in a new session. The launch fields have 24 problems, and none has a story:
+
+- **Chips & quantum (3):** P132, P133, P178
+- **Government (9):** P058, P059, P060, P061, P062, P063, P064, P275, P276
+- **Consumer & media (12):** P117, P118, P119, P144, P155, P156, P157, P182, P193, P194, P195, P243
+
+**Start here:** read the sources for the three Chips & quantum problems, suggest which one to write first and its main idea, and wait for Arya's OK before writing. This was suggested on 2026-12-29 but not agreed yet. Finish one story and get it approved before starting more.
+
+**Read first:**
+
+- `posts/P106.md`: the approved example, about 1,150 words, built around one idea
+- `../problem-site-handoff/docs/blog-template.md` and `source-rules.md`
+- The problem's entry in `website-data/problems.json`. Never change that file.
+
+**For each story:**
+
+1. Open and read every source it uses. Look for the sample size and the study's own warnings. P106 had a date we couldn't support and a study that was weaker than it sounded.
+2. Write `posts/<id>.md` with the same fields at the top as P106. Put sources that aren't in `problems.json` under `sources`.
+3. Run `python tools/check_posts.py posts --links`. It checks length, sections, startups and numbers. It can't tell whether a story is true.
+4. Run `npm run build` and look for "Complete!". The page, its "Read the story" button and its smaller sources list update on their own.
+5. Show Arya the page with `npm run dev -- --port 4391`.
+
+**Using several agents:** Arya asked about this. The suggestion was to try two or three stories first and check the quality, because each one still needs a careful review. Not decided.
+
+**Also open:**
+
+- "Report a mistake" form link for the About page. Arya is providing it.
+- The home page paused for 691 ms while loading when last measured on 2026-12-28.
+- Before the repo goes public: remove the practice lines in `README.md`, and check `tools/`, the notes in `problems.json` and the git history for anything private.
+- Run `npm audit` again before launch.

@@ -721,7 +721,11 @@ export function createCity(canvas, { fields, problems, reduced, onFrame }) {
       if (i === active) goal = 2.6;
       aOn.array[i] += (goal - aOn.array[i]) * (reduced ? 1 : 1 - Math.exp(-dt * 7));
     }
-    beams.forEach(([u, i]) => { u.value = Math.min(aOn.array[i], 1.2); });
+    // with one problem open, another problem's beam would shine over its window in the wrong color
+    beams.forEach(([u, i]) => {
+      const goal = focus?.window != null && focus.window !== i ? 0 : Math.min(aOn.array[i], 1.2);
+      u.value += (goal - u.value) * (reduced ? 1 : 1 - Math.exp(-dt * 7));
+    });
     aOn.needsUpdate = gOn.needsUpdate = true;
     if (!reduced) { turning.forEach((t) => { t.m.rotation[t.axis] += t.speed * dt; }); }
     if (!reduced) live.forEach((f) => f(time.value));

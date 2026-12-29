@@ -34,7 +34,8 @@ const { title, description, layout } = Astro.props;
 
 <style is:global>
   *, *::before, *::after { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; background: #fafbf6; color-scheme: light; scroll-behavior: smooth; }
+  html { -webkit-text-size-adjust: 100%; background: #fafbf6; color-scheme: light; scroll-behavior: smooth; scrollbar-color: #5f8a7b #eef2e8; }
+  ::selection { background: #1f5a4c; color: #f1f4e8; }
   body { --side: clamp(1.25rem, 4.5vw, 4.5rem); --soft: #34524b; --panel: #eef2e8; margin: 0; padding: 0 var(--side) 2.5rem; color: #0b2925; font: 1.0625rem/1.5 "Instrument Sans Variable", system-ui, sans-serif; }
   a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
   a:hover { color: #14532d; text-decoration-thickness: 2px; }
@@ -49,7 +50,7 @@ const { title, description, layout } = Astro.props;
   .brand { font-size: 1.375rem; font-weight: 500; line-height: 1.2; letter-spacing: -0.01em; text-decoration: none; }
   .crumbs { font-size: 0.9375rem; }
   .head { margin-top: clamp(2rem, 6vh, 4rem); }
-  .head h1 { margin: 0.75rem 0 0; font-size: clamp(2.4rem, 5vw, 4.5rem); font-weight: 300; line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
+  .head h1 { margin: 1.25rem 0 0; font-size: clamp(2.4rem, 5vw, 4.5rem); font-weight: 300; line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
   .head h1 + p { margin: 1rem 0 0; }
   footer { margin-top: 2rem; }
   footer p { margin: 1.5rem 0 0; font-size: 0.9375rem; color: var(--soft); }
@@ -57,6 +58,10 @@ const { title, description, layout } = Astro.props;
   .grid { display: grid; grid-template-columns: minmax(0, 42rem); justify-content: center; gap: 2rem clamp(2rem, 4vw, 4rem); align-items: start; }
   [data-layout="story"] .head, [data-layout="story"] footer { max-width: 42rem; margin-inline: auto; }
   [data-layout="story"] .head h1 { font-size: clamp(2.2rem, 4.2vw, 3.75rem); line-height: 1.04; }
+  [data-layout="story"] .head h1.long { font-size: clamp(1.75rem, 3.1vw, 2.75rem); line-height: 1.12; letter-spacing: -0.02em; }
+  .diamonds { list-style: none; margin: 0; padding: 0; }
+  .diamonds li { position: relative; padding: 0.3rem 0 0.3rem 1.4rem; }
+  .diamonds li::before { content: ""; position: absolute; left: 0.15rem; top: 0.85rem; width: 0.45rem; height: 0.45rem; border-radius: 1px; background: #1f5a4c; transform: rotate(45deg); }
   .quick { border-radius: 0.45rem; overflow: hidden; background: var(--panel); }
   .quick h2 { margin: 0; padding: 0.8rem 1.25rem; font-size: 1.3rem; font-weight: 400; background: #1f5a4c; color: #f1f4e8; }
   .quick dl { margin: 0; padding: 1rem 1.25rem 1.15rem; }

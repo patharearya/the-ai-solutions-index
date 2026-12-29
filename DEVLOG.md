@@ -127,9 +127,26 @@ Not a defect. Every problem now has a page, and the "does this one have a page?"
 - **Checked on the full build:** 271 problem pages, 3,090 internal links, none broken. The link checker did fail when one page was removed from a copy. On all 271 pages, at 1288 x 720 and 390 x 800, Quick look stays clear of the Sources line and nothing is too wide.
 - **City cards:** all 271 lead to the right page. That test ran in a hidden browser, which showed the plain version of the home page instead of the 3D city. One card was then tested in the 3D city in a normal browser window.
 
+## 2026-12-29: final design review
+
+A separate reviewer (the Impeccable finish reviewer) worked from screenshots of the home, field, problem and About pages at desktop and phone sizes. It asked for eight fixes. After the fixes it scored all eight resolved, and its verdict was "ship". That covers those eight fixes, not a second full review.
+
+**What was wrong, and the fix:**
+
+- **Phone, one problem open:** the chosen window was dimmer than its neighbors, because the dark layer behind the text also covered it. The layer now ends at the search box.
+- **Green beam:** the "Working well" beam of one problem shone over another problem's window and turned a blue one green. It now fades while a different problem is open (`city.js`).
+- **Phone, no field names:** names were switched off on small screens. The field nearest the middle now gets its name first, then any that fit around it. A test drag across the city showed all 13.
+- **Search list over the color key:** the list's height was a guess in the CSS. `fitResults` in `home.js` now measures the space. It stops 20 px above the key at 1440 x 900, 1288 x 640, 390 x 844 and 390 x 667.
+- **Quick look without a post:** "The problem" showed the cause. Arya chose to change the label to "Why it happens".
+- **Long titles:** the longest is 150 characters. Titles over 70 characters are now smaller.
+- **Links jammed against titles,** and browser-default colors on the search ×, scrollbar and selected text.
+- **Extras:** diamond bullets on problem pages, thicker lines between facts, a smoother slide on "Pick a field", and field lists in order of size.
+
+**Our own fixes caused three small problems:** a cut-off field name under the search list on a short phone, a shadow that dimmed the color key, and a stray dot starting a line under "Key findings". The first came up when checking the new screenshots, and the reviewer found the other two. Look again after every round of fixes.
+
 ## Next
 
 1. "Report a mistake" form link on the About page.
-2. Test on a real phone.
-3. Impeccable finish review and `DESIGN.md`.
+2. Write `DESIGN.md`.
+3. Look at the new field names on a real phone. Arya opened the site on a phone on 2026-12-29, before these fixes, and it worked.
 4. Posts for the launch topics: Chips & quantum, Government, Consumer & media.

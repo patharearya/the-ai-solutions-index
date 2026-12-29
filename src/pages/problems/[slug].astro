@@ -52,7 +52,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     <a href={url(`/fields/${field.slug}/#${topic.slug}`)}>{topic.name}</a>
   </nav>
 
-      <h1>{title}</h1>
+      <h1 class:list={{ long: title.length > 70 }}>{title}</h1>
       <p>{minutes}-minute read · {fm ? `Last checked ${longDate(fm.lastChecked)}` : "Summary of our research"}</p>
   </Fragment>
 
@@ -60,7 +60,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     <aside class="quick" aria-label="Quick look">
       <h2>Quick look</h2>
       <dl>
-        <dt>The problem</dt><dd class="line">{fm?.quickProblem ?? p.rootCause}</dd>
+        <dt>{post ? "The problem" : "Why it happens"}</dt><dd class="line">{fm?.quickProblem ?? p.rootCause}</dd>
         <dt>How AI is used</dt><dd class="line">{p.howAIIsUsed}</dd>
         <dt>Who's on it</dt><dd>{andList(startups.map((s) => s.name))}</dd>
         <dt>Is it working?</dt><dd><i class="dot" style={dot}></i>{p.isItWorking}</dd>
@@ -83,8 +83,8 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     {!post && (
       <>
         <h2 id="findings">Key findings</h2>
-        <ul class="findings">
-          {p.keyFindings.map((k) => <li>{k.finding} <span class="src">· <a href={k.link}>{k.publisher}</a></span></li>)}
+        <ul class="diamonds">
+          {p.keyFindings.map((k) => <li>{k.finding}&nbsp;<span class="src">· <a href={k.link}>{k.publisher}</a></span></li>)}
         </ul>
       </>
     )}
@@ -115,7 +115,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     {more.length > 0 && (
       <>
         <h2>More problems in {p.topic}</h2>
-        <ul class="more">
+        <ul class="diamonds">
           {more.map((m) => <li><a href={url(`/problems/${m.slug}/`)}>{m.problem}</a></li>)}
         </ul>
       </>
@@ -143,7 +143,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
   .prose :global(p) { margin: 0 0 1.1rem; }
   .prose :global(em) { color: var(--soft); }
   .prose :global(h2), .below h2 { scroll-margin-top: 1.5rem; }
-  .fact { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.25rem 1.5rem; padding: 1.15rem 0 1.3rem; background: linear-gradient(90deg, #1f5a4c, #e0a27c 55%, rgb(224 162 124 / 0.45)) top / 100% 1px no-repeat; }
+  .fact { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.25rem 1.5rem; padding: 1.15rem 0 1.3rem; background: linear-gradient(90deg, #1f5a4c, #e0a27c 55%, rgb(224 162 124 / 0.45)) top / 100% 2px no-repeat; }
   .fact h2 { margin: 0; font-size: 1.3rem; font-weight: 400; line-height: 1.25; color: #1f5a4c; text-wrap: balance; }
   .fact p { margin: 0; font-size: 1.125rem; line-height: 1.6; }
   .fact .status { font-weight: 600; }
@@ -159,8 +159,6 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
   .co { font-weight: 600; }
   .co-note { margin-left: 0.5rem; font-weight: 400; color: var(--soft); }
   .caveat { font-size: 0.9375rem; }
-  .more, .findings { padding-left: 1.25rem; margin: 0; }
-  .more li, .findings li { margin: 0.3rem 0; }
   /* like the references in a research paper: small, in columns, across the full page width.
      Kept outside .grid: Quick look can slide anywhere inside .grid, so in there it would cross this line */
   .refs { max-width: 42rem; margin: 2rem auto 0; padding-top: 1.25rem; border-top: 1px solid rgb(11 41 37 / 0.35); }

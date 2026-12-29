@@ -36,7 +36,7 @@ def check(path, test_links):
     if meta.get("isItWorking") and meta["isItWorking"] != p["isItWorking"]:
         bad.append(f"isItWorking should be '{p['isItWorking']}'")
     words = len(plain(body).replace("#", " ").replace("*", " ").split())
-    if not 550 <= words <= 650: bad.append(f"{words} words (needs 550 to 650)")
+    if not 1000 <= words <= 1500: bad.append(f"{words} words (needs 1,000 to 1,500)")
     low = body.lower().replace("\u2019", "'")
     for s in SECTIONS:
         if not re.search(r"^## .*" + re.escape(s), low, re.M): bad.append(f"missing section: {s}")

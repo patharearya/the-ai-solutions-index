@@ -1,0 +1,57 @@
+---
+import "@fontsource-variable/newsreader/opsz.css";
+import "@fontsource-variable/instrument-sans/wght.css";
+import "../styles/sky.css";
+import { SITE_NAME, url } from "../lib/site.js";
+// slots: "head" goes on the night sky, "foot" goes above the footer note
+const { title, description, layout } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a2826" />
+  <link rel="icon" type="image/svg+xml" href={url("/favicon.svg")} />
+  <title>{`${title} · ${SITE_NAME}`}</title>
+  {description && <meta name="description" content={description} />}
+</head>
+<body data-layout={layout}>
+  <header class="sky">
+    <div class="bar">
+      <a class="brand" href={url("/")}>{SITE_NAME}</a>
+      <nav aria-label="Site"><a href={url("/#q")}>Search</a><a href={url("/about/")}>About</a></nav>
+    </div>
+    <div class="head"><slot name="head" /></div>
+  </header>
+  <main><slot /></main>
+  <footer>
+    <slot name="foot" />
+    <p>For information only, not advice. We don’t tell anyone what to build or invest in.</p>
+  </footer>
+</body>
+</html>
+
+<style is:global>
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; background: #fafbf6; color-scheme: light; scroll-behavior: smooth; }
+  body { --side: clamp(1.25rem, 4.5vw, 4.5rem); --soft: #34524b; --panel: #eef2e8; margin: 0; padding: 0 var(--side) 2.5rem; color: #0b2925; font: 1.0625rem/1.5 "Instrument Sans Variable", system-ui, sans-serif; }
+  a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+  a:hover { color: #14532d; text-decoration-thickness: 2px; }
+  :focus-visible { outline: 2px solid #14532d; outline-offset: 3px; border-radius: 4px; }
+  h1, h2, .brand { font-family: "Newsreader Variable", Georgia, serif; }
+  .sky { margin: 0 calc(-1 * var(--side)) 2rem; padding: 1.5rem var(--side) 2.25rem; }
+  .sky a:hover { color: #ffca7a; }
+  .sky :focus-visible { outline-color: #ffca7a; }
+  .bar { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .bar nav { display: flex; gap: 1.5rem; }
+  .bar nav a { text-decoration: none; }
+  .brand { font-size: 1.375rem; font-weight: 500; line-height: 1.2; letter-spacing: -0.01em; text-decoration: none; }
+  .crumbs { font-size: 0.9375rem; }
+  .head { margin-top: clamp(2rem, 6vh, 4rem); }
+  .head h1 { margin: 0.75rem 0 0; font-size: clamp(2.4rem, 5vw, 4.5rem); font-weight: 300; line-height: 1; letter-spacing: -0.03em; text-wrap: balance; }
+  .head h1 + p { margin: 1rem 0 0; }
+  footer { margin-top: 2rem; }
+  footer p { margin: 1.5rem 0 0; font-size: 0.9375rem; color: var(--soft); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>

@@ -160,9 +160,6 @@ function showDay(day) {
   stage.style.setProperty("--dawn-text", fade(0.66, 0.82, day).toFixed(3));
   stage.classList.toggle("dawn", day > 0.52);
 }
-document.querySelectorAll("[data-field]").forEach((b) => {
-  b.onclick = () => { scrollTo({ top: Math.min(scrollY, dayEnd()), behavior: reduced ? "auto" : "smooth" }); openField(+b.dataset.field); };
-});
 
 // ---------- the scene
 const marks = fields.map((f, i) => {

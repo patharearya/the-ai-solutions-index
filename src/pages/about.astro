@@ -1,0 +1,45 @@
+---
+import Page from "../layouts/Page.astro";
+import problems from "../../website-data/problems.json";
+import fields from "../../website-data/fields.json";
+import { url } from "../lib/site.js";
+const startups = new Map(problems.flatMap((p) => p.startups.map((s) => [s.name, s])));
+const onMap = [...startups.values()].filter((s) => s.foundOnDealroomMap).length;
+const sources = new Set(problems.flatMap((p) => p.sources.map((s) => s.link))).size;
+const maps = new Set(problems.flatMap((p) => p.dealroomMaps.map((m) => m.link))).size;
+const unproven = problems.filter((p) => p.isItWorking === "Not proven yet").length;
+const num = (n) => n.toLocaleString("en-US");
+---
+<Page title="About" description="What The Problem Index is, how the research was done, and what it can’t tell you.">
+  <Fragment slot="head">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href={url("/#fields")}>Home</a> <span aria-hidden="true">›</span> <span aria-current="page">About</span></nav>
+    <h1>About</h1>
+    <p>What this site is, and how we did the research.</p>
+  </Fragment>
+  <div class="text">
+    <h2>What this is</h2>
+    <p>The Problem Index is a free website about real problems people face at work and in daily life, and the US startups using AI to work on them. It covers {num(problems.length)} problems in {fields.length} fields and {num(startups.size)} startups. It’s for students and people starting a company.</p>
+
+    <h2>How the research was done</h2>
+    <p>We looked for facts in government data, research, industry surveys and news. Company announcements were used for funding and for what a product does. A small share comes from company databases and trade blogs. We used {num(sources)} sources in all, and each finished problem page links to its own so you can check them.</p>
+    <p>We used AI to help with the research and with writing the posts.</p>
+
+    <h2>What “Is it working?” means</h2>
+    <p>It’s our reading of the evidence we found. For {unproven} of the {num(problems.length)} problems the answer is “Not proven yet”. Often the only claims that a tool works come from the company selling it.</p>
+
+    <h2>What to keep in mind</h2>
+    <p>Startups get sold, close and raise money all the time, so some details will go out of date. Funding is the latest round we could find, not the total raised. Some problems use older numbers because we didn’t find a newer US one.</p>
+    <p>This site is for information only, not advice. We don’t tell anyone what to build or invest in.</p>
+
+    <h2>Credit to Dealroom</h2>
+    <p>Market maps published on <a href="https://dealroom.co/market-maps/">Dealroom</a> helped us find topics and startups. {num(onMap)} of the {num(startups.size)} startups were on those maps, and each finished problem page credits the maps it used, {maps} in all. The facts come from public sources.</p>
+
+    <h2 id="report">Report a mistake</h2>
+    <p>We’re setting up a form for this. It isn’t ready yet.</p>
+  </div>
+</Page>
+<style>
+  .text { max-width: 42rem; }
+  h2 { margin: 2rem 0 0.4rem; font-size: 1.6rem; font-weight: 400; line-height: 1.2; }
+  p { margin: 0 0 0.9rem; line-height: 1.65; }
+</style>

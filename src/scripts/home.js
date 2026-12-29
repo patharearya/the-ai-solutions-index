@@ -134,7 +134,18 @@ document.addEventListener("pointerdown", (e) => {
   if (results.hidden || e.target.closest("#search")) return;
   closeResults(); input.value = ""; render();
 });
+// left and right step through the open problem's field, in the same order as its list, and wrap around
+function stepProblem(by) {
+  const here = problems.flatMap((p, i) => (p.f === field ? [i] : []));
+  const order = [...new Set(here.map((i) => problems[i].topic))].flatMap((t) => here.filter((i) => problems[i].topic === t));
+  const onCard = card.contains(document.activeElement);
+  openProblem(order[(order.indexOf(pinned) + by + order.length) % order.length]);
+  if (onCard) card.querySelector("button").focus({ preventScroll: true }); // the card was redrawn
+}
 document.addEventListener("keydown", (e) => {
+  if ((e.key === "ArrowLeft" || e.key === "ArrowRight") && pinned >= 0 && !e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey && !(e.target === input && input.value)) {
+    e.preventDefault(); stepProblem(e.key === "ArrowRight" ? 1 : -1); return;
+  }
   if (e.key !== "Escape") return;
   if (pinned >= 0) closeProblem();
   else if (input.value) { input.value = ""; render(); closeResults(); }
@@ -147,9 +158,15 @@ const journey = $("journey");
 const dayEnd = () => journey.offsetHeight - stage.offsetHeight;
 const readScroll = () => city?.setDay(dayEnd() > 0 ? scrollY / dayEnd() : 0);
 addEventListener("scroll", readScroll, { passive: true });
-addEventListener("resize", readScroll);
-// while a field is open, the page and the time of day stay put
-const hold = (on) => document.documentElement.classList.toggle("held", on);
+addEventListener("resize", () => { if (field != null) fillView("instant"); readScroll(); });
+// while a field is open, the page and the time of day stay put. Scrolling is locked, so the city has to fill the view
+// first, and nothing below it may take the focus and drag the page down.
+const fillView = (behavior) => { if (scrollY > dayEnd()) scrollTo({ top: dayEnd(), behavior }); };
+function hold(on) {
+  document.documentElement.classList.toggle("held", on);
+  $("fields").inert = on;
+  if (on) fillView(reduced ? "instant" : "smooth");
+}
 const fade = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 let shownDay = -1;
 function showDay(day) {

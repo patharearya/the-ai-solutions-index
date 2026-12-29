@@ -1,2 +1,2 @@
-/* the city's night sky, with its sunrise in the far corner */
-.sky { color: #f1f4e8; background: radial-gradient(min(34rem, 38vw) min(15rem, 30vw) at 100% 100%, #e9b48f, rgb(214 164 140 / 0.55) 38%, transparent 75%), linear-gradient(100deg, #0a2826 30%, #1d3a50 75%, #4d6270); }
+/* the city's night sky */
+.sky { color: #f1f4e8; background: linear-gradient(100deg, #0a2826 30%, #1d3a50 75%, #4d6270); }

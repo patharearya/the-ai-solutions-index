@@ -212,27 +212,40 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **Also found:** The workbook's log shows some sources from the first research were read only in search results and never opened. Most sources have no note either way. That's why each writer opens every source again.
 
+## 2026-12-29: right numbers that gave the wrong idea
+
+**What broke:** In ten batches written while Arya was away, the fact checker found something to correct every time.
+
+**First diagnosis:** We expected wrong numbers.
+
+**What settled it:** Most of the numbers matched their sources. What was missing was the condition around them. P227 said a camera-only robot lit a match "20% at best", but another version in the same paper reached 40%. P205 compared whole sentences with single words. P212 said AI overstated effects without saying people did too.
+
+**Fix:** Each kind of mistake became a rule in `../problem-site-handoff/docs/writer-lessons.md`, which every writer now reads. The checker stays in every batch.
+
+**Watch for:** "At best", "only" and "never" need a search of the whole paper.
+
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. P106, P206, P113, P053, P248, P239, P261 and P065 are written, so 263 are left. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 38 are written, so 233 are left. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
 
 **Start here in the next session:** No batch is running. Batches need Arya's go.
 
-The first full batch with the rating step (P239, P261, P065) is finished, and its labels and data fixes are in the workbook. Next is another batch of three:
+Batches 2 to 11 (30 stories) are finished, and their 16 label changes and data fixes are in the workbook. Next is another batch of three:
 
 1. When Arya says go, run a batch of three with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
-2. P108 is pending. If Arya saves the UiTM paper (https://ir.uitm.edu.my/id/eprint/149263/) in the research folder, read it and rate P108 again. This doesn't hold up the batches.
+2. Skip P196 (drones near airports). A safety filter stopped its writer partway, and Arya chose to leave it for now.
+3. Before launch, go through the "To do" rows in the workbook's Weak points tab. They include court dates, a possible sale of Ottonomy, and links that stopped working.
 
 The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.
 
-New in the next batch: blocked pages may be read in Arya's Chrome, and each story gets a record of how its sources were read. Both rules are in `../problem-site-handoff/docs/source-rules.md`. The Chrome route hasn't been tried yet, so test it on one page before starting the writers.
+Blocked pages may be read in Arya's Chrome, and each story gets a record of how its sources were read. Both rules are in `../problem-site-handoff/docs/source-rules.md`.
 
 **Read first:**
 
-- `../problem-site-handoff/docs/batch-process.md`, `writer-brief.md` and `rater-brief.md`
+- `../problem-site-handoff/docs/batch-process.md`, `writer-brief.md`, `writer-lessons.md`, `rater-brief.md` and `checker-brief.md`
 - `RATING.md`: how "Is it working?" is decided
 - `posts/P106.md`: the approved example, about 1,150 words, built around one idea
 - `../problem-site-handoff/docs/blog-template.md` and `source-rules.md`

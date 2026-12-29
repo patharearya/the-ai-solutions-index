@@ -739,10 +739,10 @@
   "currentSolutions": "Eye-tracking keyboards, letter boards, switch devices, and brain-computer interfaces whose AI models turn brain signals into text, speech or cursor movement.",
   "whyTheyFallShort": "Eye-tracking and letter boards are slow and tiring. Most brain implants are still in small trials, need surgery, and are not yet sold.",
   "whyNow": "AI decoders have become far more accurate, and the FDA has approved several company trials of brain implants since 2025.",
-  "whatsUnsolved": "Long-term safety and reliability of implants in many patients, and whether insurers will pay.",
+  "whatsUnsolved": "Synchron stopped adding people to its trial in November 2026 because of a cable problem. Long-term safety and reliability of implants in many patients, and whether insurers will pay.",
   "howAIIsUsed": "Implanted sensors record brain activity, and AI models learn each person's patterns to turn attempted speech or movement into text, a synthetic voice or computer commands.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "An academic trial decoded one man's speech with about 97% accuracy, but the companies' own devices are still in early trials.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "One man with ALS has used an academic implant at home for about 3,800 hours and kept a full-time job. Only a few people have been tested, and the two companies' own devices are still in early trials.",
   "startups": [
    {
     "name": "Synchron",
@@ -775,7 +775,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "A UC Davis brain implant decoded a man with ALS speech at about 97% accuracy in an academic trial",
+    "finding": "A UC Davis brain implant decoded one man with ALS at about 97% accuracy on set sentences in an academic trial",
     "publisher": "New England Journal of Medicine (Card and others, UC Davis)",
     "link": "https://pubmed.ncbi.nlm.nih.gov/39141853/"
    }
@@ -815,6 +815,20 @@
     "link": "https://www.cdc.gov/als/dashboard/",
     "date": "2026",
     "type": "Government"
+   },
+   {
+    "supports": "About 3,800 hours of home use by one man with ALS",
+    "publisher": "Research study (PubMed Central)",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375540/",
+    "date": "Jun 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Synchron stopped adding people to its trial",
+    "publisher": "Medical Daily",
+    "link": "https://www.medicaldaily.com/synchron-pauses-wireless-brain-implant-trials-481309",
+    "date": "Nov 17, 2026",
+    "type": "News"
    }
   ],
   "dealroomMaps": [
@@ -2153,15 +2167,15 @@
   "topic": "Genetics and genomics",
   "rankInTopic": 1,
   "problem": "People with rare genetic diseases often wait years for a diagnosis, even after their DNA is sequenced",
-  "whoHasIt": "Rare disease patients and genetic testing labs. About 25 to 30 million Americans have a rare disease, and surveys find the search for a diagnosis takes 7.6 years on average in the US.",
-  "rootCause": "About 80% of rare diseases are genetic, but each person has thousands of gene variants. Linking one to a disease means searching millions of scientific papers, and many variants have never been studied.",
+  "whoHasIt": "Rare disease patients and genetic testing labs. About 25 to 30 million Americans have a rare disease, and older patient surveys put the search for a diagnosis at 7.6 years on average in the US. A 2024 European study found 4.7.",
+  "rootCause": "About 80% of rare diseases are genetic, but each person has thousands of gene variants. Linking one to a disease means searching millions of scientific papers, and many variants have never been studied. Labs often aren't paid to recheck old results.",
   "currentSolutions": "Genetic testing, expert geneticists, shared databases like ClinVar, and AI search engines that scan the medical literature for evidence on each variant.",
   "whyTheyFallShort": "Experts are scarce and reviews take hours per case. Many results come back uncertain. Key evidence is buried in papers that labs can't read in time.",
   "whyNow": "Genome sequencing now costs around $1,000, so labs face far more data, and AI can now read research papers at scale.",
   "whatsUnsolved": "How much AI literature search raises diagnosis rates in real labs, judged independently.",
   "howAIIsUsed": "AI reads millions of genetics papers to find every mention of each disease, gene and variant, so lab experts can judge a patient's variants faster with experts checking the results.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Many labs use Genomenon's tool, but we found no independent study showing higher diagnosis rates.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a 2026 study, an AI model helped find a diagnosis for 18 of 376 unsolved cases, 11 of them new. OpenAI supported the testing, and there was no comparison with an ordinary recheck. We found no outside study showing higher diagnosis rates with either startup.",
   "startups": [
    {
     "name": "Genomenon",
@@ -2248,6 +2262,20 @@
     "link": "https://vcbeast.com/deals/genomenon-form-d-2026-07-15",
     "date": "Jul 30, 2026",
     "type": "Company database or review site"
+   },
+   {
+    "supports": "AI helped find a diagnosis in 18 of 376 unsolved cases",
+    "publisher": "NEJM AI study (Boston Children's Hospital, supported by OpenAI)",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13417654/",
+    "date": "2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Average time to diagnosis was 4.7 years in Europe",
+    "publisher": "European patient survey study",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11369105/",
+    "date": "2024",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -4094,15 +4122,15 @@
   "topic": "Medical imaging AI",
   "rankInTopic": 3,
   "problem": "Dentists miss many early cavities on X-rays, and different dentists often read the same image differently",
-  "whoHasIt": "Dental patients, dentists and dental insurers. A review found X-rays caught only about 24% of cavities between teeth in clinical studies.",
+  "whoHasIt": "Dental patients, dentists and dental insurers. A review found X-rays caught only about 24% of decay between teeth, counting the very early kind, in clinical studies.",
   "rootCause": "Early decay shows as faint shading on X-rays, reading is subjective, and busy dentists review images quickly.",
   "currentSolutions": "Dentist reading of bitewing X-rays, visual exams, second opinions, and AI that marks likely decay and bone loss on X-rays.",
   "whyTheyFallShort": "Missed early decay can grow into bigger fillings or root canals, and disagreement makes treatment and insurance reviews inconsistent.",
   "whyNow": "FDA-cleared AI tools can now read dental X-rays, and dental groups and insurers are adopting them.",
   "whatsUnsolved": "Whether AI reduces missed decay without leading to more unneeded fillings.",
   "howAIIsUsed": "Computer vision models read dental X-rays, outline likely decay and bone loss, and show findings to dentists and insurers.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Studies suggest dental AI can help find early decay, but we found no independent study of Overjet's effect on patient outcomes.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In several outside tests, AI helped dentists find more early decay, but often with more false alarms, and one small study found no clear gain for general dentists. There is little evidence on whether it leads to better treatment.",
   "startups": [
    {
     "name": "Overjet",
@@ -4126,7 +4154,7 @@
      "amountUSD": 58000000,
      "round": "Series B",
      "leadInvestor": "Left Lane Capital",
-     "otherInvestors": "Smash Capital, Alpha Partners, Craft Ventures, Neotribe Ventures",
+     "otherInvestors": "Smash Capital, Alpha Partners, Craft Ventures, Neotribe Ventures, American Dental Association (joined later)",
      "date": "Jul 24, 2024",
      "source": "https://techcrunch.com/2024/07/24/pearl-raises-58m-to-help-dentists-make-better-diagnoses-using-ai",
      "whatTheFigureIs": "Latest round"
@@ -4135,7 +4163,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "X-rays caught only about 24% of cavities between teeth in clinical studies",
+    "finding": "X-rays caught only about 24% of decay between teeth, counting the very early kind, in clinical studies",
     "publisher": "Evidence-Based Dentistry (via PubMed)",
     "link": "https://pubmed.ncbi.nlm.nih.gov/27339235/"
    }
@@ -4189,6 +4217,20 @@
     "link": "https://techcrunch.com/2024/07/24/pearl-raises-58m-to-help-dentists-make-better-diagnoses-using-ai",
     "date": "Jul 24, 2024",
     "type": "News"
+   },
+   {
+    "supports": "The American Dental Association invested in Pearl and Overjet",
+    "publisher": "ADA News",
+    "link": "https://adanews.ada.org/ada-news/2024/december/ada-invests-in-pearl/",
+    "date": "Dec 2024",
+    "type": "News"
+   },
+   {
+    "supports": "Dentists tested with a German AI tool in Amsterdam",
+    "publisher": "Peer-reviewed study (PubMed Central)",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13688674/",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -6416,9 +6458,9 @@
   "whoHasIt": "Homeowners after damage, and insurers. In a 2026 JD Power study of 5,093 customers, final payment took 40.7 days on average.",
   "rootCause": "Claims need photos, inspections, repair estimates and many handoffs between the insurer, the customer and repair companies.",
   "currentSolutions": "Claims adjusters, outside claims companies, phone apps for photos and updates, approved repair networks, and AI that handles routine steps.",
-  "whyTheyFallShort": "Payment is getting faster (down 3.4 days in a year), but 34% of customers say their policy did not fully meet their expectations.",
+  "whyTheyFallShort": "Payment is getting faster (down 3.4 days in a year), but speed is only part of it: 34% of customers say their policy did not fully meet their expectations.",
   "whyNow": "Software can now judge damage photos and estimate costs. Partly because of this, the government expects jobs for claims workers to fall 6% from 2025 to 2035.",
-  "whatsUnsolved": "Settling claims fairly. California found 398 violations in 220 State Farm wildfire claims it checked. Los Angeles County sued the company, and in December 2026 asked a court to stop it from ending survivors' living expense payments. State Farm disputes the lawsuit's claims.",
+  "whatsUnsolved": "Settling claims fairly. California says it found 398 violations in 114 of the 220 State Farm wildfire claims it checked. Los Angeles County sued the company, and in December 2026 asked a court to stop it from ending survivors' living expense payments. State Farm disputes the lawsuit's claims.",
   "howAIIsUsed": "AI reads claim files, sums up documents, drafts messages and handles routine steps, so adjusters can close more claims.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Home claims got paid 3.4 days faster in a year, but the study did not say AI caused it. Results for AI tools come from the companies.",
@@ -7909,15 +7951,15 @@
   "topic": "Private credit and markets tech",
   "rankInTopic": 3,
   "problem": "Most business spreadsheets contain errors, and finance teams make big decisions on them",
-  "whoHasIt": "Analysts, investors and finance teams who build models in Excel. In field audits, 49 of 54 business spreadsheets had errors.",
+  "whoHasIt": "Analysts, investors and finance teams who build models in Excel. In a few small checks from 1997 to 2000, 49 of 54 business spreadsheets had errors. Dartmouth researchers later found wrong results in 43 of 50.",
   "rootCause": "Spreadsheet formulas have no built-in checks, one wrong cell spreads through linked sheets, and reviewers rarely trace every formula.",
   "currentSolutions": "Peer review, firm templates, audit add-ins, and AI agents inside Excel that build and check models and explain each step.",
-  "whyTheyFallShort": "Manual review misses errors in large models, and research finds people leave uncorrected mistakes in about 2% to 5% of formulas.",
+  "whyTheyFallShort": "Manual review misses errors in large models, and in one lab test, students working alone caught only 63% of the errors.",
   "whyNow": "AI agents can now read and edit spreadsheets directly, tracing formulas and flagging inconsistencies.",
   "whatsUnsolved": "Whether AI agents catch more errors than they introduce.",
   "howAIIsUsed": "An AI agent inside Excel builds and updates financial models, checks formulas, and shows its steps so analysts can review them.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Endex is an early product with strong backing, but no independent test of how many errors it catches or causes.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a December 2026 test, the best AI fully repaired 76 of 99 spreadsheets with planted mistakes, and the worst repaired 13. We found no outside test of Endex or Meridian, and nothing showing that finance teams end up with fewer errors.",
   "startups": [
    {
     "name": "Endex",
@@ -7925,7 +7967,7 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 14000000,
-     "round": "Seed",
+     "round": null,
      "leadInvestor": "OpenAI Startup Fund",
      "otherInvestors": "Neo",
      "date": "Aug 6, 2025",
@@ -7950,7 +7992,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "49 of 54 audited business spreadsheets had errors",
+    "finding": "49 of 54 business spreadsheets had errors in small checks from 1997 to 2000",
     "publisher": "Computerworld",
     "link": "https://www.computerworld.com/article/1704893/sidebar-oops.html"
    }
@@ -7997,6 +8039,20 @@
     "link": "https://techcrunch.com/2026/02/11/meridian-ai-raises-17-million-to-remake-the-agentic-spreadsheet/",
     "date": "Feb 11, 2026",
     "type": "News"
+   },
+   {
+    "supports": "43 of 50 working spreadsheets had at least one wrong result",
+    "publisher": "Dartmouth (Tuck School)",
+    "link": "https://mba.tuck.dartmouth.edu/spreadsheet/product_pubs_files/Errors.pdf",
+    "date": null,
+    "type": "Research"
+   },
+   {
+    "supports": "AI asked to find and fix planted mistakes in 99 financial models",
+    "publisher": "SpreadsheetBench 2",
+    "link": "https://spreadsheetbench.github.io/blog/spreadsheetbench-2-verified/",
+    "date": "Dec 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -9698,15 +9754,15 @@
   "topic": "Factory operations",
   "rankInTopic": 3,
   "problem": "Defects get out of the factory before anyone notices",
-  "whoHasIt": "Manufacturers and their customers. In the US, 29.3 million vehicles were recalled in 2025 for safety problems.",
+  "whoHasIt": "Manufacturers and their customers. In the US, more than 29 million vehicles were recalled in 2025 for safety problems.",
   "rootCause": "Products have many parts, and small flaws are easy to miss. Poor machine upkeep is also linked to more defects.",
   "currentSolutions": "People who check products by eye, cameras, testing samples, and AI that looks for flaws on every item.",
   "whyTheyFallShort": "Recalls stay high. There were 891 vehicle recalls in 2025, down from 950 in 2024, but almost the same number of vehicles were affected.",
   "whyNow": "Products are getting harder to build. Nvidia's investment arm backed Instrumental in March 2026 to help check data center hardware.",
   "whatsUnsolved": "Flaws a camera can't see. Some recalls come from design or software mistakes, which checking parts in a factory won't catch.",
   "howAIIsUsed": "AI cameras inspect every product on the line and flag flaws people would miss, and help find the cause.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "There are no outside studies of results, and vehicle recalls stayed high in 2025.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "A few outside tests exist, and they disagree. AI matched people on some flaws, helped them on others and did worse on others. We found no outside test of UnitX or Instrumental, or proof that fewer bad products reach customers.",
   "startups": [
    {
     "name": "UnitX",
@@ -9739,7 +9795,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "In the US, 29.3 million vehicles were recalled in 2025",
+    "finding": "In the US, more than 29 million vehicles were recalled in 2025",
     "publisher": "National Highway Traffic Safety Administration",
     "link": "https://www.nhtsa.gov/sites/nhtsa.gov/files/2026-03/2025-annual-recalls-report.pdf"
    }
@@ -9772,6 +9828,20 @@
     "link": "https://cbinsights.com/company/unitx-1/financials",
     "date": "Nov 18, 2024",
     "type": "Company database or review site"
+   },
+   {
+    "supports": "Factory inspectors using AI help at Siemens",
+    "publisher": "Peer-reviewed study (PubMed Central)",
+    "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11681242/",
+    "date": "2024",
+    "type": "Research"
+   },
+   {
+    "supports": "AI against certified inspectors on X-rays of cast parts",
+    "publisher": "Applied Sciences (Hengst)",
+    "link": "https://www.mdpi.com/2076-3417/15/24/13134",
+    "date": "2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -10458,14 +10528,14 @@
   "rankInTopic": 6,
   "problem": "Almost 1 in 4 US flights do not arrive on time, and airline routes are planned with tools slow to adjust to weather and traffic",
   "whoHasIt": "Airline passengers, airlines and dispatchers. US Department of Transportation data shows 76.4% of flights arrived on time in 2025. The rest were late, canceled or sent elsewhere.",
-  "rootCause": "Dispatchers plan routes hours ahead with fixed tools, and weather, congestion and airspace limits change faster than they can replan.",
+  "rootCause": "The biggest share of delay minutes, 40% in 2025, comes from planes that were already running late. Weather, congestion and airspace limits also change faster than dispatchers can replan routes.",
   "currentSolutions": "Human dispatchers and air traffic control programs, standard flight planning software, and AI that predicts traffic and suggests better routes.",
   "whyTheyFallShort": "Delays cascade through the day, and extra flying time burns fuel and adds emissions.",
   "whyNow": "AI can now combine live weather, traffic and past flight data to suggest route changes for every flight.",
-  "whatsUnsolved": "Independent proof of fewer delays, not just fuel saved.",
+  "whatsUnsolved": "Independent proof of fewer delays, not just fuel saved. In December 2026, an FAA specialist warned Congress that a related FAA tool made by ASI was rolled out too fast. The FAA says it investigates all reports.",
   "howAIIsUsed": "An AI platform studies live and past flight traffic and weather and suggests more efficient routes to airline dispatchers before and during flights.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Alaska Airlines reports small time savings per flight, but these are airline-reported and delays nationwide stay high.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "No outside test has measured whether AI routes get more flights in on time. Alaska Airlines reports small time savings from its own numbers, and NASA's test of a similar tool had no comparison group.",
   "startups": [
    {
     "name": "ASI (formerly Air Space Intelligence)",
@@ -10531,6 +10601,27 @@
     "link": "https://siliconangle.com/2026/10/20/ai-infrastructure-management-software-startup-asi-hits-3b-valuation-after-raising-325m-in-funding/",
     "date": "Oct 20, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Delay minutes by cause: 40% from late-arriving planes in 2025",
+    "publisher": "US Bureau of Transportation Statistics",
+    "link": "https://www.transtats.bts.gov/OT_Delay/ot_delaycause1.asp?qv52ynB=qn6n&20=E&2r4v1qs41z=FHGDE&2r4v1q61=FHGEF",
+    "date": "2025 data",
+    "type": "Government"
+   },
+   {
+    "supports": "FAA specialist's safety complaint about SMART",
+    "publisher": "NPR",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "date": "Dec 18, 2026",
+    "type": "News"
+   },
+   {
+    "supports": "108 rerouted flights: time saved was partly calculated, with no comparison group",
+    "publisher": "NASA",
+    "link": "https://ntrs.nasa.gov/api/citations/20240007629/downloads/20240007629_ICAS_SFNP_2024_FINAL.pdf",
+    "date": "2024",
+    "type": "Government"
    }
   ],
   "dealroomMaps": [
@@ -12293,10 +12384,10 @@
   "currentSolutions": "Asking data centers to bring their own power, special rates for big users, and software that lowers their use when the grid is busy.",
   "whyTheyFallShort": "New rules are slow. PJM's independent watchdog says data centers added $29.4 billion in costs over the last four auctions.",
   "whyNow": "It is still happening. The watchdog tied $6.3 billion of the $16.4 billion in the July 2026 auction to data centers.",
-  "whatsUnsolved": "Who should pay. Software can lower use at busy times, but it doesn't decide how costs are split or build new power plants.",
-  "howAIIsUsed": "AI software slows down or moves flexible computing jobs when the grid is busy, so data centers use less power at peak times without new power plants.",
+  "whatsUnsolved": "Who should pay. A December 2026 law tells federal regulators to have data centers cover more of the cost of power lines. Software can lower use at busy times, but it doesn't decide how costs are split or build new power plants.",
+  "howAIIsUsed": "AI software slows down or moves flexible computing jobs when the grid is busy, so data centers use less power at peak times without new power plants. AGent Energy takes another route and turns on backup generators.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "In a 2025 field test in Phoenix, one GPU cluster in a data center cut power use by 25% for three hours during a peak. This is still early, and data centers already added billions in grid costs.",
+  "whyThatAnswer": "In a 2025 field test in Phoenix, Emerald AI cut one computer cluster's power use by 25% for three hours, but the company ran the test. We found no test showing that anyone's bill went down.",
   "startups": [
    {
     "name": "Emerald AI",
@@ -12330,8 +12421,8 @@
   "keyFindings": [
    {
     "finding": "Data centers were tied to $6.3 billion of the $16.4 billion July 2026 PJM auction",
-    "publisher": "Fortune",
-    "link": "https://fortune.com/2026/07/24/why-youre-paying-for-data-center-electricity-power/"
+    "publisher": "Monitoring Analytics (PJM's independent watchdog)",
+    "link": "https://www.monitoringanalytics.com/reports/reports/2026/IMM_Analysis_of_the_20282029_RPM_Base_Residual_Auction_Part_A_20261030.pdf"
    }
   ],
   "sources": [
@@ -12376,6 +12467,20 @@
     "link": "https://axios.com/2026/08/13/agent-energy-seed-funding-grid-backup",
     "date": "Aug 13, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Data centers added $29.4 billion over four auctions, $6.3 billion of it in July 2026",
+    "publisher": "Monitoring Analytics",
+    "link": "https://www.monitoringanalytics.com/reports/reports/2026/IMM_Analysis_of_the_20282029_RPM_Base_Residual_Auction_Part_A_20261030.pdf",
+    "date": "Oct 30, 2026",
+    "type": "Government"
+   },
+   {
+    "supports": "Field test in Phoenix: 25% less power for three hours",
+    "publisher": "Nature Energy (Emerald AI and partners)",
+    "link": "https://www.nature.com/articles/s41560-025-01927-1",
+    "date": null,
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -13815,7 +13920,7 @@
   "whatsUnsolved": "Waste outside stores. Stores make up only 5.7% of extra food in the US. Homes make up about a third, and tools for stores don't fix that.",
   "howAIIsUsed": "AI predicts how much fresh food each store will sell and suggests how much to order, so less goes bad.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a 2022 pilot run with WWF and a West Coast food waste group, AI ordering cut food waste by about 15% per store. Grocers still throw away a lot overall. It is one set of pilots, and we found no independent follow-up.",
+  "whyThatAnswer": "At Valor, a Japanese chain, stores using AI ordering threw away 17.7% less of some foods than stores without it, and 12.6% less in a second test. The results were shared by the chain and the system's builders. The often quoted 14.8% drop at two US chains doesn't say what it was measured against.",
   "startups": [
    {
     "name": "Afresh",
@@ -13888,6 +13993,20 @@
     "link": "https://geekwire.com/2026/watching-fruit-ripen-pays-off-seattle-ag-tech-startup-strella-lands-4-25m",
     "date": "Oct 23, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Waste fell 17.7% in 31 stores using AI ordering, against stores without it",
+    "publisher": "Valor and partners, published by Japan's agriculture ministry",
+    "link": "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/attach/pdf/joho_renrakukai-50.pdf",
+    "date": "2024",
+    "type": "Research"
+   },
+   {
+    "supports": "Second Valor test: waste fell 12.6% in 20 stores",
+    "publisher": "SoftBank",
+    "link": "https://www.softbank.jp/business/news/2026/0819-01",
+    "date": "Aug 19, 2026",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": []
@@ -13898,16 +14017,16 @@
   "field": "Energy, climate & materials",
   "topic": "Food and agriculture",
   "rankInTopic": 3,
-  "problem": "Honey bee colonies are dying at record rates, putting crops at risk",
-  "whoHasIt": "Commercial beekeepers and the growers who rent their bees. From June 2024 to March 2025, commercial beekeepers lost an average of 62% of their colonies.",
+  "problem": "Honey bee colonies are dying in large numbers every year, putting crops at risk",
+  "whoHasIt": "Beekeepers and the growers who rent their bees. In a national survey, US beekeepers lost an estimated 55.6% of their colonies in the year to April 2025, the most since yearly tracking began in 2010, and 39.9% the year after. In a separate survey, commercial beekeepers lost 62% on average from June 2024 to March 2025.",
   "rootCause": "Varroa mites spread deadly viruses, and bees also face poor food, pesticides and heat. Beekeepers can only open and check each hive now and then.",
   "currentSolutions": "Mite treatments, hand checks of hives, feeding, moving hives, breeding stronger bees, and AI hives or sensors that watch bee health all the time.",
   "whyTheyFallShort": "Hand checks are slow and stress the bees, so problems are often found too late.",
-  "whyNow": "The 2025 losses were the worst on record, about $600 million in damage. Bees pollinate crops worth billions, like almonds. Sensors and AI cost less now.",
+  "whyNow": "Losses in the year to April 2025 were the worst on record, with about $600 million in damage. Bees pollinate crops worth billions, like almonds. Sensors and AI cost less now.",
   "whatsUnsolved": "Independent proof that AI hives cut colony deaths.",
   "howAIIsUsed": "AI and cameras inside robotic hives watch the bees, spot mites, disease and low food, and treat or feed the hive on their own, with beekeepers alerted remotely.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "We found no independent study showing AI hives cut bee deaths.",
+  "whyThatAnswer": "We found no independent study showing AI hives cut bee deaths. Beewise claims lower losses, but its reports do not give enough detail to check.",
   "startups": [
    {
     "name": "Beewise",
@@ -13959,6 +14078,20 @@
     "link": "https://www.therobotreport.com/beewise-brings-50m-expands-access-robotic-beehome/",
     "date": "Jun 9, 2025",
     "type": "News"
+   },
+   {
+    "supports": "Beekeepers lost 39.9% of colonies in the year to April 2026",
+    "publisher": "Apiary Inspectors of America",
+    "link": "https://apiaryinspectors.org/US-beekeeping-survey-25-26",
+    "date": "2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Beekeepers lost 55.6% of colonies in the year to April 2025",
+    "publisher": "Apiary Inspectors of America",
+    "link": "https://apiaryinspectors.org/US-beekeeping-survey-24-25",
+    "date": "2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -14541,7 +14674,7 @@
   "whyTheyFallShort": "Batteries are small and hard to see in a pile of trash. They aren't the only cause, but they are a major one.",
   "whyNow": "Fires are expensive. One industry report put the damage at about $2.5 billion in 2025. 2026 ran below 2025's pace through November, but that month's 36 fires were the most for any November since the count began in 2016.",
   "whatsUnsolved": "Keeping batteries out of the trash in the first place, and outside proof that detection systems cut fires.",
-  "howAIIsUsed": "AI cameras and X-ray scanners over the belt spot batteries hidden in trash, and a blast of air pushes them off before they're crushed.",
+  "howAIIsUsed": "AI cameras and X-ray scanners over the belt spot batteries hidden in trash. Some systems push them off with a blast of air, and others point a laser so a worker can remove them before they are crushed.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Most of this is still in tests or a few plants, many outside the US, and fires at US and Canadian sites still numbered 448 in 2025.",
   "startups": [
@@ -14592,7 +14725,7 @@
    {
     "supports": "Visia X-ray and camera AI; 94% to 98% accuracy",
     "publisher": "Resource Recycling",
-    "link": "https://resource-recycling.com/e-scrap/?p=26695",
+    "link": "https://resource-recycling.com/e-scrap/2025/08/21/visia-x-ray-tech-provides-data-on-lowering-fire-risk/",
     "date": "2026",
     "type": "News"
    },
@@ -18596,9 +18729,9 @@
   "whyTheyFallShort": "Most footage is stored and never seen, so problems and good work both go unnoticed.",
   "whyNow": "AI models can now understand what happens in video, not just transcribe the audio, and search long recordings by meaning.",
   "whatsUnsolved": "Who sets the rules for AI review, and whether it improves accountability or just adds surveillance.",
-  "howAIIsUsed": "Video foundation models describe what happens in footage second by second and let staff search large archives with plain-language questions.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Twelve Labs sells general video understanding mostly to media firms; we found no independent results for police footage review.",
+  "howAIIsUsed": "Some tools turn the sound into text and rate or flag what was said, as Truleo does. Others, like Twelve Labs, use video models that describe what happens in footage second by second and let staff search large archives with plain-language questions.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a replay of old New York police audits, AI ranking would have found half of the mislabeled stops after about one video in four. The researchers tested their own models, and it wasn't a live trial. Two trials of Truleo found no clear overall effect on officers.",
   "startups": [
    {
     "name": "Twelve Labs",
@@ -18671,6 +18804,20 @@
     "link": "https://www.cbinsights.com/company/truleo",
     "date": null,
     "type": "Company database or review site"
+   },
+   {
+    "supports": "AI ranking of 1,156 old audit videos in New York",
+    "publisher": "Stanford and others, for the NYPD monitor",
+    "link": "https://www.nypdmonitor.org/wp-content/uploads/2026/04/2026.04.29-983-Letter-and-Stanford-Report.pdf",
+    "date": "Apr 29, 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Trial of Truleo with 314 state troopers found no clear effect",
+    "publisher": "Crime Science",
+    "link": "https://link.springer.com/article/10.1186/s40163-026-00293-x",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -19076,8 +19223,8 @@
   "field": "AI agents & business software",
   "topic": "AI built for specific professions",
   "rankInTopic": 1,
-  "problem": "About half of doctor referrals to specialists are never completed",
-  "whoHasIt": "Patients sent to specialists, and the clinics that receive referrals. Of more than 100 million US specialist referrals a year, only about half are completed, a 2018 report said. A 2025 study of 247,187 referrals at one large hospital system found 54% were completed.",
+  "problem": "Many doctor referrals to specialists are never completed",
+  "whoHasIt": "Patients sent to specialists, and the clinics that receive referrals. A 2025 study of 247,187 referrals inside one large hospital system found 54% were completed. The often repeated national figure of \"about half\" seems to trace back to one study of older patients from 2000 to 2002.",
   "rootCause": "Referrals arrive by fax, email and web portals in many formats, often with missing papers. Staff must read each one, check insurance and call the patient.",
   "currentSolutions": "Referral tracking in health record systems, staff who coordinate referrals, phone follow-up, and AI that reads faxes and sets up the patient's file.",
   "whyTheyFallShort": "Health record systems at different clinics often can't share information. Staff fall behind, so referrals sit for days or weeks and patients give up.",
@@ -19085,7 +19232,7 @@
   "whatsUnsolved": "Getting referral details shared directly between clinics, and outside proof that AI intake gets more patients to their specialist visit.",
   "howAIIsUsed": "AI models read referral faxes and documents, pull out the patient and insurance details, check what is missing, and send each case to the right scheduler.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Clinics say AI saves staff hours, but this comes from Tennr. We found no outside study showing more completed visits.",
+  "whyThatAnswer": "Outside studies show AI can read referral faxes faster, but none counted whether more patients saw a specialist, and none tested Tennr or Basata.",
   "startups": [
    {
     "name": "Tennr",
@@ -19118,7 +19265,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Of more than 100 million specialist referrals in the US each year, only about half are completed",
+    "finding": "A 2018 report said only about half of US specialist referrals are completed. The figure seems to trace back to one study of older patients from 2000 to 2002",
     "publisher": "American Academy of Family Physicians",
     "link": "https://www.aafp.org/about/news/20180130ehrreferrals"
    }
@@ -19133,7 +19280,7 @@
    },
    {
     "supports": "Up to 50% of referrals are not completed",
-    "publisher": "Centers for Medicare and Medicaid Services",
+    "publisher": "American College of Physicians (on the CMS website)",
     "link": "https://www.cms.gov/priorities/innovation/files/x/tcpi-san-pp-loop.pdf",
     "date": null,
     "type": "Government"
@@ -19850,15 +19997,15 @@
   "topic": "AI phone agents and call centers",
   "rankInTopic": 1,
   "problem": "Call center workers quit fast, and new ones take months to learn",
-  "whoHasIt": "Companies that run customer service phone and chat lines. Agent turnover is often 30% to 45% a year.",
+  "whoHasIt": "Companies that run customer service phone and chat lines. By one industry estimate, 30% to 45% of agents leave each year.",
   "rootCause": "The work is repetitive and stressful, and pay is low. Each time someone leaves, a new person must learn the products, rules and systems from scratch.",
   "currentSolutions": "Training classes, scripts and knowledge bases, coaching by managers, and AI that listens to calls and suggests what to say next.",
   "whyTheyFallShort": "Training is slow and costly, and scripts can't cover every question. Managers can only listen to a small share of calls.",
   "whyNow": "Large language models can now follow a live call and suggest answers. A study of 5,172 agents found AI help raised issues solved per hour by 15%.",
   "whatsUnsolved": "Results for top workers, who gained very little in the study, and whether AI help keeps people in the job over years, not months.",
   "howAIIsUsed": "AI listens to live calls and chats, suggests answers and next steps to the worker, and checks every call for quality instead of a small sample.",
-  "isItWorking": "Working well",
-  "whyThatAnswer": "In a study of 5,172 agents, AI suggestions led to 15% more issues solved per hour, and new workers gained most. Studies at two other companies also found gains, but the best workers got slightly worse, and these tests covered text chat, not phone calls.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI suggestions helped newer workers in several studies, but the size of the gain varies a lot. One study of 5,172 agents found 15% more issues solved per hour. A larger random test at Alibaba found chats only 1.1% faster, and the best workers got worse.",
   "startups": [
    {
     "name": "Observe.AI",
@@ -19923,6 +20070,13 @@
     "publisher": "Harvard Business School",
     "link": "https://www.library.hbs.edu/working-knowledge/when-ai-chatbots-help-people-be-more-human",
     "date": "May 27, 2025",
+    "type": "Research"
+   },
+   {
+    "supports": "AI feedback on calls, given through trainers, cut call length about 10%",
+    "publisher": "IZA discussion paper",
+    "link": "https://docs.iza.org/dp18224.pdf",
+    "date": null,
     "type": "Research"
    }
   ],
@@ -20780,21 +20934,21 @@
   "startups": [
    {
     "name": "Aaru",
-    "whatItDoes": null,
+    "whatItDoes": "Runs polls and market research on AI-simulated people. Based in New York.",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": null,
+     "amountUSD": 80000000,
      "round": "Series A",
      "leadInvestor": "Redpoint Ventures",
      "otherInvestors": null,
      "date": "Dec 5, 2025",
-     "source": "https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation",
-     "whatTheFigureIs": "Not disclosed"
+     "source": "https://redpoint.com/content-hub/written/a-step-towards-predicting-the-future-our-investment-in-aaru-/",
+     "whatTheFigureIs": "Latest round"
     }
    },
    {
     "name": "Simile",
-    "whatItDoes": null,
+    "whatItDoes": "Builds AI stand-ins for real people, using interviews and surveys, so companies can ask them questions.",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 200000000,
@@ -20863,6 +21017,27 @@
     "link": "https://aapor.org/wp-content/uploads/2025/10/Task-Force-on-2024-Pre-Election-Polling-Report-Executive-Summary.pdf",
     "date": "Oct 29, 2025",
     "type": "Research"
+   },
+   {
+    "supports": "Aaru: Runs polls and market research on AI-simulated people. Based in New York.",
+    "publisher": "Aaru",
+    "link": "https://aaru.com/",
+    "date": null,
+    "type": "Company page"
+   },
+   {
+    "supports": "Simile: Builds AI stand-ins for real people, using interviews and surveys, so companies can ask them questions.",
+    "publisher": "Simile",
+    "link": "https://www.simile.com/blog/confidence",
+    "date": null,
+    "type": "Company page"
+   },
+   {
+    "supports": "Gallup and Simile announced simulated groups for companies, starting in early 2027",
+    "publisher": "Simile",
+    "link": "https://www.simile.com/blog/gallup-simile",
+    "date": "Dec 8, 2026",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [
@@ -22252,7 +22427,7 @@
   "whatsUnsolved": "Showing real skill early. The LinkedIn CEO says it is now harder to know who can do the job.",
   "howAIIsUsed": "AI sorts and ranks applications, runs first-round interviews and finds strong people before they apply.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Recruiters still face about 291 applications per hire, and 90% of employers in a 2026 survey think they turned away real candidates who looked fake.",
+  "whyThatAnswer": "In a random test of about 67,000 applications in the Philippines, 6.71% of people given an AI interview started the job, against 5.65% of those given a human one. Tests of AI sorting written applications are fewer, and results on bias are mixed.",
   "startups": [
    {
     "name": "Juicebox",
@@ -22300,8 +22475,8 @@
    },
    {
     "supports": "Employers who turned away real people",
-    "publisher": "Greenhouse survey, via Webull",
-    "link": "https://www.webull.com/news/15972975562179584",
+    "publisher": "Greenhouse (survey by a hiring software company)",
+    "link": "https://www.greenhouse.com/newsroom/nine-in-ten-employers-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications",
     "date": "2026",
     "type": "Industry survey"
    },
@@ -22318,6 +22493,13 @@
     "link": "https://agentpedia.codes/blog/best-ai-recruiting-agents-2026",
     "date": "2026",
     "type": "Company database or review site"
+   },
+   {
+    "supports": "About 67,000 applications randomly given an AI or a human interviewer",
+    "publisher": "Working paper (arXiv)",
+    "link": "https://arxiv.org/abs/2607.28222",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -22814,12 +22996,12 @@
   "whoHasIt": "Students, and the schools that teach them. On the 2024 national test, 40% of 4th graders and about one third of 8th graders scored below Basic, the lowest level.",
   "rootCause": "There is no single agreed cause. Scores were already falling before the pandemic, so that is only part of the story.",
   "currentSolutions": "Phonics-based lessons, reading coaches, small groups, extra summer classes, and AI tools that listen to a child read out loud.",
-  "whyTheyFallShort": "It is not getting better with age. In 2024, 12th graders had their lowest average reading score ever, and 32% were below Basic.",
+  "whyTheyFallShort": "Older students are struggling too. In 2024, 12th graders had their lowest average reading score ever, and 32% were below Basic.",
   "whyNow": "The share of 8th graders below Basic is the largest ever recorded. Speech AI can now follow a child's voice and correct mistakes as they read.",
-  "whatsUnsolved": "Independent proof that AI reading tools raise scores across many schools. We did not find a large outside study.",
+  "whatsUnsolved": "Getting children to use the tools enough. In the largest study, no more than 19% of users in any grade reached the recommended 20 minutes a week, and the gains were small. That study was paid for by Amira.",
   "howAIIsUsed": "AI tutors listen to a child read out loud, catch mistakes, give help right away and show teachers who needs support.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Evidence for ESSA rates one AI reading tutor's evidence as moderate, with small gains across two studies of about 15,600 students. Some parents worry about voice recordings.",
+  "whyThatAnswer": "Studies of Amira covering tens of thousands of children found small gains, mostly in the youngest grades, and many children barely used it. The largest was paid for by Amira.",
   "startups": [
    {
     "name": "Amira Learning",
@@ -22827,11 +23009,11 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 5000000,
-     "round": "Not disclosed (listed in databases, not announced)",
+     "round": "Not disclosed (from an SEC filing, not announced)",
      "leadInvestor": null,
      "otherInvestors": null,
      "date": "Sep 28, 2026",
-     "source": "https://tracxn.com/d/companies/amira-learning/__aHKtm-ET6IN5sJmorJEjavgcDwqsBb_zBJ3Q6bmCXpo/funding-and-investors",
+     "source": "https://www.sec.gov/Archives/edgar/data/1785128/000178512826000004/0001785128-26-000004-index.htm",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -22913,6 +23095,20 @@
     "link": "https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11?view=register",
     "date": "Nov 20, 2025",
     "type": "News"
+   },
+   {
+    "supports": "79,084 Louisiana students compared, half of them Amira users",
+    "publisher": "Study paid for by Amira (ERIC)",
+    "link": "https://files.eric.ed.gov/fulltext/ED677055.pdf",
+    "date": "2023-24 school year",
+    "type": "Research"
+   },
+   {
+    "supports": "9-year-olds' reading scores rose back to their 2020 level",
+    "publisher": "National Assessment Governing Board",
+    "link": "https://www.nagb.gov/news-and-events/news-releases/2026/naep-long-term-trend-assessments-show-different-trends-for-9-and-13-year-olds.html",
+    "date": "2026",
+    "type": "Government"
    }
   ],
   "dealroomMaps": [
@@ -23753,8 +23949,8 @@
   "whyNow": "Extra federal school money from the pandemic has ended. In April 2026, Zum raised $100 million to grow its bus service.",
   "whatsUnsolved": "Pay. Software can use fewer buses, but it does not create drivers or raise wages.",
   "howAIIsUsed": "AI plans bus routes using traffic and student addresses, so districts need fewer routes and drivers.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "One Colorado district cut its routes nearly in half with AI routing, but the savings figures come from the companies, not outside studies.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Studies in Boston and Denver found that routing programs let schools use fewer buses, but the people measuring had helped build the tools. In Louisville, a new AI-made route plan went badly on its first day. We found no outside test of Zum or HopSkipDrive.",
   "startups": [
    {
     "name": "Zum",
@@ -23766,7 +23962,7 @@
      "leadInvestor": "TPG",
      "otherInvestors": null,
      "date": "Apr 16, 2026",
-     "source": "https://www.ridezum.com/press-release/tpg-invests-100-million-in-student-mobility-company-zum/",
+     "source": "https://www.schoolbusfleet.com/news/zum-raises-100-million-cites-transportation-anxiety-crisis-in-new-research",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -23827,6 +24023,20 @@
     "link": "https://sacra.com/chat/h/55165e36-2a01-44b8-b5fd-b98188b81b06/",
     "date": null,
     "type": "Company database or review site"
+   },
+   {
+    "supports": "A routing program cut buses in Boston",
+    "publisher": "MIT researchers",
+    "link": "https://www.mit.edu/~dbertsim/papers/Optimization/Optimizing%20schools%E2%80%99%20start%20time%20and%20bus%20routes.pdf",
+    "date": null,
+    "type": "Research"
+   },
+   {
+    "supports": "Audit of Louisville's failed bus route plan",
+    "publisher": "Prismatic Services, for the school district",
+    "link": "https://apps.legislature.ky.gov/CommitteeDocuments/385/31060/Prismatic%20-%20Document%20-%20JCPS%20Phase%201%20Report.pdf",
+    "date": null,
+    "type": "Government"
    }
   ],
   "dealroomMaps": [
@@ -24193,15 +24403,15 @@
   "topic": "Humanoid robots",
   "rankInTopic": 1,
   "problem": "Hospital nurses lose part of every shift fetching supplies, lab samples and medicines instead of caring for patients",
-  "whoHasIt": "Hospital nurses and patients. In a McKinsey and ANA survey, nurses said about 6% of a shift goes to hunting and gathering, and up to 15% of their time could be freed.",
+  "whoHasIt": "Hospital nurses and patients. In a McKinsey and ANA survey, nurses said about 6% of a shift goes to hunting for supplies, people and information, and up to 15% of their time could be freed.",
   "rootCause": "Supplies, pharmacies and labs are spread across large buildings, and support staff are short, so nurses walk and fetch themselves.",
   "currentSolutions": "Supply towers in rooms, pneumatic tubes, support aides, and AI-guided robots that ride elevators and deliver items on request.",
   "whyTheyFallShort": "Nurse shortages and burnout persist, and every minute away from the bedside adds to the strain.",
   "whyNow": "Mobile robots can now open doors, use elevators and learn hospital layouts with AI, making deliveries practical.",
-  "whatsUnsolved": "Whether delivery robots measurably free nurse time or improve patient outcomes in independent studies.",
+  "whatsUnsolved": "Whether delivery robots measurably free nurse time or improve patient outcomes in larger independent studies.",
   "howAIIsUsed": "AI lets a mobile robot map the hospital, plan routes, ride elevators and pick up and drop off supplies, samples and medicines when staff request them.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Robots run in many hospitals, but time-saved figures come from the company, and we found no independent study of nurse time or patient outcomes.",
+  "whyThatAnswer": "Two small outside studies looked at nurses' time with delivery robots, and they disagree. One found no clear effect, and the other found a big drop but has only a short summary published. Other time-saved figures come from the companies.",
   "startups": [
    {
     "name": "Ottonomy",
@@ -24281,6 +24491,20 @@
     "link": "https://yourstory.com/2026/09/ottonomy-is-building-robots-for-real-world-logistics",
     "date": "Sep 2026",
     "type": "News"
+   },
+   {
+    "supports": "No direct effect of a delivery robot on walking or stress on one German ward",
+    "publisher": "International Journal of Social Robotics",
+    "link": "https://link.springer.com/article/10.1007/s12369-025-01215-8",
+    "date": "2025",
+    "type": "Research"
+   },
+   {
+    "supports": "Nurses' time moving supplies fell in a Taiwan intensive care unit (summary only)",
+    "publisher": "ISPOR 2026 conference",
+    "link": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2026/poster-session-1-4/cost-effectiveness-of-an-automated-delivery-robot-program-to-reduce-nursing-transport-burden-in-an-intensive-care-unit-a-hospital-provider-perspective",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -24649,15 +24873,15 @@
   "topic": "Humanoid robots",
   "rankInTopic": 4,
   "problem": "Most robots have no sense of touch, so they struggle to handle soft, slippery or delicate objects",
-  "whoHasIt": "Makers of robots for factories, warehouses and homes. An MIT CSAIL researcher says robot touch sensing is still mainly a research topic.",
+  "whoHasIt": "Makers of robots for factories, warehouses and homes. In 2022, an MIT researcher said robot touch sensing was still mainly a research topic.",
   "rootCause": "Robots rely on cameras, which can't feel grip force, slip or texture, so they crush, drop or fumble objects that people handle easily.",
   "currentSolutions": "Careful gripper design, force sensors in the wrist, suction cups, and new camera-based fingertip sensors whose data AI models learn from.",
   "whyTheyFallShort": "Without touch, robots fail at many hand tasks, which limits what humanoids and robot arms can do.",
   "whyNow": "Robot makers want human-like hands, and AI can now combine touch data with vision to guide grasping.",
   "whatsUnsolved": "Whether touch sensors are durable and cheap enough, and whether they clearly improve success rates in real work.",
   "howAIIsUsed": "Camera-based fingertip sensors capture detailed touch images, and AI models turn them into grip force, slip and texture signals that guide the robot's hand.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Research shows promise, but we found no independent data on real-world use at scale.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In small lab tests, robots with touch usually did better than the same robots with only a camera. The teams were testing their own methods, and we found no test with and without touch in a real workplace.",
   "startups": [
    {
     "name": "GelSight",
@@ -24680,7 +24904,7 @@
     "latestKnownRound": {
      "amountUSD": 75000000,
      "round": "Seed and Series A",
-     "leadInvestor": "Matter Venture Partners, America's Frontier Fund, SBVA",
+     "leadInvestor": "Matter Venture Partners ($11M seed); America's Frontier Fund and SBVA ($64M Series A)",
      "otherInvestors": "B Capital, EDBI, Sojitz, CDIB-TEN Capital, Yazaki Innovations, Woven Capital, others",
      "date": "Jun 30, 2025",
      "source": "https://www.therobotreport.com/tacta-systems-raises-75m-give-robots-smart-nervous-system/",
@@ -24690,7 +24914,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "MIT CSAIL says robot touch sensing is still mainly a research topic",
+    "finding": "In 2022, an MIT researcher said robot touch sensing was still mainly a research topic",
     "publisher": "MIT CSAIL",
     "link": "https://www.csail.mit.edu/node/10296"
    }
@@ -24730,6 +24954,20 @@
     "link": "https://www.therobotreport.com/tacta-systems-raises-75m-give-robots-smart-nervous-system/",
     "date": "Jun 30, 2025",
     "type": "News"
+   },
+   {
+    "supports": "Match lighting: 80% with touch, 20% with only a camera",
+    "publisher": "TU Darmstadt and TU Dresden (preprint)",
+    "link": "https://arxiv.org/abs/2504.13618",
+    "date": "Updated Apr 19, 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Picking soft fruit with and without touch",
+    "publisher": "Stanford (preprint)",
+    "link": "https://arxiv.org/abs/2508.07118",
+    "date": "Updated Dec 5, 2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -25152,10 +25390,10 @@
   "currentSolutions": "Conveyors, lift tables, vacuum hoists and team lifts. Newer option: robots that unload trailers and containers.",
   "whyTheyFallShort": "Even careful worker selection does not remove the risk: NIOSH concluded the job could put even a highly select group of workers at substantial risk of low back injury.",
   "whyNow": "Companies have started ordering robots for this job. Pickle Robot reported orders for more than 30 in late 2024.",
-  "whatsUnsolved": "GAO found in 2024 that US safety inspectors struggle to tell whether lifting hazards caused an injury. Its call to evaluate the warehouse inspection program was still open in April 2026.",
+  "whatsUnsolved": "GAO found in 2024 that US safety inspectors struggle to tell whether lifting hazards caused an injury. Its call to evaluate the warehouse inspection program was still open in April 2026, though OSHA has since added injury codes to its data.",
   "howAIIsUsed": "Robots use cameras and AI to spot each box in a messy trailer, choose which to grab next, and place it on a conveyor.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In real use at UPS and other shippers, but the company says robots still need people to handle unusual cases.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "These robots unload real trucks, but we found no independent study comparing injuries with and without them. The results so far come from sellers and their customers.",
   "startups": [
    {
     "name": "Pickle Robot",
@@ -26667,15 +26905,15 @@
   "topic": "AI for everyday life",
   "rankInTopic": 4,
   "problem": "Most low-income Americans can't get a lawyer for serious civil problems like evictions or debt, and AI legal apps have overpromised",
-  "whoHasIt": "Low-income Americans facing housing, debt, benefits or family problems. LSC says they get no or not enough legal help for 92% of serious civil legal problems.",
+  "whoHasIt": "Low-income Americans facing housing, debt, benefits or family problems. LSC says they get no or not enough legal help for 92% of the civil legal problems that substantially affect them.",
   "rootCause": "Lawyers are costly, there is no right to a lawyer in civil cases, and legal aid groups must turn many people away.",
   "currentSolutions": "Legal aid offices, court self-help centers, online forms, and AI chatbots that draft letters, fight fees and give legal guidance.",
   "whyTheyFallShort": "Legal aid can't meet demand, and the FTC alleged one popular robot lawyer app never tested whether its AI worked like a human lawyer.",
   "whyNow": "Chatbots can now draft legal documents in seconds, so many consumer legal apps launched, ahead of proof that they work.",
   "whatsUnsolved": "Independent tests of whether consumer AI legal tools give accurate advice and good outcomes.",
   "howAIIsUsed": "AI chatbots fill out legal forms, write demand and dispute letters, and give step-by-step guidance for problems like parking tickets, refunds and small claims.",
-  "isItWorking": "Not working yet",
-  "whyThatAnswer": "The FTC alleged DoNotPay did not test whether its AI lawyer matched a human lawyer and hired no attorneys to check it, and ordered it to stop those claims.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no fair test of whether people facing eviction or a debt lawsuit do better with an AI tool. The FTC said DoNotPay had not tested whether its AI worked like a human lawyer, which is not the same as showing that it failed.",
   "startups": [
    {
     "name": "DoNotPay",
@@ -26755,6 +26993,13 @@
     "link": "https://lawnext.com/2026/04/courtroom5-launches-the-law-accelerator-a-structured-program-to-help-self-represented-litigants-navigate-civil-court.html",
     "date": "Apr 8, 2026",
     "type": "News"
+   },
+   {
+    "supports": "AI help and 1.1 million consumer complaints",
+    "publisher": "Nature Human Behaviour",
+    "link": "https://www.nature.com/articles/s41562-026-02409-4",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -27448,7 +27693,7 @@
   "whatsUnsolved": "Proof in real workplaces that personal hydration alerts cut heat illness and injuries.",
   "howAIIsUsed": "A sweat patch measures sweat, salt loss, skin temperature and motion, and machine learning models trained on field data give each worker personal hydration alerts.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "A 2025 peer-reviewed study tested the accuracy of Epicore's sensor, not whether it reduces heat illness. Claims about fewer injuries come from Epicore.",
+  "whyThatAnswer": "A 2025 peer-reviewed study tested the accuracy of Epicore's sensor on 22 people running in a hot room, not whether it reduces heat illness on the job. Claims about fewer injuries come from Epicore.",
   "startups": [
    {
     "name": "Epicore Biosystems",
@@ -27458,7 +27703,7 @@
      "amountUSD": 32000000,
      "round": "Series B (total of two parts)",
      "leadInvestor": "Steele Foundation for Hope",
-     "otherInvestors": "Alumni Ventures, Joyance Partners, others",
+     "otherInvestors": "Alumni Ventures, Joyance Partners, Chevron, others",
      "date": "May 1, 2025",
      "source": "https://www.healthcareittoday.com/2025/05/29/epicore-biosystems-expands-series-b-to-32m-to-power-global-growth-of-sweat-sensing-wearable-technology/",
      "whatTheFigureIs": "Latest round"
@@ -27466,16 +27711,16 @@
    },
    {
     "name": "SlateSafety",
-    "whatItDoes": "An armband tracks heart rate and estimates body temperature, and a machine learning model on the band warns of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
+    "whatItDoes": "An armband tracks heart rate and estimates body temperature. A machine learning model on the band is designed to warn of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
     "foundOnDealroomMap": false,
     "latestKnownRound": {
-     "amountUSD": null,
+     "amountUSD": 1700000,
      "round": null,
-     "leadInvestor": null,
+     "leadInvestor": "RFSI",
      "otherInvestors": null,
-     "date": null,
-     "source": "https://edgeimpulse.com/case-studies/slate-safety-predicting-heat-exhaustion",
-     "whatTheFigureIs": "Not disclosed"
+     "date": "Jan 2022",
+     "source": "https://www.prnewswire.com/news-releases/slatesafety-raises-1-7m-for-its-connected-safety-platform-301470664.html",
+     "whatTheFigureIs": "Latest round"
     }
    }
   ],
@@ -27502,14 +27747,14 @@
     "type": "Government"
    },
    {
-    "supports": "Wearable sweat sensor with alerts tested in workers (peer-reviewed)",
+    "supports": "Accuracy test of a wearable sweat sensor on 22 people running on a treadmill in a hot room (peer-reviewed; most authors were Epicore founders or employees)",
     "publisher": "npj Digital Medicine (Spinelli and others)",
     "link": "https://doi.org/10.1038/s41746-025-01466-9",
     "date": "Feb 1, 2025",
     "type": "Research"
    },
    {
-    "supports": "Epicore uses machine learning trained on 420,000 field data points",
+    "supports": "Epicore says its machine learning was trained on 420,000 field data points",
     "publisher": "Notebookcheck",
     "link": "https://www.notebookcheck.net/Epicore-Biosystems-unveils-Connected-Hydration-wearable-to-monitor-worker-hydration-for-heat-safety.853288.0.html",
     "date": "2024",
@@ -27523,7 +27768,7 @@
     "type": "News"
    },
    {
-    "supports": "SlateSafety: An armband tracks heart rate and estimates body temperature, and a machine learning model on the band warns of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
+    "supports": "SlateSafety: An armband tracks heart rate and estimates body temperature. A machine learning model on the band is designed to warn of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
     "publisher": "Edge Impulse",
     "link": "https://edgeimpulse.com/case-studies/slate-safety-predicting-heat-exhaustion",
     "date": null,
@@ -28869,7 +29114,7 @@
   "currentSolutions": "Software that spots fakes, calling back on a known number, family code words, and extra checks before sending money.",
   "whyTheyFallShort": "People cannot reliably spot them. A review of 56 studies found people caught deepfakes only about 56% of the time, close to a coin flip.",
   "whyNow": "Fakes are spreading into everyday fraud. Scammers now copy the voices of bosses and family members, and use fake video in job interviews.",
-  "whatsUnsolved": "Detectors that work outside the lab. In a test on real deepfakes from 2024, the scores of free, public detectors fell by about 45% to 50%.",
+  "whatsUnsolved": "Detectors that work outside the lab. In a test on real deepfakes from 2024, the scores of free, public detectors fell by about 45% to 50%. The best paid ones did better, at 78% on video and 89% on audio.",
   "howAIIsUsed": "AI detectors check voices, videos and images for signs they were made by AI, and warn people before they trust or pay.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "When researchers tested detectors on real deepfakes collected in 2024, the detectors did much worse than on older lab test sets.",
@@ -28890,14 +29135,14 @@
    },
    {
     "name": "Resemble AI",
-    "whatItDoes": null,
+    "whatItDoes": "Saudi Aramco's venture fund invested in March 2026, no amount given",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 13000000,
      "round": "Strategic",
      "leadInvestor": null,
      "otherInvestors": "Google's AI Futures Fund, Okta Ventures, Taiwania, Gentree, IAG, Berkeley Frontier Fund, KDDI",
-     "date": "Dec 13, 2025",
+     "date": "Dec 8, 2025",
      "source": "https://pulse2.com/resemble-ai-13-million-funding/",
      "whatTheFigureIs": "Latest round"
     }
@@ -28952,6 +29197,13 @@
     "link": "https://kpmg.com/us/en/media/news/kpmg-llp-takes-minority-stake-in-deepfake-detection-leader-reality-defender.html",
     "date": "Sep 10, 2026",
     "type": "Company announcement"
+   },
+   {
+    "supports": "Resemble AI: Saudi Aramco's venture fund invested in March 2026, no amount given",
+    "publisher": "Wamda",
+    "link": "https://www.wamda.com/en/2026/03/waed-ventures-invests-resemble-ai-combat-ai-generated-fraud",
+    "date": "Mar 2026",
+    "type": "News"
    }
   ],
   "dealroomMaps": [
@@ -30291,15 +30543,15 @@
   "topic": "Satellites and space operations",
   "rankInTopic": 2,
   "problem": "Forest carbon credits often claim far more climate benefit than they deliver",
-  "whoHasIt": "Companies buying carbon offsets and the forests they fund. A 2023 Science study found only about 6% of credits from 26 forest projects matched real cuts in deforestation.",
-  "rootCause": "Projects guess how much forest would have been lost without them, using old maps and plot samples. These guesses are hard to check and often too high.",
+  "whoHasIt": "Companies buying carbon offsets and the forests they fund. A 2023 Science study found only about 6% of the credits expected by 2020 from 18 forest projects matched real cuts in deforestation. A 2026 study of 44 projects found they had claimed 10.7 times more saved forest than independent estimates supported, or about 4 times without the nine largest.",
+  "rootCause": "Projects have to guess how much forest would have been lost without them. These guesses are hard to check and often too high.",
   "currentSolutions": "Third-party standards and auditors, field plots, and satellite tools that use AI to measure forest biomass and change across whole regions every year.",
-  "whyTheyFallShort": "Audits rely on the project's own baseline. Field plots cover tiny areas. The Science study is disputed, but shows how hard checking is without consistent data.",
+  "whyTheyFallShort": "For many older credits, the project's own prediction was the baseline, and it was checked only once every ten years. Field plots cover tiny areas. The Science study is disputed, but shows how hard checking is without consistent data.",
   "whyNow": "Decades of satellite records plus AI models can now estimate forest carbon for any area since 2000, so claims can be checked against real change.",
   "whatsUnsolved": "Agreed, independent methods for measuring forest carbon from space, and proof that buyers and standards use them to reject weak credits.",
   "howAIIsUsed": "AI models combine many satellite sensors to estimate how much carbon forests hold and how it changes each year, so carbon claims can be checked against measured data.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Chloris's accuracy claims are its own. We found no independent study showing satellite AI tools have improved the quality of carbon credits.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside tests, some satellite tools came close to measuring how much carbon a forest holds, but others missed by 30% to 63%, and yearly change was much harder. Nobody has tested whether credits checked this way end up closer to the truth.",
   "startups": [
    {
     "name": "Chloris Geospatial",
@@ -30351,6 +30603,20 @@
     "link": "https://www.terradaily.com/reports/Chloris_Geospatial_secures_funding_to_expand_forest_carbon_monitoring_technology_999.html",
     "date": "Jul 11, 2025",
     "type": "News"
+   },
+   {
+    "supports": "44 forest projects claimed 10.7 times more saved forest than independent estimates supported",
+    "publisher": "Nature Communications",
+    "link": "https://doi.org/10.1038/s41467-026-71552-3",
+    "date": "Apr 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "Five data companies tested against laser scans, including Chloris",
+    "publisher": "Ecosystem Restoration Standard",
+    "link": "https://docs.ers.org/AGB-benchmark-v1.1.pdf",
+    "date": null,
+    "type": "Company or trade blog"
    }
   ],
   "dealroomMaps": [
@@ -30574,14 +30840,14 @@
   "rankInTopic": 1,
   "problem": "Government runs on very old computer systems",
   "whoHasIt": "Federal agencies and the people who use their services. A federal watchdog found 11 critical systems that badly need replacing. They are about 23 to 60 years old.",
-  "rootCause": "Most of the money goes to keeping old systems alive. About 79% of planned federal technology spending in 2025, or $83 billion, was for running and maintaining systems.",
+  "rootCause": "Replacing a working system is risky and slow, and few people still know the old code. About 79% of planned federal technology spending in 2025, or $83 billion, was for running and maintaining existing systems, though it is unclear how much of that was for old ones.",
   "currentSolutions": "Rewriting systems in newer languages, moving them to the cloud, outside contractors, and AI that reads old code and rebuilds it.",
   "whyTheyFallShort": "Projects stall. Only 3 of the 11 systems had a complete plan, and delays came from funding gaps, staffing limits and weak project management.",
   "whyNow": "Security is at risk. Seven of the 11 have known security holes that can't be fixed without replacing parts of the system. Eight use old languages such as COBOL.",
   "whatsUnsolved": "Moving safely without breaking services people need. We found no outside proof yet that AI tools can do this for large government systems.",
   "howAIIsUsed": "AI reads very old computer code, explains what it does and helps rewrite it in modern languages.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Agencies are testing this, but a federal watchdog found only 3 of 11 critical old systems had a full plan to replace them.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside tests, AI could explain some old code about as well as the original notes, but rewriting it was shakier. The best AI models passed 70% of hidden checks on 10 COBOL programs. None of these tests was on a live government system.",
   "startups": [
    {
     "name": "Mechanical Orchard",
@@ -30654,6 +30920,20 @@
     "link": "https://siliconangle.com/2026/08/18/hypercubic-raises-5-3m-map-rewrite-legacy-cobol-apps-ai-agents/",
     "date": "Aug 18, 2026",
     "type": "News"
+   },
+   {
+    "supports": "23 AI models tested on turning COBOL programs into Java",
+    "publisher": "Vals AI and others (preprint)",
+    "link": "https://arxiv.org/abs/2612.40054",
+    "date": "Dec 2026",
+    "type": "Research"
+   },
+   {
+    "supports": "AI explanations of old code, scored by experts",
+    "publisher": "MITRE (preprint)",
+    "link": "https://arxiv.org/abs/2411.14971",
+    "date": "Nov 2024",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -30944,7 +31224,7 @@
   "topic": "Government services and courts",
   "rankInTopic": 4,
   "problem": "Public defenders have far too many cases and hours of body camera and jail call video to review for each one",
-  "whoHasIt": "People who can't afford a lawyer and the public defenders assigned to them. A national study recommends about 35 hours of lawyer time per felony case, versus 13.9 hours under the old 1973 standard.",
+  "whoHasIt": "People who can't afford a lawyer and the public defenders assigned to them. A national study recommends about 35 hours of lawyer time for even the least serious felonies, and 248 for a murder, versus 13.9 hours for any felony under the old 1973 standard.",
   "rootCause": "Caseloads were set by 50-year-old standards, and body cameras, phone and jail call recordings have added hours of video and audio to almost every case.",
   "currentSolutions": "Hiring more defenders and investigators, watching video at higher speed, paid transcription, and AI that transcribes and indexes evidence so lawyers can search it.",
   "whyTheyFallShort": "Offices can't hire fast enough, and much video evidence is never fully reviewed before a plea or trial.",
@@ -30956,7 +31236,7 @@
   "startups": [
    {
     "name": "JusticeText",
-    "whatItDoes": null,
+    "whatItDoes": "had raised $3 million in total by February 2024",
     "foundOnDealroomMap": false,
     "latestKnownRound": {
      "amountUSD": 2200000,
@@ -30975,24 +31255,24 @@
     "latestKnownRound": {
      "amountUSD": 4000000,
      "round": "Seed",
-     "leadInvestor": null,
-     "otherInvestors": "Greylock, South Park Commons, Elad Gil, others",
+     "leadInvestor": "Greylock and South Park Commons (co-led)",
+     "otherInvestors": "Elad Gil, others",
      "date": "Feb 2021",
-     "source": "https://www.cbinsights.com/company/reduct-video",
+     "source": "https://techcrunch.com/2021/02/11/reduct-video-funding/",
      "whatTheFigureIs": "Latest round"
     }
    }
   ],
   "keyFindings": [
    {
-    "finding": "A national study recommends about 35 hours of lawyer time per felony case, up from 13.9 hours under the old standard",
+    "finding": "A national study recommends about 35 hours of lawyer time for the least serious felonies, up from 13.9 hours for any felony under the old standard",
     "publisher": "ABA Journal",
     "link": "https://www.abajournal.com/news/article/in-watershed-moment-report-recommends-new-guidelines-for-public-defender-caseloads"
    }
   ],
   "sources": [
    {
-    "supports": "The National Public Defense Workload Study recommends about 35 hours per felony case and 22.3 per misdemeanor, versus 13.9 and 5.2 under 1973 guidelines",
+    "supports": "The National Public Defense Workload Study recommends about 35 hours for the least serious felonies and 22.3 for the more serious misdemeanors (13.8 for low-level ones). The 1973 guidelines worked out to 13.9 per felony and 5.2 per misdemeanor",
     "publisher": "ABA Journal",
     "link": "https://www.abajournal.com/news/article/in-watershed-moment-report-recommends-new-guidelines-for-public-defender-caseloads",
     "date": "Sep 2023",
@@ -31032,6 +31312,13 @@
     "link": "https://www.cbinsights.com/company/reduct-video",
     "date": null,
     "type": "Company database or review site"
+   },
+   {
+    "supports": "JusticeText: had raised $3 million in total by February 2024",
+    "publisher": "AfroTech (via Yahoo)",
+    "link": "https://tech.yahoo.com/computing/articles/2-computer-science-majors-raised-222028130.html",
+    "date": "Feb 2024",
+    "type": "News"
    }
   ],
   "dealroomMaps": []
@@ -31043,15 +31330,15 @@
   "topic": "Government services and courts",
   "rankInTopic": 5,
   "problem": "Courts can't find enough court reporters, so hearings get delayed or happen without an official record",
-  "whoHasIt": "Courts, lawyers and the people in civil, criminal and family cases. The number of US court reporters fell 21% over the last decade.",
+  "whoHasIt": "Courts, lawyers and the people in civil, criminal and family cases. The number of US court reporters fell 21% over the last decade, by a trade group's count.",
   "rootCause": "Stenographers are retiring faster than new ones are trained, and the training takes years.",
   "currentSolutions": "Hiring and pay raises, audio recording with human transcribers, and AI speech-to-text checked by people.",
   "whyTheyFallShort": "Without enough reporters, cases are drawn out, and recordings alone can leave gaps in the official record.",
-  "whyNow": "Speech recognition can now separate speakers and handle legal terms well enough to draft transcripts for human review.",
-  "whatsUnsolved": "Whether AI transcripts are accepted as the official record and meet accuracy rules.",
+  "whyNow": "Speech recognition is now good enough to draft transcripts for a person to review, though telling speakers apart is still hard.",
+  "whatsUnsolved": "How closely AI drafts must be checked before courts rely on them. In December 2026 the Texas Supreme Court ruled on an AI-assisted transcript of a deposition, which is sworn questioning outside court. That ruling does not cover what is said in a courtroom.",
   "howAIIsUsed": "AI speech recognition drafts transcripts of hearings and depositions and identifies each speaker, and human editors correct them before they are certified.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Outside studies found uncorrected AI drafts of legal speech get about 12% to 18% of words wrong. We found no test of the corrected version against a court reporter.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Outside tests of uncorrected AI drafts found from 3.5% to 18% of words wrong, and some errors changed the meaning. We found no test of AI plus a human checker against a court reporter.",
   "startups": [
    {
     "name": "Verbit",
@@ -31076,7 +31363,7 @@
      "round": "Series C",
      "leadInvestor": "Savano Capital Partners",
      "otherInvestors": "First Round Capital, The Legal Tech Fund",
-     "date": "Mar 28, 2026",
+     "date": "Mar 26, 2026",
      "source": "https://www.globallegalpost.com/news/court-reporting-and-litigation-services-firm-steno-raises-49m-in-funding-round-789984430",
      "whatTheFigureIs": "Latest round"
     }
@@ -31145,6 +31432,27 @@
     "link": "https://arxiv.org/abs/2211.17094",
     "date": "Dec 22, 2022",
     "type": "Research"
+   },
+   {
+    "supports": "Uncorrected AI drafts of 100 court cases got 3.5% of words wrong",
+    "publisher": "Queensland Sentencing Advisory Council",
+    "link": "https://www.sentencingcouncil.qld.gov.au/__data/assets/pdf_file/0008/917549/evaluating-ai-transcription-of-court-proceedings-technical-paper.pdf",
+    "date": "Oct 2026",
+    "type": "Government"
+   },
+   {
+    "supports": "Ruling on an AI-assisted deposition transcript",
+    "publisher": "Supreme Court of Texas (In re Hughey)",
+    "link": "https://versustexas.com/wp-content/uploads/In-re-Hughey-Texas-Supreme-Court-Opinion-25-0463.pdf",
+    "date": "Dec 4, 2026",
+    "type": "Government"
+   },
+   {
+    "supports": "Ruling on court hearings without a record",
+    "publisher": "California Supreme Court (Family Violence Appellate Project)",
+    "link": "https://www.courthousenews.com/wp-content/uploads/2026/08/court-reporter-california-supreme-decision.pdf",
+    "date": "Aug 10, 2026",
+    "type": "Government"
    }
   ],
   "dealroomMaps": []
@@ -31565,16 +31873,16 @@
   "field": "Chips & quantum",
   "topic": "Semiconductor design",
   "rankInTopic": 1,
-  "problem": "Most new chips have bugs that force a costly redesign, and hunting for them takes more of engineers' time than any other testing task",
+  "problem": "Few new chips work on the first try, and hunting for their bugs takes up much of engineers' time",
   "whoHasIt": "Chip design companies and tech firms that now design their own chips. In a 2026 industry study, only 5% of chip projects worked on the first try, down from 14% in 2024. In a 2022 study, engineers who test FPGAs (reprogrammable chips) spent more time debugging than on any other task.",
   "rootCause": "Chips keep getting more complex, with billions of parts. Checking every case before making the chip is slow. When a test fails, engineers dig through huge logs by hand to find the cause.",
   "currentSolutions": "Large teams of checking engineers, test benches, formal math checks, hardware emulators, and AI agents that write tests, trace failures to their cause and suggest fixes.",
-  "whyTheyFallShort": "Checking already takes 60% to 70% of the engineering work on a chip project, and it still misses bugs. At the newest sizes, one set of chip masks can cost tens of millions of dollars.",
+  "whyTheyFallShort": "Checking takes about half of the time on a chip project, by a 2026 industry study, and it still misses bugs. At the newest sizes, one set of chip masks can cost tens of millions of dollars.",
   "whyNow": "Many tech firms now design their own AI chips. AI models can now read and write chip design code and run test tools on their own.",
   "whatsUnsolved": "Outside proof that AI agents catch more bugs, find the true cause or shorten projects, and enough engineers who can check AI-written designs.",
   "howAIIsUsed": "AI agents write design code and tests, run the checking tools, read the design and failed test logs to find the cause, and suggest fixes for engineers to review.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results for AI chip checking and debugging come from the companies and trade press. We found no outside study showing it raises first-try success.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside tests, the best AI tools fixed many known chip bugs, but results varied by project and the tools often needed someone to catch the bug first. We found no outside test of ChipAgents or Bronco AI.",
   "startups": [
    {
     "name": "ChipAgents",
@@ -31584,7 +31892,7 @@
      "amountUSD": 60000000,
      "round": "Series A2",
      "leadInvestor": "B Capital",
-     "otherInvestors": "Micron, MediaTek",
+     "otherInvestors": "Micron, MediaTek, Rambus (joined Oct 2026, amount not disclosed)",
      "date": "Jul 29, 2026",
      "source": "https://hpcwire.com/off-the-wire/chipagents-expands-series-a-funding-to-134m-as-demand-grows-for-agentic-ai-in-semiconductor-design/",
      "whatTheFigureIs": "Latest round"
@@ -31680,6 +31988,13 @@
     "link": "https://sacra.com/c/chipagents",
     "date": "2025",
     "type": "Company database or review site"
+   },
+   {
+    "supports": "Seven AI models tried 417 old bugs from six public chip projects",
+    "publisher": "Peking University (preprint)",
+    "link": "https://arxiv.org/abs/2604.14709",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -31730,7 +32045,7 @@
      "amountUSD": 60000000,
      "round": "Series A2",
      "leadInvestor": "B Capital",
-     "otherInvestors": "Micron, MediaTek",
+     "otherInvestors": "Micron, MediaTek, Rambus (joined Oct 2026, amount not disclosed)",
      "date": "Jul 29, 2026",
      "source": "https://hpcwire.com/off-the-wire/chipagents-expands-series-a-funding-to-134m-as-demand-grows-for-agentic-ai-in-semiconductor-design/",
      "whatTheFigureIs": "Latest round"
@@ -31807,10 +32122,10 @@
   "currentSolutions": "In-house engineers, outside design firms, standard parts and reference designs, and AI tools that pick parts, read datasheets and check designs for mistakes.",
   "whyTheyFallShort": "Experienced board designers are scarce and busy. Outside firms add weeks. Mistakes found after manufacturing mean costly redos.",
   "whyNow": "AI can now read part datasheets and write design code, and reshoring has made US-built hardware a priority.",
-  "whatsUnsolved": "Independent proof that AI-designed boards work as well as expert ones, and growth in US board factories.",
+  "whatsUnsolved": "Independent proof that AI tools save time without hurting quality, and growth in US board factories.",
   "howAIIsUsed": "AI helps select parts, read datasheets, lay out and check circuit board designs as code, catching mistakes before boards are made.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Diode's speed claims are its own. We found no independent test of AI-designed boards against expert designs.",
+  "whyThatAnswer": "Diode's and Quilter's speed claims are their own. Outside tests have checked the quality of AI layouts, with mixed results, but we found none that timed engineers with and without these tools.",
   "startups": [
    {
     "name": "Diode",
@@ -31853,7 +32168,7 @@
     "supports": "US share of global PCB production fell from over 30% in 2000 to just 4%; China is about 50%",
     "publisher": "IPC (Global Electronics Association)",
     "link": "https://www.electronics.org/news-release/flaws-us-approach-electronics-manufacturing-require-urgent-changes-or-nation-will-grow",
-    "date": "2023",
+    "date": "Jan 24, 2022",
     "type": "Industry survey"
    },
    {
@@ -31869,6 +32184,20 @@
     "link": "https://citybiz.co/article/756944/quilter-raises-25-million-to-advance-autonomous-circuit-design/",
     "date": "Oct 2025",
     "type": "News"
+   },
+   {
+    "supports": "AI board layouts compared with human experts",
+    "publisher": "Penn State and others (preprint)",
+    "link": "https://arxiv.org/abs/2607.03261",
+    "date": "2026",
+    "type": "Research"
+   },
+   {
+    "supports": "US share of circuit board production about 4.2% by value in 2025",
+    "publisher": "Taiwan Printed Circuit Association, via I-Connect007",
+    "link": "https://iconnect007.com/article/148734/geopolitics-reshapes-pcb-industry-as-tpca-leads-taiwanus-push-at-apex-expo-2026/148731/pcb",
+    "date": "2026",
+    "type": "Company or trade blog"
    }
   ],
   "dealroomMaps": [

@@ -34,6 +34,13 @@ def rows(name):
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("&", "and")).strip("-")
 
+# Headlines corrected after the web address was set. Arya decided addresses stay as they are.
+KEEP_SLUG = {
+    "P132": "most-new-chips-have-bugs-that-force-a-costly-redesign-and-hunting-for-them-takes",
+    "P134": "about-half-of-doctor-referrals-to-specialists-are-never-completed",
+    "P139": "honey-bee-colonies-are-dying-at-record-rates-putting-crops-at-risk",
+}
+
 def expand(text):
     """'P009, P011-P013' -> P009, P011, P012, P013"""
     out = []
@@ -99,7 +106,7 @@ for r, _ in rows("Problems"):
             "otherInvestors": clean(f["Other investors"]), "date": clean(f["Date announced"]),
             "source": f["Source link"], "whatTheFigureIs": f["What the figure is"]}})
     ids = re.findall(r"M\d{3}", str(r["Map IDs"]))
-    problems.append({"id": pid, "slug": slug(r["Problem"])[:80].strip("-"), "field": field_of[r["Topic"]],
+    problems.append({"id": pid, "slug": KEEP_SLUG.get(pid) or slug(r["Problem"])[:80].strip("-"), "field": field_of[r["Topic"]],
         "topic": r["Topic"], "rankInTopic": r["Rank in topic"], "problem": r["Problem"],
         "whoHasIt": r["Who has it"], "rootCause": r["Root cause"], "currentSolutions": r["Current solutions"],
         "whyTheyFallShort": r["Why they fall short"], "whyNow": r["Why now"], "whatsUnsolved": r["What's unsolved"],

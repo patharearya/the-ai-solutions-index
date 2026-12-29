@@ -63,7 +63,8 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     <aside class="quick" aria-label="Quick look">
       <h2>Quick look</h2>
       <dl>
-        {fm && <><dt>The problem</dt><dd>{fm.quickProblem}</dd></>}
+        <dt>The problem</dt><dd class="line">{fm?.quickProblem ?? p.rootCause}</dd>
+        <dt>How AI is used</dt><dd class="line">{p.howAIIsUsed}</dd>
         <dt>Who's on it</dt><dd>{andList(startups.map((s) => s.name))}</dd>
         <dt>Is it working?</dt><dd><i class="dot" style={dot}></i>{p.isItWorking}</dd>
       </dl>
@@ -139,6 +140,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
 
 <style>
   .crumbs span { margin-right: 0.3rem; }
+  .quick .line { font-weight: 400; line-height: 1.4; }
   .prose { font-size: 1.125rem; line-height: 1.7; }
   .prose :global(h2) { margin: 2.25rem 0 0.5rem; font-size: 1.75rem; font-weight: 400; line-height: 1.2; }
   .prose :global(p) { margin: 0 0 1.1rem; }

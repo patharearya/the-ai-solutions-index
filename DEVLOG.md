@@ -243,12 +243,12 @@ Arya decided on 2026-12-29 that all 271 problems get a full story before the sit
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
 
-**Start here in the next session:** No batch is running. Batches need Arya's go.
+**Start here in the next session:** No batch is running. Arya starts one with the `/story-batch` skill.
 
 Batches 2 to 12 are finished. All their label changes and data fixes are in the workbook. Batch 12 (P040, P100, P063) changed no labels. Next is another batch of three:
 
-1. When Arya says go, run a batch of three with `../problem-site-handoff/docs/batch-process.md`. It replaces the one-story steps below.
-2. Skip P196 (drones near airports). A safety filter stopped its writer partway, and Arya chose to leave it for now.
+1. Run `/story-batch`. It follows `../problem-site-handoff/docs/batch-process.md`, which replaces the one-story steps below, and it commits and pushes by itself.
+2. Skipped problems, starting with P196, are listed in `../problem-site-handoff/ratings/skipped.md`. Arya reviews everything together at the end, using `ratings/final-review.md` in the same folder.
 3. Before launch, go through the "To do" rows in the workbook's Weak points tab. They include court dates, a possible sale of Ottonomy, and links that stopped working.
 
 The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.

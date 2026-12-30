@@ -60,5 +60,5 @@ The main job, the comparison, the best outside test with its link and size, who 
 ## Checking the ratings
 
 - The person or agent rating doesn't see the old label first.
-- A second rater, who hasn't seen the first answer, repeats every "Working well," every "Not working yet," every label that changed, and a random 1 in 10 of the rest.
-- If the two disagree, reread the sources and settle it. If many disagree for the same reason, the question is unclear, so fix the question and redo the ones it affects.
+- A second rater, who hasn't seen the first answer, rates every problem too.
+- If the two disagree, use the higher label, in the order Working well, Needs improvement, Not proven yet, Not working yet. The exception is a higher label that rests on a factual mistake or a missed study: then use the lower one. Write down every disagreement. (Arya decided this on December 29, 2026. Before that, the sources were reread to settle it.) If many disagree for the same reason, the question is unclear, so fix the question and redo the ones it affects.

@@ -277,3 +277,4 @@ Blocked pages may be read in Arya's Chrome, and each story gets a record of how 
 - The home page paused for 691 ms while loading when last measured on 2026-12-28.
 - Before the repo goes public: remove the practice lines in `README.md`, and check `tools/`, the notes in `problems.json` and the git history for anything private.
 - Run `npm audit` again before launch.
+- At launch, delete the `noindex` line from `src/layouts/Page.astro` and `src/pages/index.astro`. It keeps the preview site on GitHub Pages out of search results.

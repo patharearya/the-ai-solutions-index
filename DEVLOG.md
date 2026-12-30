@@ -303,3 +303,19 @@ A friend read the preview and said it was about problems, when the research is a
 ## 2026-12-29: redo round 1
 
 P024, P025, P035, P036, P040 and P051 are in the new format. 43 old-format stories are left. The current plan is `../problem-site-handoff/PLAN.md`, which replaces "Next: a story for every problem" above.
+
+## 2026-12-30: a school bus story blamed Zum's software for routes Zum didn't draw
+
+**What broke:** the live P057 story used Howard County, Maryland's bad first weeks in 2023 as evidence about Zum's AI routing.
+
+**First diagnosis:** none. The first version relied on a news report that Zum ran nearly half the county's bus routes, and we read "ran" as "planned".
+
+**What settled it:** the district's own outside review says it "uses the Tyler software product Versatrans to develop all of its bus routes". Zum supplied buses and drivers.
+
+**Fix:** Howard County is out of the story, and the note in `problems.json` about Louisville's failed plan now names the company that made it, AlphaRoute.
+
+**Lesson:** when a customer has a bad or good result, check which product did the job before crediting or blaming a startup for it.
+
+## 2026-12-30: redo rounds 2 to 4
+
+19 more stories are in the new format: P053, P057, P058, P063, P067, P077, P080, P084, P085, P097, P100, P101, P108, P111, P113, P116, P120, P132 and P134. No label changed. P065 is held for Arya because new evidence may affect its label. 24 old-format stories are left, counting P065.

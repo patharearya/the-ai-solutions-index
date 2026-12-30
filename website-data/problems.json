@@ -9813,8 +9813,8 @@
     "latestKnownRound": {
      "amountUSD": 46000000,
      "round": "Series B",
-     "leadInvestor": null,
-     "otherInvestors": "UP Partners",
+     "leadInvestor": "UP Partners",
+     "otherInvestors": null,
      "date": "Nov 18, 2024",
      "source": "https://cbinsights.com/company/unitx-1/financials",
      "whatTheFigureIs": "Latest round"
@@ -9884,6 +9884,13 @@
     "link": "https://www.mdpi.com/2076-3417/15/24/13134",
     "date": "2025",
     "type": "Research"
+   },
+   {
+    "supports": "UP Partners led UnitX's Series B",
+    "publisher": "36Kr Japan",
+    "link": "https://36kr.jp/316832/",
+    "date": "Jan 14, 2025",
+    "type": "News"
    }
   ],
   "dealroomMaps": [
@@ -12522,7 +12529,7 @@
     "publisher": "Monitoring Analytics",
     "link": "https://www.monitoringanalytics.com/reports/reports/2026/IMM_Analysis_of_the_20282029_RPM_Base_Residual_Auction_Part_A_20261030.pdf",
     "date": "Oct 30, 2026",
-    "type": "Government"
+    "type": "Research"
    },
    {
     "supports": "Field test in Phoenix: 25% less power for three hours",
@@ -14047,7 +14054,7 @@
     "supports": "Waste fell 17.7% in 31 stores using AI ordering, against stores without it",
     "publisher": "Valor and partners, published by Japan's agriculture ministry",
     "link": "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/attach/pdf/joho_renrakukai-50.pdf",
-    "date": "2024",
+    "date": "May 29, 2025",
     "type": "Research"
    },
    {
@@ -14723,7 +14730,7 @@
   "whyTheyFallShort": "Batteries are small and hard to see in a pile of trash. They aren't the only cause, but they are a major one.",
   "whyNow": "Fires are expensive. One industry report put the damage at about $2.5 billion in 2025. 2026 ran below 2025's pace through November, but that month's 36 fires were the most for any November since the count began in 2016.",
   "whatsUnsolved": "Keeping batteries out of the trash in the first place, and outside proof that detection systems cut fires.",
-  "howAIIsUsed": "AI cameras and X-ray scanners over the belt spot batteries hidden in trash. Some systems push them off with a blast of air, and others point a laser so a worker can remove them before they are crushed.",
+  "howAIIsUsed": "AI reads X-ray pictures of the trash on the belt and spots batteries hidden in it, which ordinary cameras can't see. Some systems push them off with a blast of air, and others point a laser so a worker can remove them before they are crushed.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Most of this is still in tests or a few plants, many outside the US, and fires at US and Canadian sites still numbered 448 in 2025.",
   "startups": [
@@ -15353,7 +15360,7 @@
   "topic": "Wildfire prevention and response",
   "rankInTopic": 1,
   "problem": "Wildfires are often spotted too late to stop",
-  "whoHasIt": "Fire crews, power companies and people who live in fire areas. The fastest-moving fires are only 2.7% of US wildfires but cause nearly 90% of the damage.",
+  "whoHasIt": "Fire crews, power companies and people who live in fire areas. The fastest-moving fires are only 2.7% of US wildfires mapped by satellite but cause nearly 90% of the damage.",
   "rootCause": "Many fires start far from people, so nobody calls 911 right away. US government satellites were not built to find small new fires.",
   "currentSolutions": "911 calls, lookout planes, AI cameras on towers, and new satellites made to find fires.",
   "whyTheyFallShort": "Satellites that watch all day are too far away to see small fires. Closer ones can see them but pass over only three or four times a day.",
@@ -15361,7 +15368,7 @@
   "whatsUnsolved": "Knowing which mix of cameras, sensors and satellites works best for the money. A government watchdog listed this as an open question in 2025.",
   "howAIIsUsed": "AI watches camera feeds from towers around the clock, spots smoke within minutes and pinpoints the fire for crews. New satellites also use AI to find fires.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Utilities credit AI cameras with catching fires early, like Colorado's Bear Creek Fire, though the US Forest Service spotted that one at the same time. Cameras can't see everywhere and satellites miss small fires.",
+  "whyThatAnswer": "California's fire agency says AI cameras picked up 636 fires in 2024 before any 911 call. But in a 2022 Canadian test, a human lookout beat all six camera systems, and a California power company found AI wasn't consistently faster than its own methods.",
   "startups": [
    {
     "name": "Pano AI",
@@ -15387,7 +15394,7 @@
      "leadInvestor": "Eclipse Capital",
      "otherInvestors": "Google, Salesforce and others",
      "date": "Aug 20, 2026",
-     "source": "https://thenextweb.com/news/muon-space-250m-google-salesforce-firesat",
+     "source": "https://www.muonspace.com/muon-space-closes-250-million-series-c-to-scale-space-infrastructure/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -15461,6 +15468,27 @@
     "publisher": "The Next Web",
     "link": "https://thenextweb.com/news/muon-space-250m-google-salesforce-firesat",
     "date": "Aug 20, 2026",
+    "type": "News"
+   },
+   {
+    "supports": "A human lookout against six camera systems on one Alberta tower",
+    "publisher": "FPInnovations",
+    "link": "https://library.fpinnovations.ca/media/FOP/TR2023N1.PDF",
+    "date": "Feb 2023",
+    "type": "Research"
+   },
+   {
+    "supports": "A test of three companies' AI on 160 cameras found it wasn't consistently faster",
+    "publisher": "PG&E",
+    "link": "https://pge.com/assets/pge/docs/about/corporate-responsibility-and-sustainability/pge-epic-project-3.45.pdf",
+    "date": "Aug 19, 2024",
+    "type": "Company announcement"
+   },
+   {
+    "supports": "636 fires picked up before any 911 call in 2024",
+    "publisher": "Mercury News via Government Technology",
+    "link": "https://insider.govtech.com/california/news/ai-cameras-are-spotting-california-wildfires-before-humans-call-911",
+    "date": "Sep 2025",
     "type": "News"
    }
   ],
@@ -31937,7 +31965,7 @@
   "topic": "Semiconductor design",
   "rankInTopic": 1,
   "problem": "Few new chips work on the first try, and hunting for their bugs takes up much of engineers' time",
-  "whoHasIt": "Chip design companies and tech firms that now design their own chips. In a 2026 industry study, only 5% of chip projects worked on the first try, down from 14% in 2024. In a 2022 study, engineers who test FPGAs (reprogrammable chips) spent more time debugging than on any other task.",
+  "whoHasIt": "Chip design companies and tech firms that now design their own chips. In a 2026 industry study, only 5% of people making custom chips said the first version worked, down from 14% in 2024. In a 2022 study, engineers who test FPGAs (reprogrammable chips) spent more time debugging than on any other task.",
   "rootCause": "Chips keep getting more complex, with billions of parts. Checking every case before making the chip is slow. When a test fails, engineers dig through huge logs by hand to find the cause.",
   "currentSolutions": "Large teams of checking engineers, test benches, formal math checks, hardware emulators, and AI agents that write tests, trace failures to their cause and suggest fixes.",
   "whyTheyFallShort": "Checking takes about half of the time on a chip project, by a 2026 industry study, and it still misses bugs. At the newest sizes, one set of chip masks can cost tens of millions of dollars.",
@@ -31990,7 +32018,7 @@
   ],
   "sources": [
    {
-    "supports": "Only 5% of chip projects worked first try in 2026, versus 14.4% in 2024",
+    "supports": "Only 5% of people making custom chips said the first version worked in 2026, versus 14.4% in 2024. Checking took 49% of a project's time on average",
     "publisher": "Siemens EDA and Wilson Research Group (study)",
     "link": "https://blogs.sw.siemens.com/verificationhorizons/2026/09/08/the-2026-functional-verification-study/",
     "date": "Sep 8, 2026",

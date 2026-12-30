@@ -869,7 +869,7 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 100000000,
-     "round": "Series D",
+     "round": "Series D (plus $40M in financing from the bank CIBC, March 2023)",
      "leadInvestor": "Tiger Global, Insight Partners",
      "otherInvestors": "Scale Venture Partners, Kleiner Perkins, GV, CRV",
      "date": "Apr 7, 2022",
@@ -948,6 +948,13 @@
     "link": "https://medcitynews.com/2023/07/stroke-funding-healthcare-ai/",
     "date": "Jul 27, 2023",
     "type": "News"
+   },
+   {
+    "supports": "Viz.ai: source for its $40 million in financing",
+    "publisher": "CIBC Innovation Banking",
+    "link": "https://innovationbanking.cibc.com/en/news/deal/cibc-innovation-banking-provides-40m-in-growth-capital-financing-to-viz-ai",
+    "date": "Mar 22, 2023",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [
@@ -25418,11 +25425,11 @@
    },
    {
     "name": "Contoro Robotics",
-    "whatItDoes": null,
+    "whatItDoes": "about $11 million more sold",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 12000000,
-     "round": "Series A",
+     "round": "Series A (a November 2026 SEC filing shows about $11M more sold)",
      "leadInvestor": null,
      "otherInvestors": "Doosan, Coupang, Amazon Industrial Innovation Fund, IMM, SV Investment, KB Investment, Kakao Ventures, Future Play",
      "date": "Mar 25, 2025",
@@ -25500,6 +25507,13 @@
     "publisher": "US Bureau of Labor Statistics",
     "link": "https://www.bls.gov/news.release/osh.htm",
     "date": "Nov 18, 2026",
+    "type": "Government"
+   },
+   {
+    "supports": "Contoro Robotics: about $11 million more sold",
+    "publisher": "US Securities and Exchange Commission",
+    "link": "https://www.sec.gov/Archives/edgar/data/1980558/000198055826000003/xslFormDX01/primary_doc.xml",
+    "date": "Nov 5, 2026",
     "type": "Government"
    }
   ],

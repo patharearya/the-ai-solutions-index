@@ -6667,7 +6667,7 @@
   "topic": "Insurance AI",
   "rankInTopic": 3,
   "problem": "Homes in disaster areas are hard to insure, and many homeowners in wildfire areas are losing coverage",
-  "whoHasIt": "Homeowners in areas with wildfires, hurricanes and storms. Insurers dropped policies in the riskiest ZIP codes about 80% more often than in the safest ones (2018-2022). California's last-resort FAIR Plan hit a record 646,000 policies in Sep 2025, nearly double two years before.",
+  "whoHasIt": "Homeowners in areas with wildfires, hurricanes and storms. Insurers dropped policies in the riskiest ZIP codes about 80% more often than in the safest ones (2018-2022). California's last-resort FAIR Plan covered 698,307 policies in Sep 2026, up 157% in four years.",
   "rootCause": "Disasters cost more, and insurers often lose money. Claims and expenses were higher than premiums in 22 of the 30 years from 1995 to 2024. Big insurers say old risk models and price rules don't cover today's wildfire losses, so they stop renewing or writing homes there.",
   "currentSolutions": "Higher prices, last-resort state plans, discounts for stronger homes, new California rules that let insurers use wildfire models, and AI models that price risk home by home.",
   "whyTheyFallShort": "Last-resort coverage is bare-bones and costly. Old models judge whole areas, so even lower-risk homes lose coverage. FAIR Plan growth slowed in 2026, but many homes still rely on it.",
@@ -6675,7 +6675,7 @@
   "whatsUnsolved": "Keeping insurance affordable, not just available, and proof that AI models price wildfire risk better over many fire seasons.",
   "howAIIsUsed": "AI simulates how a wildfire or storm would affect each home or small area. It prices the risk and tells owners which fixes would make a home insurable or cheaper.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The approach is new and untested over many fire seasons. Discount and accuracy claims come from the companies, and we found no independent test.",
+  "whyThatAnswer": "No outside test shows these tools help people get, keep or afford coverage. Tests of smaller steps are mixed: one university model did well on fires it had learned from and much less well on new ones. Stand's accuracy figures are its own.",
   "startups": [
    {
     "name": "Stand",
@@ -6713,9 +6713,9 @@
     "link": "https://files.gao.gov/reports/GAO-26-107867/index.html"
    },
    {
-    "finding": "California's last-resort FAIR Plan reached a record 646,000 policies in Sep 2025, nearly double two years earlier",
-    "publisher": "E&E News",
-    "link": "https://www.eenews.net/articles/insurers-flee-wildfire-prone-california-despite-state-assistance"
+    "finding": "California's last-resort FAIR Plan covered 698,307 home and business policies in Sep 2026, up 157% in four years",
+    "publisher": "California FAIR Plan",
+    "link": "https://www.cfpnet.com/key-statistics-data/"
    }
   ],
   "sources": [
@@ -6788,6 +6788,13 @@
     "link": "https://www.caymancompass.com/2026/02/27/insurtech-success-highlights-caymans-attraction-for-reinsurance-start-ups/",
     "date": "Feb 27, 2026",
     "type": "News"
+   },
+   {
+    "supports": "FAIR Plan had 698,307 policies in Sep 2026, up 157% in four years",
+    "publisher": "California FAIR Plan",
+    "link": "https://www.cfpnet.com/key-statistics-data/",
+    "date": "Data through Sep 2026",
+    "type": "Company data"
    }
   ],
   "dealroomMaps": [
@@ -7344,15 +7351,15 @@
   "topic": "Personal finance and investing",
   "rankInTopic": 1,
   "problem": "Filing taxes takes too much time and money",
-  "whoHasIt": "US taxpayers. The tax agency estimates that the average person spends about eight hours and $160 to file.",
+  "whoHasIt": "US taxpayers. The tax agency estimates that the average filer without a business spends about eight hours and $160 on a yearly return, including recordkeeping.",
   "rootCause": "Tax rules are complex, and people must gather forms from many places. Many pay for software or a preparer.",
   "currentSolutions": "Tax software, paid preparers, free programs for some people, and tax tools built into bank and payroll apps.",
   "whyTheyFallShort": "A free government option is gone. Direct File ended before the 2026 season. 94% of users rated it highly, but few people who qualified used it.",
   "whyNow": "With Direct File closed, companies are trying to fill the gap. april puts tax filing inside other apps and raised $38 million in July 2025.",
   "whatsUnsolved": "A simple free choice for everyone. People still disagree on whether the government or companies should provide it.",
-  "howAIIsUsed": "AI tax engines read tax forms, pre-fill returns and ask fewer questions, and they're built into bank and payroll apps people already use.",
+  "howAIIsUsed": "Some companies use AI to help build tax software that fills in returns from data in bank and payroll apps. Others use AI assistants that collect documents and prepare returns for an accountant to review.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Time savings come from the companies, and the free government filing option ended in 2026.",
+  "whyThatAnswer": "No outside test measured whether these tools save filers time or money on a correct return. Outside tests only score AI's tax answers on made-up cases, and time savings come from the companies.",
   "startups": [
    {
     "name": "april",
@@ -7385,7 +7392,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "The IRS estimates the average person filing a personal (nonbusiness) return spends about eight hours and $160",
+    "finding": "The IRS estimates the average filer without a business spends about eight hours and $160 on a return, including recordkeeping",
     "publisher": "Congressional Research Service",
     "link": "https://www.everycrsreport.com/files/2026-09-17_IF13314_af1cd9ea8fa990c8d0be7cdec9338704558358d0.pdf"
    }
@@ -8090,14 +8097,14 @@
   "rankInTopic": 1,
   "problem": "Bank money-laundering checks raise huge numbers of alerts, and more than 90% turn out to be false alarms",
   "whoHasIt": "Banks, fintechs and their compliance teams. McKinsey says that for most banks more than 90% of transaction-monitoring alerts are false positives.",
-  "rootCause": "Monitoring systems use fixed rules that flag anything unusual. Regulators expect every alert to be reviewed and documented, so teams must check each one by hand.",
+  "rootCause": "Monitoring systems use fixed rules that flag anything unusual. Banks are expected to look into the alerts, so teams check them one by one by hand.",
   "currentSolutions": "Rule-based monitoring, large teams of human reviewers, outsourced review centers, and AI agents that gather evidence, review alerts and draft case notes for people to approve.",
   "whyTheyFallShort": "Manual review is slow and costly, and real crime can hide among the false alarms. McKinsey says up to 85% of anti-money-laundering work is administrative.",
   "whyNow": "AI models can now read documents and records like a junior analyst, and regulators have signaled openness to new compliance tools.",
   "whatsUnsolved": "Independent proof that AI review catches as much real crime while cutting the workload, and how regulators will judge it.",
   "howAIIsUsed": "AI agents pull customer and business records, check them against watchlists and policies, write up each alert, and send their findings to a human reviewer.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Banks are testing these agents, but accuracy and savings figures come from the companies. We found no independent study.",
+  "whyThatAnswer": "No outside test of AI agents on a bank's real alerts counted both time saved and crime missed. The agent tests we found were run by a seller on made-up alerts. Older scoring models cut false alarms on past data but closed some important cases by mistake.",
   "startups": [
    {
     "name": "Arva AI",
@@ -8144,7 +8151,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Police looked at about 5.4% of the large cash reports banks filed from 2014 to 2023",
+    "finding": "Law enforcement opened about 5.4% of the large cash reports filed from 2014 to 2023 through the government's main search portal",
     "publisher": "US Government Accountability Office",
     "link": "https://www.gao.gov/products/GAO-25-106500"
    },

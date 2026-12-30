@@ -7995,11 +7995,11 @@
   "problem": "Most business spreadsheets contain errors, and finance teams make big decisions on them",
   "whoHasIt": "Analysts, investors and finance teams who build models in Excel. In a few small checks from 1997 to 2000, 49 of 54 business spreadsheets had errors. Dartmouth researchers later found wrong results in 43 of 50.",
   "rootCause": "Spreadsheet formulas have no built-in checks, one wrong cell spreads through linked sheets, and reviewers rarely trace every formula.",
-  "currentSolutions": "Peer review, firm templates, audit add-ins, and AI agents inside Excel that build and check models and explain each step.",
+  "currentSolutions": "Peer review, firm templates, audit add-ins, and AI agents inside Excel that build and check models.",
   "whyTheyFallShort": "Manual review misses errors in large models, and in one lab test, students working alone caught only 63% of the errors.",
   "whyNow": "AI agents can now read and edit spreadsheets directly, tracing formulas and flagging inconsistencies.",
   "whatsUnsolved": "Whether AI agents catch more errors than they introduce.",
-  "howAIIsUsed": "An AI agent inside Excel builds and updates financial models, checks formulas, and shows its steps so analysts can review them.",
+  "howAIIsUsed": "An AI agent inside Excel builds and updates financial models, and checks formulas. Analysts then review the changes.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "In a December 2026 test, the best AI fully repaired 76 of 99 spreadsheets with planted mistakes, and the worst repaired 13. We found no outside test of Endex or Meridian, and nothing showing that finance teams end up with fewer errors.",
   "startups": [
@@ -8019,7 +8019,7 @@
    },
    {
     "name": "Meridian",
-    "whatItDoes": "AI workspace for spreadsheet models that shows where each number comes from. Based in New York.",
+    "whatItDoes": "AI workspace for spreadsheet models, as described in February 2026. By December 2026 its web address led to a page that lists no product. Based in New York.",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 17000000,
@@ -8062,11 +8062,11 @@
     "type": "News"
    },
    {
-    "supports": "Microsoft Copilot Agent Mode in Excel vs Endex",
-    "publisher": "Windows Forum",
-    "link": "https://windowsforum.com/news/endex-the-excel-native-ai-analyst-for-financial-modeling.396098/",
-    "date": "2026",
-    "type": "News"
+    "supports": "Endex sells AI agents that work in Excel, Word and PowerPoint",
+    "publisher": "Endex",
+    "link": "https://endex.ai/",
+    "date": "Dec 2026",
+    "type": "Company announcement"
    },
    {
     "supports": "Shortcut AI Excel agent",
@@ -8076,7 +8076,7 @@
     "type": "News"
    },
    {
-    "supports": "Meridian: AI workspace for spreadsheet models that shows where each number comes from. Based in New York.",
+    "supports": "Meridian: AI workspace for spreadsheet models, as described in February 2026. By December 2026 its web address led to a page that lists no product. Based in New York.",
     "publisher": "TechCrunch",
     "link": "https://techcrunch.com/2026/02/11/meridian-ai-raises-17-million-to-remake-the-agentic-spreadsheet/",
     "date": "Feb 11, 2026",
@@ -18808,7 +18808,7 @@
   "whatsUnsolved": "Who sets the rules for AI review, and whether it improves accountability or just adds surveillance.",
   "howAIIsUsed": "Some tools turn the sound into text and rate or flag what was said, as Truleo does. Others, like Twelve Labs, use video models that describe what happens in footage second by second and let staff search large archives with plain-language questions.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a replay of old New York police audits, AI ranking would have found half of the mislabeled stops after about one video in four. The researchers tested their own models, and it wasn't a live trial. Two trials of Truleo found no clear overall effect on officers.",
+  "whyThatAnswer": "In a replay of old New York police audits, AI ranking would have found half of the mislabeled stops after about one video in four. The researchers tested their own models, and it wasn't a live trial. Trials of Truleo are mixed: two found gains on its own grades, but one with Arizona troopers found no clear change in what officers did.",
   "startups": [
    {
     "name": "Twelve Labs",
@@ -18829,13 +18829,13 @@
     "whatItDoes": "AI turns body camera audio into text and sorts what happened in each police stop.",
     "foundOnDealroomMap": false,
     "latestKnownRound": {
-     "amountUSD": 3880000,
-     "round": "Seed",
+     "amountUSD": 500000,
+     "round": "Crowdfunding",
      "leadInvestor": null,
-     "otherInvestors": "Alumni Ventures, StartEngine, Flex Capital, Arnold Ventures, Bessemer Venture Partners",
-     "date": null,
-     "source": "https://www.cbinsights.com/company/truleo",
-     "whatTheFigureIs": "Total raised, not one round"
+     "otherInvestors": "StartEngine investors",
+     "date": "Apr 17, 2023",
+     "source": "https://rss.globenewswire.com/news-release/2023/04/17/2647931/0/en/Body-Camera-Analytics-Company-Truleo-Reaches-500K-in-Investments.html",
+     "whatTheFigureIs": "Known round, may not be the latest"
     }
    }
   ],
@@ -18876,11 +18876,11 @@
     "type": "News"
    },
    {
-    "supports": "Truleo: Based in Greenville, South Carolina. Raised $3.88M in total.",
-    "publisher": "CB Insights",
-    "link": "https://www.cbinsights.com/company/truleo",
-    "date": null,
-    "type": "Company database or review site"
+    "supports": "Truleo said its StartEngine crowdfunding had reached $500,000",
+    "publisher": "Truleo, via GlobeNewswire",
+    "link": "https://rss.globenewswire.com/news-release/2023/04/17/2647931/0/en/Body-Camera-Analytics-Company-Truleo-Reaches-500K-in-Investments.html",
+    "date": "Apr 17, 2023",
+    "type": "Company announcement"
    },
    {
     "supports": "AI ranking of 1,156 old audit videos in New York",
@@ -25168,11 +25168,11 @@
   "problem": "Bridge inspections often need lane closures, special trucks and workers on ropes, which is slow, costly and risky",
   "whoHasIt": "State transportation departments and inspection firms. About 42,000 US bridges were rated poor as of June 2025, and most bridges must be inspected every two years.",
   "rootCause": "Inspectors need close views of hard-to-reach steel and concrete, so they use under-bridge trucks, lifts, rope access and traffic control.",
-  "currentSolutions": "Hands-on inspections with snooper trucks and lifts, rope teams, and fleets of AI-piloted drones that fly close to structures and build 3D models.",
+  "currentSolutions": "Hands-on inspections with snooper trucks and lifts, rope teams, and drones that use AI to avoid obstacles while they photograph structures up close.",
   "whyTheyFallShort": "Traditional access gear is expensive, closes lanes, and puts inspectors near traffic and at height, so inspections compete for limited budgets.",
   "whyNow": "Drones that use AI to avoid obstacles can now fly under bridges without GPS, and many state transportation departments run drone programs.",
   "whatsUnsolved": "Drones help with visual checks but cannot replace hands-on testing, and rules still require qualified inspectors.",
-  "howAIIsUsed": "Onboard AI lets drones see and avoid obstacles and fly close to structures on their own, including under bridges where GPS fails, while software turns images into 3D models.",
+  "howAIIsUsed": "Onboard AI lets drones see and avoid obstacles and photograph a part of a bridge that a person picks, even where GPS fails. Other software turns images into 3D models.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Studies of ordinary drones found lower costs on some bridges, but we found no outside test that fairly measures time, cost or lane closures for drones that steer themselves with AI.",
   "startups": [
@@ -27002,7 +27002,7 @@
   "whyTheyFallShort": "Legal aid can't meet demand, and the FTC alleged one popular robot lawyer app never tested whether its AI worked like a human lawyer.",
   "whyNow": "Chatbots can now draft legal documents in seconds, so many consumer legal apps launched, ahead of proof that they work.",
   "whatsUnsolved": "Independent tests of whether consumer AI legal tools give accurate advice and good outcomes.",
-  "howAIIsUsed": "AI chatbots fill out legal forms, write demand and dispute letters, and give step-by-step guidance for problems like parking tickets, refunds and small claims.",
+  "howAIIsUsed": "AI chatbots fill out legal forms, write demand and dispute letters, and give step-by-step guidance for problems like refunds, debt lawsuits and evictions.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "We found no fair test of whether people facing eviction or a debt lawsuit do better with an AI tool. The FTC said DoNotPay had not tested whether its AI worked like a human lawyer, which is not the same as showing that it failed.",
   "startups": [
@@ -27088,7 +27088,7 @@
    {
     "supports": "AI help and 1.1 million consumer complaints",
     "publisher": "Nature Human Behaviour",
-    "link": "https://www.nature.com/articles/s41562-026-02409-4",
+    "link": "https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/32/2026/02/s41562-026-02409-4.pdf",
     "date": "2026",
     "type": "Research"
    }

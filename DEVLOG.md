@@ -343,3 +343,15 @@ P208, P209, P212, P214, P224 and P227 are in the new format. No label changed. 1
 **What settled it:** the sensor's design paper. The researchers built it, but around a gel sold by GelSight, so both the draft and the suggested fix were wrong.
 
 **Lesson:** check a checker's replacement sentence at the source too, not only the sentence it replaces.
+
+## 2026-12-30: redo round 8
+
+P239, P243, P248, P261, P263 and P264 are in the new format. No label changed. 5 old-format stories are left.
+
+**What broke:** a P261 draft said "One study did measure understanding" of computer voices, and used only a seller's survey to show how listeners feel.
+
+**First diagnosis:** none. Every sentence matched the page it linked to.
+
+**What settled it:** reading the rest of the same two pages. One cites older studies that favor human speech, and the other reports an independent German study beside the seller's survey.
+
+**Lesson:** a sentence can match its source and still leave out what the source says next. Fact checks need to read around the quoted line.

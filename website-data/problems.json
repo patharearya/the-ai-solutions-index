@@ -6709,8 +6709,8 @@
   "whyNow": "California approved the first wildfire catastrophe models for pricing in 2025, and AI models can now use satellite, weather and fuel data at fine detail. After inflation, premiums rose about 3% nationally from 2019 to 2024, but 25% or more in parts of some states.",
   "whatsUnsolved": "Keeping insurance affordable, not just available, and proof that AI models price wildfire risk better over many fire seasons.",
   "howAIIsUsed": "AI simulates how a wildfire or storm would affect each home or small area. It prices the risk and tells owners which fixes would make a home insurable or cheaper.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "No outside test shows these tools help people get, keep or afford coverage. Tests of smaller steps are mixed: one university model did well on fires it had learned from and much less well on new ones. Stand's accuracy figures are its own.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Outside tests show AI can sort risky homes from safer ones, but one university model did much less well on fires it hadn't learned from. No outside test shows these tools help people get, keep or afford coverage. Stand's accuracy figures are its own.",
   "startups": [
    {
     "name": "Stand",
@@ -19308,8 +19308,8 @@
   "whyNow": "AI models can now read messy faxes and handwritten notes and pull out key details. A 2024 study found doctors still blame record systems for lost referrals.",
   "whatsUnsolved": "Getting referral details shared directly between clinics, and outside proof that AI intake gets more patients to their specialist visit.",
   "howAIIsUsed": "AI models read referral faxes and documents, pull out the patient and insurance details, check what is missing, and send each case to the right scheduler.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Outside studies show AI can read referral faxes faster, but none counted whether more patients saw a specialist, and none tested Tennr or Basata.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Hospitals testing their own tools found AI can cut the time staff spend on faxes, but no study counted whether more patients saw a specialist, and we found no outside test of Tennr or Basata.",
   "startups": [
    {
     "name": "Tennr",
@@ -20081,8 +20081,8 @@
   "whyNow": "Large language models can now follow a live call and suggest answers. A study of 5,172 agents found AI help raised issues solved per hour by 15%.",
   "whatsUnsolved": "Results for top workers, who gained very little in the study, and whether AI help keeps people in the job over years, not months.",
   "howAIIsUsed": "AI listens to live calls and chats, suggests answers and next steps to the worker, and checks every call for quality instead of a small sample.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "AI suggestions helped newer workers in several studies, but the size of the gain varies a lot. One study of 5,172 agents found 15% more issues solved per hour. A larger random test at Alibaba found chats only 1.1% faster, and the best workers got worse.",
+  "isItWorking": "Working well",
+  "whyThatAnswer": "In several studies of real customer chats, AI suggestions made newer workers faster without lowering average ratings. The size varies: 15% more issues solved per hour in one study, but chats only 1.1% faster in a larger random test at Alibaba, where the best workers got worse. We found no fair test of live help on phone calls.",
   "startups": [
    {
     "name": "Observe.AI",

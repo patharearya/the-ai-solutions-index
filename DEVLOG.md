@@ -331,3 +331,15 @@ P136, P139, P151, P155, P178 and P205 are in the new format. No label changed. 1
 **What settled it:** opening the page in a normal browser. The same facts are in Science News's open podcast transcript, so the story now links that.
 
 **Lesson:** a page that opened once isn't proof that a reader can open it. Check every old link again during a redo.
+
+## 2026-12-30: redo round 7
+
+P208, P209, P212, P214, P224 and P227 are in the new format. No label changed. 11 old-format stories are left.
+
+**What broke:** a P227 draft described a match-lighting test without naming its touch sensor, right before introducing GelSight, so readers would credit GelSight's sensor.
+
+**First diagnosis:** the checker said the sensor was the lab's own and suggested "not a GelSight product".
+
+**What settled it:** the sensor's design paper. The researchers built it, but around a gel sold by GelSight, so both the draft and the suggested fix were wrong.
+
+**Lesson:** check a checker's replacement sentence at the source too, not only the sentence it replaces.

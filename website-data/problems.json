@@ -2180,7 +2180,7 @@
   "whyTheyFallShort": "Experts are scarce and reviews take hours per case. Many results come back uncertain. Key evidence is buried in papers that labs can't read in time.",
   "whyNow": "Genome sequencing now costs around $1,000, so labs face far more data, and AI can now read research papers at scale.",
   "whatsUnsolved": "How much AI literature search raises diagnosis rates in real labs, judged independently.",
-  "howAIIsUsed": "AI reads millions of genetics papers to find every mention of each disease, gene and variant, so lab experts can judge a patient's variants faster with experts checking the results.",
+  "howAIIsUsed": "One startup's AI turns patients' own descriptions of symptoms into a list of possible diseases, and a doctor decides who gets tested. Another's software reads millions of genetics papers to find every mention of each disease, gene and variant, so lab experts can judge a patient's variants faster with experts checking the results.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "In a 2026 study, an AI model helped find a diagnosis for 18 of 376 unsolved cases, 11 of them new. OpenAI supported the testing, and there was no comparison with an ordinary recheck. We found no outside study showing higher diagnosis rates with either startup.",
   "startups": [
@@ -8137,9 +8137,9 @@
   "whyTheyFallShort": "Manual review is slow and costly, and real crime can hide among the false alarms. McKinsey says up to 85% of anti-money-laundering work is administrative.",
   "whyNow": "AI models can now read documents and records like a junior analyst, and regulators have signaled openness to new compliance tools.",
   "whatsUnsolved": "Independent proof that AI review catches as much real crime while cutting the workload, and how regulators will judge it.",
-  "howAIIsUsed": "AI agents pull customer and business records, check them against watchlists and policies, write up each alert, and send their findings to a human reviewer.",
+  "howAIIsUsed": "AI agents pull customer and business records, check them against watchlists and policies, write up each alert, and send their findings to a human reviewer. Some also close low-risk alerts without one.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "No outside test of AI agents on a bank's real alerts counted both time saved and crime missed. The agent tests we found were run by a seller on made-up alerts. Older scoring models cut false alarms on past data but closed some important cases by mistake.",
+  "whyThatAnswer": "No outside test of AI agents on a bank's real alerts counted both time saved and crime missed. The agent tests we found were run or paid for by the sellers, one of them on made-up alerts. Older scoring models cut false alarms on past data but closed some important cases by mistake.",
   "startups": [
    {
     "name": "Arva AI",
@@ -21030,10 +21030,10 @@
     "latestKnownRound": {
      "amountUSD": 200000000,
      "round": null,
-     "leadInvestor": "Greenoaks",
-     "otherInvestors": "Index Ventures",
+     "leadInvestor": "Greenoaks and Index Ventures (co-led)",
+     "otherInvestors": "CVS Health Ventures, others",
      "date": "Jul 30, 2026",
-     "source": "https://thenextweb.com/news/simile-200-million-agentic-twins-ai-market-research",
+     "source": "https://www.simile.com/blog/series-b",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -21194,10 +21194,10 @@
     "latestKnownRound": {
      "amountUSD": 200000000,
      "round": null,
-     "leadInvestor": "Greenoaks",
-     "otherInvestors": "Index Ventures",
+     "leadInvestor": "Greenoaks and Index Ventures (co-led)",
+     "otherInvestors": "CVS Health Ventures, others",
      "date": "Jul 30, 2026",
-     "source": "https://thenextweb.com/news/simile-200-million-agentic-twins-ai-market-research",
+     "source": "https://www.simile.com/blog/series-b",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -21251,6 +21251,13 @@
     "link": "https://pulse2.com/outset-raises-80-million-to-expand-ai-customer-research-and-simulations/",
     "date": "Dec 3, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Simile raised over $200 million, co-led by Greenoaks and Index Ventures",
+    "publisher": "Simile",
+    "link": "https://www.simile.com/blog/series-b",
+    "date": "Jul 2026",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [

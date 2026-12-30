@@ -2057,10 +2057,10 @@
   "currentSolutions": "Giving more people the real drug than the placebo, using past patient data, and AI that predicts how each patient would do without the drug.",
   "whyTheyFallShort": "Placebos put some people off. In a 2015 survey by a cancer center, 46% of Americans named getting a placebo as a concern about trials.",
   "whyNow": "AI models of patients are being tested. In March 2026, Unlearn said its models would be used in an early trial for ALS, a nerve disease.",
-  "whatsUnsolved": "Trust from regulators. In October 2024, a US drug official said the agency was still thinking about it and was not ready to fully accept AI patient models.",
+  "whatsUnsolved": "Proof in a real trial, and how far regulators will go. In 2022 the European Medicines Agency accepted the statistical method for some randomized trials, but not AI patients standing in for real placebo patients. In October 2024, a US drug official said the agency was still thinking about that second use for cancer trials.",
   "howAIIsUsed": "AI builds a 'digital twin' for each patient that predicts how they would do without the drug, so fewer people need a placebo.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "It is being used in some trials, but US regulators were still deciding how far to accept it.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Replays of finished Alzheimer's trials suggest AI forecasts could cut the number of people needed by about 9% to 20%, but simpler methods got much of the same gain, and companies ran those studies. We found no finished trial that put fewer people on placebo because of AI.",
   "startups": [
    {
     "name": "Unlearn",
@@ -2087,8 +2087,8 @@
   "sources": [
    {
     "supports": "Survey on worries about trials",
-    "publisher": "Memorial Sloan Kettering, via Medical Xpress",
-    "link": "https://medicalxpress.com/news/2016-05-survey-americans-enroll-clinical-trials.pdf",
+    "publisher": "Memorial Sloan Kettering Cancer Center",
+    "link": "https://www.mskcc.org/news-releases/despite-pressing-need-survey-finds-most-americans-unlikely-enroll-clinical-trials",
     "date": "May 2016",
     "type": "Industry survey"
    },
@@ -3564,12 +3564,12 @@
   "whoHasIt": "Older adults and their families. In a 2025 national USAging survey, 89% of local aging agencies said staff shortages had reduced care visits for some older adults.",
   "rootCause": "Low pay and hard work. Home health and personal care aides earned a median of $35,800 in 2025, and many leave for other jobs.",
   "currentSolutions": "Home care agencies, family members, nursing homes, scheduling software, and sensors that spot falls.",
-  "whyTheyFallShort": "People still go without help. In the same survey, 84% of agencies saw older adults enter nursing homes when enough support could have kept them at home.",
+  "whyTheyFallShort": "People still go without help. In the same survey, 84% of agencies said it was a problem that older adults were entering nursing homes when enough support could have kept them at home.",
   "whyNow": "The need is growing fast. The US will have about 760,500 openings for these aides each year through 2035. Falls killed about 43,000 adults aged 65 and older in 2024.",
   "whatsUnsolved": "Proof that the technology works. A 2026 National Council on Aging report called for rigorous, independent testing of AI tools in home care, and warned about privacy, accuracy and bias.",
   "howAIIsUsed": "AI sensors in residents' rooms spot falls or risky movement and alert staff, and AI helps schedule caregivers.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "We found no outside study showing that AI fall-prediction sensors reduce falls.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI room sensors helped staff reach people who fell much sooner in two studies, but neither had a comparison group for that result, and studies disagree on whether falls drop. We found no fair test showing that they let the same staff care for more people.",
   "startups": [
    {
     "name": "Inspiren",
@@ -4826,15 +4826,15 @@
   "topic": "Testing and diagnosis",
   "rankInTopic": 3,
   "problem": "Too many antibiotics are given when they won't help",
-  "whoHasIt": "Patients, and everyone who needs antibiotics to keep working. At least 28% of antibiotics given outside hospitals are not needed.",
+  "whoHasIt": "Patients, and everyone who needs antibiotics to keep working. At least 28% of antibiotics given in US doctors' offices and emergency rooms are not needed, a study of 2014 and 2015 estimated.",
   "rootCause": "Infections from viruses and bacteria can look the same, but antibiotics only work on bacteria. Doctors often must decide before test results come back.",
   "currentSolutions": "Doctor training, rapid tests for single germs, waiting to see if a patient gets better, and tests that read how the body is reacting.",
   "whyTheyFallShort": "It is still common. About 30% of antibiotics given in US hospitals are also unnecessary or not the best choice.",
-  "whyNow": "New tests can tell a bacterial infection from a viral one. In a 2025 study, one test could have cut wrong antibiotic choices by 60% to 70%.",
+  "whyNow": "New tests can tell a bacterial infection from a viral one. US regulators cleared one of them, TriVerity, for emergency rooms in January 2025. Its maker's study estimated it could have cut wrong antibiotic choices by 60% to 70%, but that was worked out afterward, and no doctor acted on the scores.",
   "whatsUnsolved": "Use in regular doctors' offices, where most antibiotics are given. The main new test is made for emergency rooms, and some study authors had ties to the company.",
   "howAIIsUsed": "An AI-based blood test reads the body's immune response to tell if an infection is bacterial or viral, so doctors know when antibiotics will help.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A 2025 Nature Medicine study supported the test's accuracy, but it is only starting to be used.",
+  "whyThatAnswer": "In the maker's own study of 1,222 adults, the test told bacterial from viral infections better than older blood tests, but some patients with low scores still had bacterial infections. We found no published results showing that doctors who see its scores give fewer needless antibiotics.",
   "startups": [
    {
     "name": "Inflammatix",

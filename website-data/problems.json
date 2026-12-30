@@ -27003,8 +27003,8 @@
   "whyNow": "Chatbots can now draft legal documents in seconds, so many consumer legal apps launched, ahead of proof that they work.",
   "whatsUnsolved": "Independent tests of whether consumer AI legal tools give accurate advice and good outcomes.",
   "howAIIsUsed": "AI chatbots fill out legal forms, write demand and dispute letters, and give step-by-step guidance for problems like refunds, debt lawsuits and evictions.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "We found no fair test of whether people facing eviction or a debt lawsuit do better with an AI tool. The FTC said DoNotPay had not tested whether its AI worked like a human lawyer, which is not the same as showing that it failed.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Complaints to financial companies that looked AI-written got money or another fix more often, by about 7 percentage points. But a study of federal lawsuits found no clear difference in wins, and we found no fair test of AI in eviction or debt cases.",
   "startups": [
    {
     "name": "DoNotPay",

@@ -2539,16 +2539,16 @@
    },
    {
     "name": "Sheer Health",
-    "whatItDoes": null,
+    "whatItDoes": "its $13 million Series A, listed under 2025 with no lead investor",
     "foundOnDealroomMap": false,
     "latestKnownRound": {
-     "amountUSD": 3500000,
-     "round": null,
+     "amountUSD": 13000000,
+     "round": "Series A",
      "leadInvestor": null,
-     "otherInvestors": "Four Acres Venture Capital, Fiat Ventures, Divergent Capital",
-     "date": null,
-     "source": "https://simplify.jobs/c/Sheer-Health",
-     "whatTheFigureIs": "Known round, may not be the latest"
+     "otherInvestors": null,
+     "date": "2025",
+     "source": "https://www.sheerhealth.com/press",
+     "whatTheFigureIs": "Latest round"
     }
    }
   ],
@@ -2601,6 +2601,13 @@
     "link": "https://www.aol.com/news/ceo-using-ai-fight-insurance-145418263.html",
     "date": null,
     "type": "News"
+   },
+   {
+    "supports": "Sheer Health: its $13 million Series A, listed under 2025 with no lead investor",
+    "publisher": "Sheer Health",
+    "link": "https://www.sheerhealth.com/press",
+    "date": "2025",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": []
@@ -23978,7 +23985,7 @@
   "whatsUnsolved": "Pay. Software can use fewer buses, but it does not create drivers or raise wages.",
   "howAIIsUsed": "AI plans bus routes using traffic and student addresses, so districts need fewer routes and drivers.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Studies in Boston and Denver found that routing programs let schools use fewer buses, but the people measuring had helped build the tools. In Louisville, a new AI-made route plan went badly on its first day. We found no outside test of Zum or HopSkipDrive.",
+  "whyThatAnswer": "Studies in Boston and Denver found that routing programs let schools use fewer buses, but the people measuring had helped build the tools. In Louisville, a route plan made by another company, AlphaRoute, went badly on its first day. We found no outside test of Zum or HopSkipDrive.",
   "startups": [
    {
     "name": "Zum",
@@ -30882,7 +30889,7 @@
   "whatsUnsolved": "Moving safely without breaking services people need. We found no outside proof yet that AI tools can do this for large government systems.",
   "howAIIsUsed": "AI reads very old computer code, explains what it does and helps rewrite it in modern languages.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In outside tests, AI could explain some old code about as well as the original notes, but rewriting it was shakier. The best AI models passed 70% of hidden checks on 10 COBOL programs. None of these tests was on a live government system.",
+  "whyThatAnswer": "In outside tests, AI could explain some old code about as well as the original notes, but rewriting it was shakier. On a test of 10 COBOL programs, the best AI models now pass about 99% of hidden checks, up from 70% on an earlier version that can't be compared directly. No test was on a live government system or compared AI with programmers.",
   "startups": [
    {
     "name": "Mechanical Orchard",
@@ -30968,6 +30975,13 @@
     "publisher": "MITRE (preprint)",
     "link": "https://arxiv.org/abs/2411.14971",
     "date": "Nov 2024",
+    "type": "Research"
+   },
+   {
+    "supports": "AI models' current scores on 10 COBOL programs",
+    "publisher": "Vals AI",
+    "link": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+    "date": "Dec 22, 2026",
     "type": "Research"
    }
   ],

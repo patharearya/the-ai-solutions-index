@@ -238,7 +238,7 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 41 are written, so 230 are left. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 44 are written, so 227 are left, counting the skipped P196. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.

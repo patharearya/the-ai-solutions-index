@@ -1108,7 +1108,7 @@
   "whatsUnsolved": "Whether faster detection with AI headsets improves patient outcomes, and how often the alerts are wrong.",
   "howAIIsUsed": "A headset that nurses can put on in minutes streams brain signals to the cloud, where AI flags likely seizures and status epilepticus for doctors to review.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In an outside test of a similar product, AI was good at ruling out the most dangerous long seizures but missed about a third of recordings with seizures. We found no independent test in intensive care of the AI in Zeto's headset.",
+  "whyThatAnswer": "In an outside test of a similar product, AI was good at ruling out the most dangerous long seizures but missed between a third and over half of the 15 recordings with any clear seizure, depending on the alert setting. We found no independent test in intensive care of the AI in Zeto's headset.",
   "startups": [
    {
     "name": "Zeto",
@@ -1116,7 +1116,7 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 31000000,
-     "round": null,
+     "round": "Series B",
      "leadInvestor": "MindWorks Global",
      "otherInvestors": null,
      "date": "Jan 8, 2025",
@@ -3983,8 +3983,8 @@
   "whyNow": "AI can now read radiology reports and images at scale and drive reminders and scheduling.",
   "whatsUnsolved": "Independent multi-site proof that AI tracking raises follow-up and catches cancers earlier.",
   "howAIIsUsed": "AI reads CT scans and reports to find incidental lung nodules, then tracks each patient and coordinates the recommended follow-up with care teams.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Bunkerhill reports better follow-up at customer sites, but these results are company-supplied.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "One randomized trial of software that reads reports and reminds patients raised completed follow-up from 54% to 70%, but it covered many kinds of scan, not only lung spots. Results for lung spots come from single hospitals or groups that can't be compared. We found no outside controlled test of Bunkerhill or Eon.",
   "startups": [
    {
     "name": "Bunkerhill",
@@ -4031,7 +4031,7 @@
     "type": "Research"
    },
    {
-    "supports": "Research shows up to 70% of incidental pulmonary nodules are not followed up according to guidelines",
+    "supports": "At two VA hospitals, a coded tracking list without AI cut missed or late follow-up scans from 74 of 100 patients to 10 of 100. The paper also cites earlier research that up to 70% of these spots aren't followed up as guidelines advise.",
     "publisher": "NIH PubMed Central (peer-reviewed study)",
     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8048208",
     "date": "Apr 21, 2017",

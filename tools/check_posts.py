@@ -11,7 +11,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PROBLEMS = {p["id"]: p for p in json.loads((ROOT / "website-data/problems.json").read_text(encoding="utf-8"))}
-SECTIONS = ["is it working", "what it would take to work on this", "what's still unsolved"]
+# TITLES holds the titles the site shows. The handoff copy of this tool has no titles file.
+TITLES = ROOT / "website-data/titles.json"
+TITLES = json.loads(TITLES.read_text(encoding="utf-8")) if TITLES.exists() else {}
+SECTIONS = ["why it's happening now", "how ai is used", "is it working?", "what's still unsolved"]  # in this order
+AI_AT_LEAST, BACKGROUND_AT_MOST = 35, 30  # percent of the words. Aim for 40 and 25.
 PRIVATE_WORDS = ["Within 3 months", "Within 6 months", "Within 12 months", "Few others", "demo rating", "Startups needed", "Audit log"]
 LABEL = {"Not proven yet", "Needs improvement", "Not working yet", "Working well"}
 
@@ -39,9 +43,18 @@ def check(path, test_links):
     words = len(plain(body).replace("#", " ").replace("*", " ").split())
     if not 1000 <= words <= 1500: bad.append(f"{words} words (needs 1,000 to 1,500)")
     low = body.lower().replace("\u2019", "'")
+    parts = re.split(r"^## +(.*?)\s*$", plain(low), flags=re.M)  # opening, heading, text, heading, text...
+    heads, sizes = parts[1::2], [len(t.split()) for t in parts[::2]]
     for s in SECTIONS:
-        if not re.search(r"^## .*" + re.escape(s), low, re.M): bad.append(f"missing section: {s}")
-    if "our view" not in low: bad.append("'What it would take' is not marked as our view")
+        if s not in heads: bad.append(f"missing section: {s}")
+    if "what it would take to work on this" in heads: bad.append("remove 'What it would take to work on this'")
+    if all(s in heads for s in SECTIONS):
+        if [h for h in heads if h in SECTIONS] != SECTIONS: bad.append("sections out of order, should be: " + ", ".join(SECTIONS))
+        at = heads.index("how ai is used")
+        ai, before = (100 * n / sum(sizes) for n in (sizes[at + 1], sum(sizes[:at + 1])))
+        if ai < AI_AT_LEAST: bad.append(f"'How AI is used' is {ai:.0f}% of the story (needs {AI_AT_LEAST}% or more)")
+        if before > BACKGROUND_AT_MOST: bad.append(f"everything before 'How AI is used' is {before:.0f}% (needs {BACKGROUND_AT_MOST}% or less)")
+    if meta.get("id") in TITLES and meta.get("title") != TITLES[meta["id"]]: bad.append(f"title should be '{TITLES[meta['id']]}'")
     for s in p["startups"]:
         name = re.sub(r"\s*\(.*?\)", "", s["name"])
         if name.lower() not in plain(low): bad.append(f"startup not mentioned: {name}")

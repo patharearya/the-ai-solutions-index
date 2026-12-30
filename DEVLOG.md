@@ -355,3 +355,15 @@ P239, P243, P248, P261, P263 and P264 are in the new format. No label changed. 5
 **What settled it:** reading the rest of the same two pages. One cites older studies that favor human speech, and the other reports an independent German study beside the seller's survey.
 
 **Lesson:** a sentence can match its source and still leave out what the source says next. Fact checks need to read around the quoted line.
+
+## 2026-12-30: redo round 9, the last one
+
+P267, P268, P272, P275 and P276 are in the new format. No label changed. No old-format stories are left.
+
+**What broke:** a P268 draft said dentists using AI chose drilling-type treatment more often, 24% of the time instead of 17%. The same sentence in the source says gentler treatment rose too, from 32% to 36%.
+
+**First diagnosis:** none. The numbers were right, so the draft looked right.
+
+**What settled it:** the full sentence in the 2026 review, and the trial's own summary, which reports both increases.
+
+**Lesson:** when a study reports several results together, give the ones that point the other way too.

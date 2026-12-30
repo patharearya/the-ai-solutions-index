@@ -30503,7 +30503,7 @@
   "whatsUnsolved": "Small pieces and cleanup. About 1.2 million pieces are 1 to 10 cm wide, and most are too small to track. Removing junk is still mostly in testing.",
   "howAIIsUsed": "AI and machine learning help track junk with radar, predict close passes between objects and decide which ones to watch most closely.",
   "isItWorking": "Not working yet",
-  "whyThatAnswer": "In outside tests by NASA, ESA and a Singapore university, AI was mostly no better than simple methods at telling dangerous close passes from safe ones. We found no outside test of the AI in the products on sale.",
+  "whyThatAnswer": "In tests by NASA, ESA and a Singapore university, AI was mostly little or no better than simple methods at telling dangerous close passes from safe ones. The Singapore AI beat the latest risk number alone but tied with a fuller rule. We found no outside test of the AI in the products on sale.",
   "startups": [
    {
     "name": "LeoLabs",
@@ -30592,7 +30592,7 @@
     "type": "Research"
    },
    {
-    "supports": "AI and a simple rule tied at sorting dangerous passes from safe ones",
+    "supports": "AI tied with a fuller simple rule at sorting dangerous passes from safe ones, and beat the latest risk number alone",
     "publisher": "National University of Singapore (preprint)",
     "link": "https://arxiv.org/abs/2612.29969",
     "date": "Dec 18, 2026",
@@ -31752,7 +31752,7 @@
   "whyTheyFallShort": "Cameras are not allowed everywhere. State laws often limit them to certain places, such as school zones, and some states ban them.",
   "whyNow": "Cameras can work. In a Maryland county, ordinary speed cameras, not AI ones, cut the chance that a crash caused a death or serious injury by 39%. Newer AI cameras also watch stop signs.",
   "whatsUnsolved": "Trust. People worry about privacy and about tickets being used to make money. Results for stop sign cameras so far come from the company that sells them.",
-  "howAIIsUsed": "AI cameras on buses and poles spot drivers who speed, run stop signs or block bus lanes, and send the evidence to people to review, such as company staff and police.",
+  "howAIIsUsed": "AI cameras on poles spot drivers who run stop signs, and AI cameras on buses spot vehicles blocking bus lanes and stops. Both send the evidence to people to review, such as company staff and police.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "New York's transit agency says buses run 5% faster on routes with AI cameras, but there's little outside study, and many state laws limit where cameras can go.",
   "startups": [

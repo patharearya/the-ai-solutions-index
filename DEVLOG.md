@@ -318,4 +318,4 @@ P024, P025, P035, P036, P040 and P051 are in the new format. 43 old-format stori
 
 ## 2026-12-30: redo rounds 2 to 4
 
-19 more stories are in the new format: P053, P057, P058, P063, P067, P077, P080, P084, P085, P097, P100, P101, P108, P111, P113, P116, P120, P132 and P134. No label changed. P065 is held for Arya because new evidence may affect its label. 24 old-format stories are left, counting P065.
+19 more stories are in the new format: P053, P057, P058, P063, P067, P077, P080, P084, P085, P097, P100, P101, P108, P111, P113, P116, P120, P132 and P134. No label changed. P065 was held because new evidence might have affected its label. Arya kept "Not working yet", and it went live the same day after its own fact check. P063 got a new title, because its bus cameras catch parking and stopping, not dangerous driving. 23 old-format stories are left.

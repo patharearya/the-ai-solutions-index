@@ -247,7 +247,7 @@ Arya decided on 2026-12-29 that all 271 problems get a full story before the sit
 
 Batches 2 to 12 are finished. All their label changes and data fixes are in the workbook. Batch 12 (P040, P100, P063) changed no labels. Next is another batch of three:
 
-1. Run `/story-batch`. It follows `../problem-site-handoff/docs/batch-process.md`, which replaces the one-story steps below, and it commits and pushes by itself.
+1. Run `/story-status` to see what's left in each field, then `/story-batch field 3` (or another number). Several sessions can run at once, one field each. It follows `../problem-site-handoff/docs/batch-process.md`, which replaces the one-story steps below, and it commits and pushes by itself.
 2. Skipped problems, starting with P196, are listed in `../problem-site-handoff/ratings/skipped.md`. Arya reviews everything together at the end, using `ratings/final-review.md` in the same folder.
 3. Before launch, go through the "To do" rows in the workbook's Weak points tab. They include court dates, a possible sale of Ottonomy, and links that stopped working.
 

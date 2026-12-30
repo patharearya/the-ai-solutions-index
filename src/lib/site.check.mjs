@@ -1,7 +1,7 @@
 // Run: node src/lib/site.check.mjs
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { money, splitName } from "./site.js";
+import { money, slugOf, splitName } from "./site.js";
 
 const expected = {
   "ASI (formerly Air Space Intelligence)": ["ASI", "formerly Air Space Intelligence"],
@@ -27,4 +27,6 @@ const titles = JSON.parse(readFileSync(new URL("../../website-data/titles.json",
 assert.deepEqual(Object.keys(titles).sort(), problems.map((p) => p.id).sort());
 assert.equal(new Set(Object.values(titles)).size, problems.length, "two pages share a title");
 for (const [id, t] of Object.entries(titles)) assert.ok(t && t.length <= 70, `${id}: title missing or over 70 characters`);
+assert.equal(slugOf("Bacterial or viral? A drug's test"), "bacterial-or-viral-a-drugs-test");
+assert.equal(new Set(Object.values(titles).map(slugOf)).size, problems.length, "two pages share an address");
 console.log(`ok: ${problems.length} titles, ${names.size} names, ${bracketed.length} with notes`);

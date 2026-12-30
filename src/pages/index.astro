@@ -4,7 +4,7 @@ import "@fontsource-variable/instrument-sans/wght.css";
 import problems from "../../website-data/problems.json";
 import fields from "../../website-data/fields.json";
 import titles from "../../website-data/titles.json";
-import { SITE_NAME, STATUSES, STATUS_COLORS, splitName, url } from "../lib/site.js";
+import { SITE_NAME, STATUSES, STATUS_COLORS, slugOf, splitName, url } from "../lib/site.js";
 
 const posts = Object.keys(import.meta.glob("../../posts/*.md")).map((f) => f.match(/(P\d+)\.md$/)[1]);
 const statusOf = (p) => {
@@ -17,7 +17,7 @@ const data = {
   statuses: STATUSES,
   fields: fields.map((f) => ({ name: f.name, slug: f.slug, count: f.problemCount, topics: f.topics.length })),
   problems: problems.map((p) => ({
-    t: titles[p.id], problem: p.problem, slug: p.slug, topic: p.topic, f: fields.findIndex((f) => f.name === p.field), s: statusOf(p),
+    t: titles[p.id], problem: p.problem, slug: slugOf(titles[p.id]), topic: p.topic, f: fields.findIndex((f) => f.name === p.field), s: statusOf(p),
     w: p.startups.map((s) => splitName(s.name).name), story: posts.includes(p.id),
   })),
 };

@@ -3,13 +3,13 @@ import Page from "../../layouts/Page.astro";
 import problems from "../../../website-data/problems.json";
 import fields from "../../../website-data/fields.json";
 import titles from "../../../website-data/titles.json";
-import { STATUSES, STATUS_COLORS, splitName, money, longDate, url } from "../../lib/site.js";
+import { STATUSES, STATUS_COLORS, slugOf, splitName, money, longDate, url } from "../../lib/site.js";
 
 const posts = import.meta.glob("../../../posts/*.md", { eager: true });
 const postFor = (id) => posts[`../../../posts/${id}.md`];
 
 export function getStaticPaths() {
-  return problems.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+  return problems.map((p) => ({ params: { slug: slugOf(titles[p.id]) }, props: { p } }));
 }
 
 const { p } = Astro.props;
@@ -118,7 +118,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
       <>
         <h2>Related stories</h2>
         <ul class="diamonds">
-          {more.map((m) => <li><a href={url(`/solutions/${m.slug}/`)}>{titles[m.id]}</a></li>)}
+          {more.map((m) => <li><a href={url(`/solutions/${slugOf(titles[m.id])}/`)}>{titles[m.id]}</a></li>)}
         </ul>
       </>
     )}

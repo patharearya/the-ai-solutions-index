@@ -285,5 +285,5 @@ A friend read the preview and said it was about problems, when the research is a
 
 - Page titles live in `website-data/titles.json`, keyed by ID, and show everywhere. `build_data.py` does not touch them. The `title` lines in `posts/` are the old ones and are not shown.
 - Titles say what the AI does and never that it works. `npm run check` fails on a missing, repeated or long title.
-- The last part of each address still comes from the old problem wording.
+- Page addresses are made from the titles (`slugOf` in `src/lib/site.js`). After launch, changing a title breaks links people have shared. The `slug` in `problems.json` is no longer used.
 - New stories are paused until the template and `check_posts.py` match the new P106 draft. Then the 53 finished stories get redone. This replaces the older "Next" sections.

@@ -278,3 +278,12 @@ Blocked pages may be read in Arya's Chrome, and each story gets a record of how 
 - Before the repo goes public: remove the practice lines in `README.md`, and check `tools/`, the notes in `problems.json` and the git history for anything private.
 - Run `npm audit` again before launch.
 - At launch, delete the `noindex` line from `src/layouts/Page.astro` and `src/pages/index.astro`. It keeps the preview site on GitHub Pages out of search results.
+
+## 2026-12-29: The site is now The AI Solutions Index
+
+A friend read the preview and said it was about problems, when the research is about how companies use AI. The name, titles, wording and page addresses (`/solutions/`) changed.
+
+- Page titles live in `website-data/titles.json`, keyed by ID, and show everywhere. `build_data.py` does not touch them. The `title` lines in `posts/` are the old ones and are not shown.
+- Titles say what the AI does and never that it works. `npm run check` fails on a missing, repeated or long title.
+- The last part of each address still comes from the old problem wording.
+- New stories are paused until the template and `check_posts.py` match the new P106 draft. Then the 53 finished stories get redone. This replaces the older "Next" sections.

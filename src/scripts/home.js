@@ -23,7 +23,7 @@ function showCard(i) {
   const status = el("p", "card-status"); status.append(dot(p.s), statuses[p.s]);
   card.replaceChildren(status, el("p", "card-title", p.t), el("p", "card-meta", `${listNames(p.w)} · ${fields[p.f].name}`));
   if (pinned >= 0) {
-    const a = el("a", "card-link", p.story ? "Read the story" : "See the problem"); a.href = `${base}/problems/${p.slug}/`; card.append(a);
+    const a = el("a", "card-link", p.story ? "Read the story" : "See how it works"); a.href = `${base}/solutions/${p.slug}/`; card.append(a);
     const x = el("button", "card-close", "Close"); x.type = "button"; x.onclick = closeProblem; card.append(x);
   }
 }
@@ -47,7 +47,7 @@ const markCurrent = () => results.querySelectorAll("[data-i]").forEach((b) => (+
 function enterField(i) {
   field = i; pinned = -1; showCard(-1); input.value = "";
   $("panel-name").textContent = fields[i].name;
-  $("panel-count").textContent = `${fields[i].count} problems in ${fields[i].topics} ${fields[i].topics === 1 ? "topic" : "topics"}`;
+  $("panel-count").textContent = `${fields[i].count} AI solutions in ${fields[i].topics} ${fields[i].topics === 1 ? "topic" : "topics"}`;
   panel.append(form); panel.hidden = false; stage.dataset.view = "field";
   input.placeholder = "Search in this field"; $("q-label").textContent = `Search in ${fields[i].name}`;
   city?.setSide(small.matches ? 0 : panel.getBoundingClientRect().right);
@@ -56,14 +56,14 @@ function enterField(i) {
 function openField(i) { enterField(i); city?.focusField(i); $("back").focus({ preventScroll: true }); }
 function wholeCity() {
   field = null; pinned = -1; showCard(-1); panel.hidden = true; stage.dataset.view = "city"; input.value = "";
-  $("hero").append(form); input.placeholder = "Search problems and startups"; $("q-label").textContent = "Search problems, startups and topics";
+  $("hero").append(form); input.placeholder = "Search AI solutions and startups"; $("q-label").textContent = "Search AI solutions, startups and topics";
   render(); closeResults(); hold(false); city?.focusField(null);
 }
 $("back").onclick = wholeCity;
 
 // ---------- search
 const plain = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-const index = problems.map((p) => plain([p.t, p.topic, fields[p.f].name, ...p.w].join(" | ")));
+const index = problems.map((p) => plain([p.t, p.problem, p.topic, fields[p.f].name, ...p.w].join(" | ")));
 function openResults() {
   render(); results.hidden = false; fitResults(); input.setAttribute("aria-expanded", "true");
   const row = results.querySelector("[aria-current]"); // show where you are in the list
@@ -102,7 +102,7 @@ function problemButtons(list) {
 function render() {
   const q = input.value.trim(), words = plain(q).split(/\s+/).filter(Boolean);
   const hits = words.length ? index.flatMap((t, i) => (words.every((w) => t.includes(w)) ? [i] : [])) : null;
-  const count = (n) => (n === 1 ? "1 problem" : `${n} problems`);
+  const count = (n) => (n === 1 ? "1 AI solution" : `${n} AI solutions`);
   results.replaceChildren(); results.scrollTop = 0;
   if (field == null) {
     city?.setMatches(hits && new Set(hits));

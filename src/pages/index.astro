@@ -3,7 +3,8 @@ import "@fontsource-variable/newsreader/opsz.css";
 import "@fontsource-variable/instrument-sans/wght.css";
 import problems from "../../website-data/problems.json";
 import fields from "../../website-data/fields.json";
-import { SITE_NAME, STATUSES, STATUS_COLORS, TAGLINE, splitName, url } from "../lib/site.js";
+import titles from "../../website-data/titles.json";
+import { SITE_NAME, STATUSES, STATUS_COLORS, splitName, url } from "../lib/site.js";
 
 const posts = Object.keys(import.meta.glob("../../posts/*.md")).map((f) => f.match(/(P\d+)\.md$/)[1]);
 const statusOf = (p) => {
@@ -16,16 +17,15 @@ const data = {
   statuses: STATUSES,
   fields: fields.map((f) => ({ name: f.name, slug: f.slug, count: f.problemCount, topics: f.topics.length })),
   problems: problems.map((p) => ({
-    t: p.problem, slug: p.slug, topic: p.topic, f: fields.findIndex((f) => f.name === p.field), s: statusOf(p),
+    t: titles[p.id], problem: p.problem, slug: p.slug, topic: p.topic, f: fields.findIndex((f) => f.name === p.field), s: statusOf(p),
     w: p.startups.map((s) => splitName(s.name).name), story: posts.includes(p.id),
   })),
 };
-const [line1, line2] = TAGLINE.replace("'", "’").split(", ");
 const total = problems.length;
 const key = [3, 1, 0, 2].map((s) => ({ name: STATUSES[s], color: STATUS_COLORS[s], n: data.problems.filter((p) => p.s === s).length }));
 const n = Object.fromEntries(key.map((k) => [k.name, k.n]));
-const dawn = `AI is working well on ${n["Working well"]} of ${total} problems. ${n["Needs improvement"]} need improvement, ${n["Not working yet"]} aren’t working yet, and ${n["Not proven yet"]} aren’t proven yet.`;
-const lede = `Explore ${total} real problems in ${fields.length} fields, and the US startups using AI to work on them.`;
+const dawn = `We checked the evidence on ${total} AI solutions. ${n["Working well"]} ${n["Working well"] === 1 ? "is" : "are"} working well, ${n["Needs improvement"]} need improvement, ${n["Not working yet"]} aren’t working yet, and ${n["Not proven yet"]} aren’t proven yet.`;
+const lede = `Explore ${total} AI solutions in ${fields.length} fields, the US startups behind them, and whether they’re working.`;
 ---
 <!doctype html>
 <html lang="en">
@@ -53,13 +53,13 @@ const lede = `Explore ${total} real problems in ${fields.length} fields, and the
 
     <section id="hero" class="hero">
       <div class="words">
-        <div class="night"><h1>{line1}, <br />{line2}</h1><p class="lede">{lede}</p></div>
-        <div class="morning"><h2>Most fixes <br />aren’t proven yet.</h2><p class="lede">{dawn}</p></div>
+        <div class="night"><h1>How startups are <br />putting AI to work.</h1><p class="lede">{lede}</p></div>
+        <div class="morning"><h2>See what’s working <br />so far.</h2><p class="lede">{dawn}</p></div>
       </div>
       <form id="search" role="search">
-        <label id="q-label" for="q" class="sr">Search problems, startups and topics</label>
+        <label id="q-label" for="q" class="sr">Search AI solutions, startups and topics</label>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
-        <input id="q" type="search" placeholder="Search problems and startups" autocomplete="off" aria-expanded="false" aria-controls="results" />
+        <input id="q" type="search" placeholder="Search AI solutions and startups" autocomplete="off" aria-expanded="false" aria-controls="results" />
         <div id="results" hidden></div>
       </form>
     </section>
@@ -75,7 +75,7 @@ const lede = `Explore ${total} real problems in ${fields.length} fields, and the
 
     <footer>
       <div class="key">
-        <p>Each lit window is one problem.</p>
+        <p>Each lit window is one AI solution.</p>
         <ul>{key.map((k) => <li><i class="dot" style={`--c:${k.color}`}></i>{k.name} <span class="n">{k.n}</span></li>)}</ul>
       </div>
       <div class="side">
@@ -89,9 +89,9 @@ const lede = `Explore ${total} real problems in ${fields.length} fields, and the
   <div class="ease" aria-hidden="true"></div>
   <section id="fields" class="fields">
     <h2>Pick a field</h2>
-    <p class="total">{total} problems in {fields.length} fields</p>
+    <p class="total">{total} AI solutions in {fields.length} fields</p>
     <ul>{[...fields].sort((a, b) => b.problemCount - a.problemCount).map((f) => (
-      <li><a href={url(`/fields/${f.slug}/`)}><span class="name">{f.name}</span><span class="n">{f.problemCount} problems</span></a></li>
+      <li><a href={url(`/fields/${f.slug}/`)}><span class="name">{f.name}</span><span class="n">{f.problemCount} solutions</span></a></li>
     ))}</ul>
     <p>For information only, not advice. We don’t tell anyone what to build or invest in.</p>
   </section>

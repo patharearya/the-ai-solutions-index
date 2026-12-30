@@ -1,5 +1,4 @@
-export const SITE_NAME = "The Problem Index";
-export const TAGLINE = "Real problems, and who's fixing them.";
+export const SITE_NAME = "The AI Solutions Index";
 
 // "Character.ai (sold in bankruptcy, Dec 2026)" -> { name: "Character.ai", note: "sold in bankruptcy, Dec 2026" }
 // Display only. problems.json keeps the original string.

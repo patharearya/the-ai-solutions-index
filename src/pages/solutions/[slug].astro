@@ -2,6 +2,7 @@
 import Page from "../../layouts/Page.astro";
 import problems from "../../../website-data/problems.json";
 import fields from "../../../website-data/fields.json";
+import titles from "../../../website-data/titles.json";
 import { STATUSES, STATUS_COLORS, splitName, money, longDate, url } from "../../lib/site.js";
 
 const posts = import.meta.glob("../../../posts/*.md", { eager: true });
@@ -16,18 +17,19 @@ const post = postFor(p.id);
 const fm = post?.frontmatter;
 // without a post, the page is a summary built from problems.json
 const facts = [
+  ["How AI is used", p.howAIIsUsed],
+  ["Is it working?", p.whyThatAnswer, p.isItWorking],
+  ["The problem behind it", p.problem],
   ["Who has this problem", p.whoHasIt],
   ["Why it happens", p.rootCause],
   ["What people do now", p.currentSolutions],
   ["Why that falls short", p.whyTheyFallShort],
-  ["Where AI comes in", p.howAIIsUsed],
   ["Why it’s happening now", p.whyNow],
-  ["Is it working?", p.whyThatAnswer, p.isItWorking],
   ["What’s still unsolved", p.whatsUnsolved],
 ];
 const text = post ? post.rawContent().replace(/\]\([^)]*\)/g, "]") : facts.map((f) => f[1]).join(" ");
 const words = text.split(/\s+/).filter(Boolean).length;
-const title = fm?.title ?? p.problem;
+const title = titles[p.id]; // titles in posts/ are the old ones, not shown
 const dot = `--c:${STATUS_COLORS[STATUSES.indexOf(p.isItWorking)]}`;
 const minutes = Math.max(1, Math.round(words / 200));
 
@@ -44,7 +46,7 @@ const sources = [...new Map([...p.sources, ...(fm?.sources ?? [])].map((s) => [s
 const host = (link) => new URL(link).hostname.replace(/^www\./, "");
 const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs.at(-1);
 ---
-<Page title={title} description={fm?.quickProblem ?? p.rootCause} layout="story">
+<Page title={title} description={p.howAIIsUsed} layout="story">
   <Fragment slot="head">
   <nav class="crumbs" aria-label="Breadcrumb">
     <a href={url("/#fields")}>Home</a> <span aria-hidden="true">›</span>
@@ -60,10 +62,10 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
     <aside class="quick" aria-label="Quick look">
       <h2>Quick look</h2>
       <dl>
-        <dt>{post ? "The problem" : "Why it happens"}</dt><dd class="line">{fm?.quickProblem ?? p.rootCause}</dd>
         <dt>How AI is used</dt><dd class="line">{p.howAIIsUsed}</dd>
         <dt>Who's on it</dt><dd>{andList(startups.map((s) => s.name))}</dd>
         <dt>Is it working?</dt><dd><i class="dot" style={dot}></i>{p.isItWorking}</dd>
+        <dt>The problem behind it</dt><dd class="line">{fm?.quickProblem ?? p.problem}</dd>
       </dl>
     </aside>
 
@@ -116,7 +118,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
       <>
         <h2>Related stories</h2>
         <ul class="diamonds">
-          {more.map((m) => <li><a href={url(`/problems/${m.slug}/`)}>{m.problem}</a></li>)}
+          {more.map((m) => <li><a href={url(`/solutions/${m.slug}/`)}>{titles[m.id]}</a></li>)}
         </ul>
       </>
     )}
@@ -132,7 +134,7 @@ const andList = (xs) => xs.length < 2 ? xs.join("") : xs.slice(0, -1).join(", ")
       ))}
     </ol>
   </section>
-  <a slot="foot" href={url(`/fields/${field.slug}/`)}>See all problems in {field.name}</a>
+  <a slot="foot" href={url(`/fields/${field.slug}/`)}>See all AI solutions in {field.name}</a>
 </Page>
 
 <style>

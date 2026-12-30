@@ -22,4 +22,9 @@ for (const n of names) if (!n.includes("(")) assert.deepEqual(splitName(n), { na
 assert.equal(money(130000000), "$130 million");
 assert.equal(money(3600000000), "$3.6 billion");
 assert.equal(money(null), "Amount not disclosed");
-console.log(`ok: ${names.size} names, ${bracketed.length} with notes`);
+// Every entry needs its own title, short enough for the city card.
+const titles = JSON.parse(readFileSync(new URL("../../website-data/titles.json", import.meta.url), "utf8"));
+assert.deepEqual(Object.keys(titles).sort(), problems.map((p) => p.id).sort());
+assert.equal(new Set(Object.values(titles)).size, problems.length, "two pages share a title");
+for (const [id, t] of Object.entries(titles)) assert.ok(t && t.length <= 70, `${id}: title missing or over 70 characters`);
+console.log(`ok: ${problems.length} titles, ${names.size} names, ${bracketed.length} with notes`);

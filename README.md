@@ -1,5 +1,5 @@
-# The Problem Index
+# The AI Solutions Index
 
-Real problems, and who's fixing them.
+How startups are putting AI to work.
 Research!
 Oh yeah!

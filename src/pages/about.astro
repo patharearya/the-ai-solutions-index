@@ -10,9 +10,9 @@ const maps = new Set(problems.flatMap((p) => p.dealroomMaps.map((m) => m.link)))
 const answers = [3, 1, 0, 2].map((i) => ({ name: STATUSES[i], color: STATUS_COLORS[i], n: problems.filter((p) => p.isItWorking === STATUSES[i]).length })); // same order as the city's key
 const unproven = answers.find((a) => a.name === "Not proven yet").n;
 const num = (n) => n.toLocaleString("en-US");
-const totals = [[problems.length, "problems"], [fields.length, "fields"], [startups.size, "startups"], [sources, "sources"]];
+const totals = [[problems.length, "AI solutions"], [fields.length, "fields"], [startups.size, "startups"], [sources, "sources"]];
 ---
-<Page title="About" description="What The Problem Index is, how the research was done, and what it can’t tell you." layout="story">
+<Page title="About" description="What The AI Solutions Index is, how the research was done, and what it can’t tell you." layout="story">
   <Fragment slot="head">
     <nav class="crumbs" aria-label="Breadcrumb"><a href={url("/#fields")}>Home</a> <span aria-hidden="true">›</span> <span aria-current="page">About</span></nav>
     <h1>About</h1>
@@ -27,17 +27,17 @@ const totals = [[problems.length, "problems"], [fields.length, "fields"], [start
   </aside>
   <div class="story text">
     <h2>What this is</h2>
-    <p>The Problem Index is a free website about real problems people face at work and in daily life, and the US startups using AI to work on them. It covers {num(problems.length)} problems in {fields.length} fields and {num(startups.size)} startups. It’s for students and people starting a company.</p>
+    <p>The AI Solutions Index is a free website about how US startups are using AI, what their AI does, and whether there’s good evidence that it works. Each solution is tied to a real problem people face at work or in daily life. It covers {num(problems.length)} AI solutions in {fields.length} fields and {num(startups.size)} startups. It’s for students and people starting a company.</p>
 
     <h2>How the research was done</h2>
-    <p>We looked for facts in government data, research, industry surveys and news. Company announcements were used for funding and for what a product does. A small share comes from company databases and trade blogs. We used {num(sources)} sources in all, and each finished problem page links to its own so you can check them.</p>
+    <p>We looked for facts in government data, research, industry surveys and news. Company announcements were used for funding and for what a product does. A small share comes from company databases and trade blogs. We used {num(sources)} sources in all, and each finished page links to its own so you can check them.</p>
     <p>We used AI to help with the research and with writing the posts.</p>
 
     <h2>What “Is it working?” means</h2>
-    <p>It’s our reading of the evidence we found. For {unproven} of the {num(problems.length)} problems the answer is “Not proven yet”. Often the only claims that a tool works come from the company selling it.</p>
+    <p>It’s our reading of the evidence we found. For {unproven} of the {num(problems.length)} AI solutions the answer is “Not proven yet”. Often the only claims that a tool works come from the company selling it.</p>
 
     <h2>What to keep in mind</h2>
-    <p>Startups get sold, close and raise money all the time, so some details will go out of date. Funding is the latest round we could find, not the total raised. Some problems use older numbers because we didn’t find a newer US one.</p>
+    <p>Startups get sold, close and raise money all the time, so some details will go out of date. Funding is the latest round we could find, not the total raised. Some pages use older numbers because we didn’t find a newer US one.</p>
     <p>This site is for information only, not advice. We don’t tell anyone what to build or invest in.</p>
 
     <h2>Credit to Dealroom</h2>

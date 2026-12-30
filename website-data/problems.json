@@ -3568,7 +3568,7 @@
   "topic": "Hospital and clinic operations",
   "rankInTopic": 3,
   "problem": "There are not enough caregivers for older adults",
-  "whoHasIt": "Older adults and their families. In a 2025 national USAging survey, 89% of local aging agencies said staff shortages had reduced care visits for some older adults.",
+  "whoHasIt": "Older adults and their families. In a 2025 national USAging survey, 89% of local aging agencies said it was a problem that staff shortages left some older adults with help less often than they needed.",
   "rootCause": "Low pay and hard work. Home health and personal care aides earned a median of $35,800 in 2025, and many leave for other jobs.",
   "currentSolutions": "Home care agencies, family members, nursing homes, scheduling software, and sensors that spot falls.",
   "whyTheyFallShort": "People still go without help. In the same survey, 84% of agencies said it was a problem that older adults were entering nursing homes when enough support could have kept them at home.",
@@ -3594,15 +3594,15 @@
    },
    {
     "name": "Zingage",
-    "whatItDoes": null,
+    "whatItDoes": "announcement date of its $12.5 million round",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 12500000,
      "round": "Seed",
      "leadInvestor": "Bessemer Venture Partners",
      "otherInvestors": "TQ Ventures, South Park Commons, WndrCo",
-     "date": "Nov 18, 2025",
-     "source": "https://www.healthcareittoday.com/2025/11/18/zingage-raises-12-5m-to-build-the-ai-care-delivery-platform-for-home-care/",
+     "date": "Oct 8, 2025",
+     "source": "https://hitconsultant.net/2025/10/08/zingage-secures-12-5m-to-scale-ai-platform-automating-home-care-logistics/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -3676,6 +3676,13 @@
     "publisher": "Healthcare IT Today",
     "link": "https://www.healthcareittoday.com/2025/11/18/zingage-raises-12-5m-to-build-the-ai-care-delivery-platform-for-home-care/",
     "date": "Nov 18, 2025",
+    "type": "News"
+   },
+   {
+    "supports": "Zingage: announcement date of its $12.5 million round",
+    "publisher": "HIT Consultant",
+    "link": "https://hitconsultant.net/2025/10/08/zingage-secures-12-5m-to-scale-ai-platform-automating-home-care-logistics/",
+    "date": "Oct 8, 2025",
     "type": "News"
    }
   ],
@@ -3877,15 +3884,15 @@
    },
    {
     "name": "New Lantern",
-    "whatItDoes": null,
+    "whatItDoes": "announcement of its $55 million round",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 55000000,
      "round": "Series B",
      "leadInvestor": "Bessemer Venture Partners",
      "otherInvestors": null,
-     "date": "Dec 2026",
-     "source": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/new-lantern-raises-55m-expand-ai-native-radiology-workflow-platform",
+     "date": "Nov 30, 2026",
+     "source": "https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -3953,6 +3960,13 @@
     "link": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
     "date": null,
     "type": "News"
+   },
+   {
+    "supports": "New Lantern: announcement of its $55 million round",
+    "publisher": "New Lantern",
+    "link": "https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners",
+    "date": "Nov 30, 2026",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [

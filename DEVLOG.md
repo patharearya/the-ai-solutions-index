@@ -287,3 +287,19 @@ A friend read the preview and said it was about problems, when the research is a
 - Titles say what the AI does and never that it works. `npm run check` fails on a missing, repeated or long title.
 - Page addresses are made from the titles (`slugOf` in `src/lib/site.js`). After launch, changing a title breaks links people have shared. The `slug` in `problems.json` is no longer used.
 - New stories are paused until the template and `check_posts.py` match the new P106 draft. Then the 53 finished stories get redone. This replaces the older "Next" sections.
+
+## 2026-12-29: a published 64% drop in falls was really about 35%
+
+**What broke:** the live P024 story said a 2024 paper found 64% fewer falls with Inspiren's sensors. The paper's own table shows 51 falls before and 33 after, which is 35% fewer. 33 is 64.7% of 51, so the paper seems to report the share that was left.
+
+**First diagnosis:** the redo treated it as a weak source, because "we've read only its summary".
+
+**What settled it:** the fact checker found the free full paper on the publisher's site and redid the division from Table 2. The injury figure has the same pattern (18 to 10).
+
+**Also caught before publishing:** the first P036 draft used a seller's claim that its permit tool found 83 of 90 problems. Seattle's own report says 48, and that 35 were never checked.
+
+**Lesson:** redo percentages from the table, and read the customer's report, not the seller's summary of it. Both are in `writer-lessons.md`.
+
+## 2026-12-29: redo round 1
+
+P024, P025, P035, P036, P040 and P051 are in the new format. 43 old-format stories are left. The current plan is `../problem-site-handoff/PLAN.md`, which replaces "Next: a story for every problem" above.

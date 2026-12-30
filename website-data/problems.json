@@ -8832,14 +8832,14 @@
   "rankInTopic": 1,
   "problem": "Building permits take too long",
   "whoHasIt": "Builders and property owners waiting for approval, and the city staff who review plans. Longer permit times are also linked to higher rents.",
-  "rootCause": "Staffing and plan corrections. In a Dallas audit of 48 permits, 77% had staffing delays and 63% needed revised plans. In Honolulu, about 25% of permitting jobs were vacant in June 2024.",
+  "rootCause": "Staffing and plan corrections. In a Dallas audit of 48 delayed permits, 77% had delays in intake or in getting staff assigned, and 63% needed revised plans. In Honolulu, about 25% of permitting jobs were vacant in June 2024.",
   "currentSolutions": "City permit software, third-party plan review (GreenLite), and AI tools that check applications against local codes (GovWell) or automate permit work for builders (PermitFlow).",
-  "whyTheyFallShort": "Changing systems can cause delays too: 17% of the Dallas permits were slowed by the city's new software.",
+  "whyTheyFallShort": "Changing systems can cause delays too: 17% of the delayed permits in the Dallas audit were slowed by the city's new software.",
   "whyNow": "Permit times more than doubled from 2000 to 2023 in a study of 60 US cities. They have dropped somewhat since, but were still well above 2000 levels in 2025.",
   "whatsUnsolved": "In 2025, a 20-unit apartment building had a 44% chance of approval within six months, down from 71% in 2000.",
   "howAIIsUsed": "AI checks permit applications against local building codes and flags problems, for both cities and builders.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These tools are new. A Dallas audit found the city's new software slowed 17% of permits, a reminder that new systems don't always help at first.",
+  "whyThatAnswer": "No outside test with a fair comparison measured the whole wait. Honolulu's own figures cover 36 permits and leave out time spent in the AI tool. In a Seattle pilot the tool agreed with reviewers about 92% of the time, but the days saved were modeled, not measured.",
   "startups": [
    {
     "name": "PermitFlow",
@@ -8935,7 +8935,7 @@
     "type": "Company announcement"
    },
    {
-    "supports": "CivCheck (Clariti) cut plan review times 70% in Honolulu",
+    "supports": "CivCheck (Clariti) is said to have cut plan review times 70% in Honolulu. That is the seller's and the city's own claim",
     "publisher": "HousingWire",
     "link": "https://www.housingwire.com/articles/clariti-ai-permitting-studio/",
     "date": null,
@@ -10432,7 +10432,7 @@
   "whatsUnsolved": "Outside proof of better accuracy and fewer stockouts after AI scanning, and the same checks for small stores, not just big warehouses.",
   "howAIIsUsed": "AI cameras on drones and forklifts scan warehouse shelves as they move, read labels, count pallets and flag where the records don't match.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Accuracy gains come from the company and its customers. We found no outside study of AI drone counts in warehouses.",
+  "whyThatAnswer": "No fair outside test shows that AI scanning keeps records right. Accuracy gains come from sellers and customers. One 2024 paper reports a 9% gain from its authors' own camera system, but we could read only its abstract.",
   "startups": [
    {
     "name": "Gather AI",
@@ -11316,7 +11316,7 @@
   "whatsUnsolved": "Help getting in and out. With no driver, someone else may need to help a rider who uses a wheelchair or needs support.",
   "howAIIsUsed": "Self-driving shuttles and robotaxis, run by AI, give rides to people who can't drive. Separately, AI agents book medical rides for people who need extra help, such as wheelchair users.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Most self-driving services are still small tests. Detroit's had three vehicles and about 150 riders and ended after about a year. MedHaul's results are its own claims.",
+  "whyThatAnswer": "No outside test counted whether people who can't drive reached more places. In a study of Detroit's shuttle, riders on average reported no more security about getting around than similar people who didn't ride. MedHaul's results are its own claims.",
   "startups": [
    {
     "name": "Beep",

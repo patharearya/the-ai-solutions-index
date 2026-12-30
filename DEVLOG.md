@@ -319,3 +319,15 @@ P024, P025, P035, P036, P040 and P051 are in the new format. 43 old-format stori
 ## 2026-12-30: redo rounds 2 to 4
 
 19 more stories are in the new format: P053, P057, P058, P063, P067, P077, P080, P084, P085, P097, P100, P101, P108, P111, P113, P116, P120, P132 and P134. No label changed. P065 was held because new evidence might have affected its label. Arya kept "Not working yet", and it went live the same day after its own fact check. P063 got a new title, because its bus cameras catch parking and stopping, not dangerous driving. 23 old-format stories are left.
+
+## 2026-12-30: redo round 6
+
+P136, P139, P151, P155, P178 and P205 are in the new format. No label changed. 17 old-format stories are left.
+
+**What broke:** the live P205 story opened on a Science News article that stops at a sign-up form, which our source rules exclude.
+
+**First diagnosis:** none until the fact check. The first writer had read the text before the form appeared.
+
+**What settled it:** opening the page in a normal browser. The same facts are in Science News's open podcast transcript, so the story now links that.
+
+**Lesson:** a page that opened once isn't proof that a reader can open it. Check every old link again during a redo.

@@ -739,7 +739,7 @@
   "currentSolutions": "Eye-tracking keyboards, letter boards, switch devices, and brain-computer interfaces whose AI models turn brain signals into text, speech or cursor movement.",
   "whyTheyFallShort": "Eye-tracking and letter boards are slow and tiring. Most brain implants are still in small trials, need surgery, and are not yet sold.",
   "whyNow": "AI decoders have become far more accurate, and the FDA has approved several company trials of brain implants since 2025.",
-  "whatsUnsolved": "Synchron stopped adding people to its trial in November 2026 because of a cable problem. Long-term safety and reliability of implants in many patients, and whether insurers will pay.",
+  "whatsUnsolved": "Synchron paused its trial in November 2026 because of a cable problem, and says it will enroll again once the hardware is upgraded. Long-term safety and reliability of implants in many patients, and whether insurers will pay.",
   "howAIIsUsed": "Implanted sensors record brain activity, and AI models learn each person's patterns to turn attempted speech or movement into text, a synthetic voice or computer commands.",
   "isItWorking": "Needs improvement",
   "whyThatAnswer": "One man with ALS has used an academic implant at home for about 3,800 hours and kept a full-time job. Only a few people have been tested, and the two companies' own devices are still in early trials.",
@@ -824,10 +824,10 @@
     "type": "Research"
    },
    {
-    "supports": "Synchron stopped adding people to its trial",
-    "publisher": "Medical Daily",
-    "link": "https://www.medicaldaily.com/synchron-pauses-wireless-brain-implant-trials-481309",
-    "date": "Nov 17, 2026",
+    "supports": "Synchron paused its trial because of a cable problem",
+    "publisher": "WIRED",
+    "link": "https://www.wired.com/story/synchron-pauses-trials-of-its-brain-implant-due-to-performance-issues/",
+    "date": "Nov 12, 2026",
     "type": "News"
    }
   ],
@@ -10516,7 +10516,7 @@
    {
     "supports": "65% of nearly 370,000 inventory records were wrong",
     "publisher": "Management Science (DeHoratius and Raman)",
-    "link": "https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.1070.0789",
+    "link": "https://ideas.repec.org/a/inm/ormnsc/v54y2008i4p627-641.html",
     "date": "2008",
     "type": "Research"
    },
@@ -14080,7 +14080,7 @@
   "whyTheyFallShort": "Hand checks are slow and stress the bees, so problems are often found too late.",
   "whyNow": "Losses in the year to April 2025 were the worst on record, with about $600 million in damage. Bees pollinate crops worth billions, like almonds. Sensors and AI cost less now.",
   "whatsUnsolved": "Independent proof that AI hives cut colony deaths.",
-  "howAIIsUsed": "AI and cameras inside robotic hives watch the bees, spot mites, disease and low food, and treat or feed the hive on their own, with beekeepers alerted remotely.",
+  "howAIIsUsed": "AI and cameras inside robotic hives watch the bees, spot mites, disease and low food, and can treat mites with heat automatically. Beekeepers get alerts and can steer the robot from a phone.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "We found no independent study showing AI hives cut bee deaths. Beewise claims lower losses, but its reports do not give enough detail to check.",
   "startups": [
@@ -27775,7 +27775,7 @@
   "whyTheyFallShort": "Generic rules don't fit each worker. There is still no final federal OSHA heat rule. Official counts likely miss many heat-related deaths.",
   "whyNow": "Heat waves are getting more common, and wearable sensors plus machine learning can now estimate each person's sweat and salt loss in real time.",
   "whatsUnsolved": "Proof in real workplaces that personal hydration alerts cut heat illness and injuries.",
-  "howAIIsUsed": "A sweat patch measures sweat, salt loss, skin temperature and motion, and machine learning models trained on field data give each worker personal hydration alerts.",
+  "howAIIsUsed": "A sweat patch measures sweat, salt loss, skin temperature and motion, and Epicore says machine learning trained on field data helps turn that into each worker's total sweat loss. The alerts themselves follow set limits.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "A 2025 peer-reviewed study tested the accuracy of Epicore's sensor on 22 people running in a hot room, not whether it reduces heat illness on the job. Claims about fewer injuries come from Epicore.",
   "startups": [
@@ -27795,7 +27795,7 @@
    },
    {
     "name": "SlateSafety",
-    "whatItDoes": "An armband tracks heart rate and estimates body temperature. A machine learning model on the band is designed to warn of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
+    "whatItDoes": "An armband tracks heart rate and estimates body temperature. Edge Impulse, which sells the software behind it, says a machine learning model can warn of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
     "foundOnDealroomMap": false,
     "latestKnownRound": {
      "amountUSD": 1700000,
@@ -27852,7 +27852,7 @@
     "type": "News"
    },
    {
-    "supports": "SlateSafety: An armband tracks heart rate and estimates body temperature. A machine learning model on the band is designed to warn of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
+    "supports": "SlateSafety: An armband tracks heart rate and estimates body temperature. Edge Impulse, which sells the software behind it, says a machine learning model can warn of heat exhaustion 5 to 10 minutes ahead. Based in Atlanta.",
     "publisher": "Edge Impulse",
     "link": "https://edgeimpulse.com/case-studies/slate-safety-predicting-heat-exhaustion",
     "date": null,

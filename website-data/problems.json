@@ -4854,7 +4854,7 @@
   "topic": "Testing and diagnosis",
   "rankInTopic": 3,
   "problem": "Too many antibiotics are given when they won't help",
-  "whoHasIt": "Patients, and everyone who needs antibiotics to keep working. At least 28% of antibiotics given in US doctors' offices and emergency rooms are not needed, a study of 2014 and 2015 estimated.",
+  "whoHasIt": "Patients, and everyone who needs antibiotics to keep working. About 28% of antibiotics given in US doctors' offices and emergency rooms are not needed, a study of 2014 and 2015 estimated.",
   "rootCause": "Infections from viruses and bacteria can look the same, but antibiotics only work on bacteria. Doctors often must decide before test results come back.",
   "currentSolutions": "Doctor training, rapid tests for single germs, waiting to see if a patient gets better, and tests that read how the body is reacting.",
   "whyTheyFallShort": "It is still common. About 30% of antibiotics given in US hospitals are also unnecessary or not the best choice.",
@@ -4914,6 +4914,13 @@
     "link": "https://www.genomeweb.com/node/634006",
     "date": null,
     "type": "News"
+   },
+   {
+    "supports": "Antibiotic orders before and after one Florida hospital started using MeMed BV",
+    "publisher": "Critical Care Explorations",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766560/",
+    "date": "Nov 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -11438,6 +11445,13 @@
     "link": "https://www.cbinsights.com/company/medhaul",
     "date": null,
     "type": "Company database or review site"
+   },
+   {
+    "supports": "A Waymo passed a stopped school bus in Austin after a remote worker wrongly answered its question",
+    "publisher": "National Transportation Safety Board",
+    "link": "https://www.ntsb.gov/investigations/Pages/HWY26FH007.aspx",
+    "date": "2026",
+    "type": "Government"
    }
   ],
   "dealroomMaps": [

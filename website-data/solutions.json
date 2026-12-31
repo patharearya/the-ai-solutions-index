@@ -16482,8 +16482,8 @@
   "whyNow": "Interpretability methods now work on large models, and companies want to find hidden flaws before deploying AI.",
   "whatsUnsolved": "Proof that interpretability tools catch real problems that ordinary testing misses, at the scale of today's largest models.",
   "howAIIsUsed": "Researchers use AI tools to map what parts of a model represent and how they drive answers, then use that to find bugs, monitor risky behavior and adjust the model.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The experts' report calls today's tools immature. Interpretability is advancing but still mostly a research field, with few proven business uses.",
+  "isItWorking": "Not working yet",
+  "whyThatAnswer": "In outside tests, looking inside a model caught hidden problems no better than testing it from outside, and in one study the fixes made from inside broke many good answers too. The best results come from the toolmakers themselves.",
   "startups": [
    {
     "name": "Goodfire",
@@ -17029,8 +17029,8 @@
   "whyNow": "Many people now use AI tools in place of search engines, so wrong citations reach far more readers.",
   "whatsUnsolved": "AI search tools that reliably cite the right source, and independent repeat tests to track improvement.",
   "howAIIsUsed": "AI answer engines search the web live, read the top pages, write a short answer, and attach links to the pages each claim came from.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Citations help people check answers, but in the Columbia test even Perplexity, the best tool, gave wrong source details 37% of the time.",
+  "isItWorking": "Not working yet",
+  "whyThatAnswer": "Test after test found many citations that don't back the claim. In a 2024 study, sources supported 68% of You.com's citations and 49% of Perplexity's. Perplexity's best result in the Columbia test still missed 37%.",
   "startups": [
    {
     "name": "Perplexity",
@@ -17456,7 +17456,7 @@
   "topic": "AI testing and monitoring",
   "rankInTopic": 3,
   "problem": "AI tools for lawyers still make up facts, and their makers' accuracy claims are hard to check",
-  "whoHasIt": "Law firms, courts and clients. A peer-reviewed Stanford study found leading AI legal research tools gave false information 17% to 33% of the time.",
+  "whoHasIt": "Law firms, courts and clients. A peer-reviewed Stanford study found leading AI legal research tools gave wrong answers, or cited sources that didn't back them up, 17% to 33% of the time.",
   "rootCause": "AI tools can invent cases or misstate the law, and vendors' tests are private. Buyers have no shared, independent way to compare tools.",
   "currentSolutions": "Vendor demos and marketing claims, firms' own small trials, academic studies, and independent AI testing firms that run expert-built tests on many tools.",
   "whyTheyFallShort": "Vendor claims like 'hallucination-free' were not backed by evidence. Firm trials are small. Academic studies are rare and quickly go out of date.",
@@ -17464,7 +17464,7 @@
   "whatsUnsolved": "Agreed public standards for legal AI accuracy, and proof that independent testing leads to fewer errors in real legal work.",
   "howAIIsUsed": "Independent testing firms build expert-written test sets for legal and finance tasks, run many AI tools on them, and use AI graders and experts to score accuracy.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Independent tests exist and find real errors, but legal AI tools still make up information often enough that lawyers must check every answer.",
+  "whyThatAnswer": "AI checks catch most citations to the wrong case, but they miss many wrong page numbers and can raise a lot of false alarms. We found no published error rate for Clearbrief, and AI graders don't always agree.",
   "startups": [
    {
     "name": "Vals AI",
@@ -18134,8 +18134,8 @@
   "whyNow": "General-purpose robot AI models now exist and get better with more data, so labs will pay for real-world recordings.",
   "whatsUnsolved": "Evidence on how much data robots really need, and whether recordings of people transfer well to robots.",
   "howAIIsUsed": "Companies record people and remote-controlled robots doing everyday tasks, then use AI to clean, label and package the recordings to train robot AI models.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Data firms are growing fast, but there is no independent proof yet of how much their data improves robots in real use.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In lab tests, varied recordings and video of people helped robots learn, but more of the same stopped helping, and messy recordings made one robot worse. We found no outside test of XDOF's or Scale AI's paid data.",
   "startups": [
    {
     "name": "XDOF",
@@ -18713,8 +18713,8 @@
   "whyNow": "AI models can now write proofs in the Lean proof language that a computer checks, so answers can be verified rather than trusted.",
   "whatsUnsolved": "Whether AI proof writing works on large real-world codebases, not just math problems.",
   "howAIIsUsed": "An AI model writes its reasoning as formal proofs in Lean, and a proof checker confirms each step, so results are checked rather than taken on trust.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Harmonic has strong results on math problems, but we found no independent study of it verifying large commercial software.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI can finish real proofs about code, and a strict checker confirms them. But it often fails on whole projects and struggles to state what correct code should do. We found no fair comparison with ordinary testing.",
   "startups": [
    {
     "name": "Harmonic",
@@ -19091,8 +19091,8 @@
   "whyNow": "Robot foundation models are spreading fast, creating demand for chips that run them efficiently on the device.",
   "whatsUnsolved": "Whether new edge chips can run the largest robot models fast enough at low power, shown in independent benchmarks.",
   "howAIIsUsed": "Specialized low-power chips and software compress and run AI vision and robot-control models directly on the robot, avoiding cloud delays.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Research shows a large gap between model needs and onboard chips; we found no independent test showing any chip closes it for top robot models.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Software made robot AI much faster on small computers in lab tests, but some shortcuts cost success or even slowed it down, and battery life was rarely measured. We found no outside robot test of SiMa.ai's or Mythic's chips.",
   "startups": [
    {
     "name": "SiMa.ai",

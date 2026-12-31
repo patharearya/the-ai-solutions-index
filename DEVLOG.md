@@ -525,3 +525,15 @@ P167, P170, P174, P176, P255 and P259 are written. All but P167 changed from "No
 **What settled it:** the fixer opened the paper's Table 2 to fix something else and read the column headings, which are mean and standard deviation. The second rater had the right figures all along, so the label didn't depend on the mistake.
 
 **Lesson:** two numbers side by side in a table aren't always two groups. Read the column headings. And compare the two raters' numbers for the same study, because here they disagreed and nobody looked.
+
+## 2026-12-31: fourth batch in AI models & infrastructure
+
+P166, P172, P175, P177, P231 and P262 are written, which finishes the field. P172 changed from "Not proven yet" to "Not working yet", and P175 from "Needs improvement" to "Not working yet". P177, P231 and P262 changed from "Not proven yet" to "Needs improvement". P166 stays "Needs improvement". 128 of 271 stories are done.
+
+**What broke:** the P262 draft said Runtime Verification tried Harmonic's Aristotle and another prover on cryptography code, and that "the AI closed the more routine steps". Both proofs the paper documents came from the other tool, Logical Intelligence's Aleph. The paper names no finished proof from Aristotle, the tool the story is about.
+
+**First diagnosis:** the writer had noticed. Its report said the two proofs were Aleph's, but the draft still said only "the AI".
+
+**What settled it:** the fact checker opened the paper's results section, and a search of its full text for both names showed the same thing.
+
+**Lesson:** when a study tests a story's product beside a rival, name which one did the work. A warning in a writer's report does nothing until the sentence changes, so check each one against the draft.

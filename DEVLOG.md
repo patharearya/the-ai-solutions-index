@@ -453,3 +453,15 @@ P154, P279, P280 and P288 are written. P279 and P280 changed from "Not proven ye
 **What settled it:** the fact checker compared both numbers with their own tables. For real faults alone, the second one is 91%.
 
 **Lesson:** a correct number can make the sentence after it wrong. Reread the paragraph after every edit.
+
+## 2026-12-31: first batch in Cybersecurity & AI safety
+
+P034, P043, P089, P093, P185 and P188 are written. P089, P185 and P188 changed from "Not proven yet" to "Needs improvement". 92 of 271 stories are done.
+
+**What broke:** the P043 draft said researchers took about 40% less time with their AI helper. The study's own table gives 36%.
+
+**First diagnosis:** none. The writer copied "approximately 40%" from the paper, and the main session read past it.
+
+**What settled it:** the fact checker added up the eight times in the table: 105 minutes by hand and 68 with AI. Leaving out the one alert where AI was slower gives about 41%.
+
+**Lesson:** a paper can round its own result in its favor. Redo every percentage from the table, even when the text states one.

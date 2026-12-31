@@ -28057,8 +28057,8 @@
   "whyNow": "Holes in software are now the top way in. They were used in 31% of break-ins, up from 20% a year earlier, and passed stolen passwords.",
   "whatsUnsolved": "Fixing holes faster without breaking the systems people depend on.",
   "howAIIsUsed": "AI agents look into each security hole, decide which ones really matter, find who owns the system and write the steps to fix it, then check it got fixed.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Fix-speed claims come from the companies themselves. Across all companies, fix times got slower in 2026.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one small 2023 field test, telling computer users about a hole and how to fix it was clearly faster than the old way, and adding an AI chatbot made no clear difference. We found no outside test of today's AI agents on how fast holes get fixed.",
   "startups": [
    {
     "name": "Cogent Security",
@@ -28458,7 +28458,7 @@
   "whatsUnsolved": "Getting agencies to accept one shared report. Software can collect proof faster, but passing an audit does not mean a company is safe.",
   "howAIIsUsed": "AI collects proof from company systems, maps it to each rule and fills in security questionnaires, so the same work isn't redone by hand.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "One company says users save about four hours a week, but that comes from the company.",
+  "whyThatAnswer": "AI has often matched experts at judging whether a written policy meets a rule. But we found no outside test showing that companies repeat less work or are safer, and most time-saving figures come from the sellers.",
   "startups": [
    {
     "name": "Comp AI",
@@ -28678,8 +28678,8 @@
   "whyNow": "Generative AI lets bad actors make harmful content faster, and AI models can now read written rules and judge content in context.",
   "whatsUnsolved": "Independent proof that AI review cuts how much harmful content people must see, without missing more of it.",
   "howAIIsUsed": "AI models check posts, images and chats against each platform's own rules, handle clear cases, and pass hard ones to trained reviewers.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Cinder has large customers, but we found no outside study of its accuracy or of how much it reduces harm to reviewers.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a Google test of its own AI, the pile people had to check could have shrunk by an estimated 41.5%. Working alone, AI has judged posts less accurately than professional reviewers, and we found no study showing that it protects reviewers' health.",
   "startups": [
    {
     "name": "Cinder",
@@ -28691,7 +28691,7 @@
      "leadInvestor": "Radical Ventures",
      "otherInvestors": "Accel, Y Combinator, M12, PSP Growth, Outpost Ventures",
      "date": "May 12, 2026",
-     "source": "https://radical.vc/the-trust-safety-layer-for-ai/",
+     "source": "https://cinder.ai/resources/blog/cinder-raises-41m-series-b-ai-abuse",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -28829,7 +28829,7 @@
      "leadInvestor": "Radical Ventures",
      "otherInvestors": "Accel, Y Combinator, M12, PSP Growth, Outpost Ventures",
      "date": "May 12, 2026",
-     "source": "https://radical.vc/the-trust-safety-layer-for-ai/",
+     "source": "https://cinder.ai/resources/blog/cinder-raises-41m-series-b-ai-abuse",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -28908,8 +28908,8 @@
   "whyNow": "AI makes it easy for scammers to create fake listings at scale, and AI can now read and judge listings in context.",
   "whatsUnsolved": "Independent data on how much AI review cuts scam losses on real platforms.",
   "howAIIsUsed": "AI agents review new sellers, listings and posts against a platform's rules, investigate suspicious accounts, and send unclear cases to people.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Large platforms use SafetyKit, but its savings figures are its own. We found no outside test of how many scams it stops.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a test by ByteDance of its own AI, it caught more fake orders than first-stage human reviewers did. But most tests were run by companies on their own tools, some wrongly accused many honest accounts, and we found no outside test of SafetyKit or Cinder.",
   "startups": [
    {
     "name": "SafetyKit",
@@ -28935,7 +28935,7 @@
      "leadInvestor": "Radical Ventures",
      "otherInvestors": "Accel, Y Combinator, M12, PSP Growth, Outpost Ventures",
      "date": "May 12, 2026",
-     "source": "https://radical.vc/the-trust-safety-layer-for-ai/",
+     "source": "https://cinder.ai/resources/blog/cinder-raises-41m-series-b-ai-abuse",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -29131,7 +29131,7 @@
   "whatsUnsolved": "Protecting data without blocking useful tools. Once private data is in a personal account, the company has little control over it.",
   "howAIIsUsed": "AI scans what workers type or upload into AI tools and blocks private data before it leaves the company.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "There is no outside study of how well these tools work, and 52% of workers in a 2026 survey still used AI tools their company had not approved.",
+  "whyThatAnswer": "Outside tests have mostly checked whether filters can spot private text, usually in made-up messages, and results ranged widely. We found none that counted leaks stopped or useful work blocked inside a company.",
   "startups": [
    {
     "name": "WitnessAI",
@@ -29367,7 +29367,7 @@
   "topic": "Securing AI at work",
   "rankInTopic": 4,
   "problem": "Security teams get more alerts than they can check",
-  "whoHasIt": "Security teams at companies and governments. In a 2025 SANS Institute survey, two-thirds of teams said they could not keep up with their alerts.",
+  "whoHasIt": "Security teams at companies and governments. A 2026 paper from the SANS Institute says two-thirds of teams cannot keep up with their alerts.",
   "rootCause": "Many tools send alerts but do not connect to each other. Teams also struggle to find skilled staff, the top challenge in the 2026 survey.",
   "currentSolutions": "Larger teams, outside security companies, tools that combine alerts, and AI that investigates them first.",
   "whyTheyFallShort": "Most teams use AI without a plan. In 2026, 79% used AI tools, but only 36% had made them part of a set process.",
@@ -29375,7 +29375,7 @@
   "whatsUnsolved": "Trusting AI to decide. SANS says most analysts use it on their own, without a set way to check that it is right.",
   "howAIIsUsed": "AI looks into security alerts first, gathers the facts and tells the team which ones are real and urgent.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In 2026, 79% of security teams used AI tools, but only 36% had made them part of a set process.",
+  "whyThatAnswer": "In tests, analysts working with AI were faster, and in one they were right more often, but sellers ran or supported most of them. Some AI setups wrongly closed at least a third of attack alerts, and when AI wrongly called an email safe, people missed more.",
   "startups": [
    {
     "name": "7AI",

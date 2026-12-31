@@ -442,7 +442,7 @@ P042, P197, P198, P278 and P289 are written. P042 and P198 changed from "Not pro
 
 ## 2026-12-30: last batch in Defense & space
 
-P154, P279, P280 and P288 are written. P279 and P280 changed from "Not proven yet" to "Needs improvement". Field 11 is finished, apart from the skipped P287. 86 of 271 stories are done.
+P154, P279, P280 and P288 are written. P279 and P280 changed from "Not proven yet" to "Needs improvement". Field 11 is finished, apart from the skipped P196 and P287. 86 of 271 stories are done.
 
 **What broke:** the P154 draft said a tool caught 86% of the real faults with six readings, then "87% of them" with 58. The 87% counts harmless events too, so the two numbers looked comparable and weren't.
 

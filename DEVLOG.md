@@ -379,3 +379,15 @@ P011, P013, P026, P081, P082 and P219 are written. P011 changed from "Not proven
 **What settled it:** a writer read the script. Line 84 passes `-A "Mozilla/5.0"` to curl, and the writer brief told every writer to run it.
 
 **Lesson:** when agents keep breaking a rule, check whether our own tools and instructions break it first.
+
+## 2026-12-30: batch of six in Health & biotech
+
+P008, P020, P071, P078, P207 and P215 are written. P207 changed from "Needs improvement" to "Not proven yet", and P215 from "Not proven yet" to "Needs improvement". 65 of 271 stories are done.
+
+**What broke:** a P071 draft said that once the AI had booked a visit, "everything after that was between her and the county". The source says the health plan's own staff help with the paperwork and deliver it.
+
+**First diagnosis:** a writer's mistake, like most of the others.
+
+**What settled it:** comparing the draft with the writer's version. The sentence was put in by the main session afterward, to avoid a phrase another story had used. A second edit from the same pass was too strong as well.
+
+**Lesson:** rewording for style can change a fact. Check an edit against the source, and send edited drafts to the fact checker.

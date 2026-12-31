@@ -277,11 +277,11 @@
   "rootCause": "Trials are mostly run at large hospitals, have strict rules on who can join, and cost patients time and money.",
   "currentSolutions": "Doctor referrals, advertising, recruiting companies, trial search websites, and AI that checks patient records against trial rules.",
   "whyTheyFallShort": "Sign-ups have slowed. The typical trial site enrolled 0.31 patients a month for trials finished in 2024, down from 0.75 in 2010.",
-  "whyNow": "AI can now read patient records. In a small government test, an AI tool cut the time needed to screen patients by 42.6%.",
+  "whyNow": "AI can now read patient records. In a small government test with two doctors and six practice cases based on real patients, an AI tool cut the time needed to screen patients by 42.6%.",
   "whatsUnsolved": "Finding a match is only the first step. Distance, cost, time off and strict rules still keep people out, and AI does not fix those.",
-  "howAIIsUsed": "AI reads patient records and checks them against each trial's rules, so staff find patients who qualify much faster.",
+  "howAIIsUsed": "One kind of AI reads patient records and checks them against each trial's rules, so staff can find patients who may qualify. Another kind calls and texts people who showed interest and asks them the screening questions.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A National Cancer Institute project found an AI tool cut screening time, but trial sign-ups per site are still falling.",
+  "whyThatAnswer": "In one randomized trial, 35 people enrolled when staff used AI to read records, against 19 without it. A larger trial of AI alerts to cancer doctors found no difference. We found no controlled test of enrollment for Triomics or Alleviate Health.",
   "startups": [
    {
     "name": "Triomics",
@@ -973,15 +973,15 @@
   "topic": "Brain and nervous system care",
   "rankInTopic": 3,
   "problem": "Families wait many months for an autism diagnosis, which delays early help",
-  "whoHasIt": "Young children and their families. CDC found about 1 in 31 eight-year-olds identified with autism in 2022, and in a US survey, 61% of autism centers had waits longer than 4 months.",
+  "whoHasIt": "Young children and their families. CDC found about 1 in 31 eight-year-olds identified with autism in 2022, and in a survey by Cognoa, which sells an AI autism tool, 61% of the 111 US centers that answered had waits longer than 4 months.",
   "rootCause": "There are only about 800 board-certified developmental-behavioral pediatricians in the US, about 1 for every 100,000 children. Standard evaluations take hours of specialist time, so waitlists grow.",
   "currentSolutions": "Referrals to specialists, team evaluations, telehealth assessments, and AI diagnostic tools that let primary care doctors diagnose or rule out autism.",
   "whyTheyFallShort": "Specialists are scarce, and some centers stop taking referrals. Primary care doctors often lack tools and training to diagnose with confidence.",
   "whyNow": "An AI diagnostic is now FDA authorized, and autism identification keeps rising, adding pressure on specialists.",
-  "whatsUnsolved": "How often AI tools give a clear answer, and whether earlier diagnosis improves children's long-term outcomes.",
-  "howAIIsUsed": "An AI model combines a parent questionnaire, short home videos and a doctor's checklist to suggest whether a child has autism, or says it can't decide.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "When Cognoa's tool gives an answer it is very accurate, but in the main trial it gave a clear result for only about 1 in 3 children.",
+  "whatsUnsolved": "Whether these tools shorten the wait for families, how often they give a clear answer, and whether earlier diagnosis improves children's long-term outcomes.",
+  "howAIIsUsed": "For Cognoa's tool, trained people watch short home videos and answer questions about them. An AI model combines their answers with a parent questionnaire and a doctor's checklist to suggest whether a child has autism, or says it can't decide. EarliPoint's software tracks where a child looks while watching short scenes.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "The tools often agree with specialists when they give an answer, but the only study we found that measured the wait was paid for by the seller and had no comparison group. In the main trial, Cognoa's tool gave no answer for 68% of children.",
   "startups": [
    {
     "name": "Cognoa",
@@ -1014,8 +1014,8 @@
   ],
   "keyFindings": [
    {
-    "finding": "In a US survey, 61% of autism centers had waits longer than 4 months",
-    "publisher": "Centers for Medicare and Medicaid Services (survey of autism centers)",
+    "finding": "In a survey by Cognoa, which sells an AI autism tool, 61% of the 111 US autism centers that answered had waits longer than 4 months",
+    "publisher": "Cognoa (survey of autism centers, hosted by the Centers for Medicare and Medicaid Services)",
     "link": "https://www.cms.gov/files/document/wait-times-and-processes-autism-diagnostic-evaluations-first-report-survey-autism-centers-us.pdf"
    }
   ],
@@ -1029,10 +1029,10 @@
    },
    {
     "supports": "61% of autism centers had wait times longer than 4 months; 15% waited over a year or stopped accepting referrals",
-    "publisher": "Centers for Medicare and Medicaid Services (survey of autism centers)",
+    "publisher": "Cognoa (survey of autism centers, hosted by the Centers for Medicare and Medicaid Services)",
     "link": "https://www.cms.gov/files/document/wait-times-and-processes-autism-diagnostic-evaluations-first-report-survey-autism-centers-us.pdf",
     "date": "Survey Nov 2022 to Mar 2023",
-    "type": "Government"
+    "type": "Industry survey"
    },
    {
     "supports": "The device gave a determinate result for 31.8% of 425 children, with high accuracy for those results (peer reviewed)",
@@ -2305,11 +2305,11 @@
   "rootCause": "Screening needs a separate CT scan visit. Many people don't know they qualify, fear the result, or live far from scanners.",
   "currentSolutions": "Low-dose CT scans, doctor reminders, mobile scan units, and blood tests that use AI on DNA fragments to find who most needs a CT scan.",
   "whyTheyFallShort": "CT screening uptake has risen only slowly in 15 years. Reminders help a little. Blood tests are not FDA approved and can't replace a CT scan.",
-  "whyNow": "AI can now spot cancer patterns in DNA fragments from a routine blood draw, and large trials are testing whether this gets more people screened.",
-  "whatsUnsolved": "Whether a blood test gets more people to follow through with CT scans, and how many cancers it misses.",
-  "howAIIsUsed": "Machine learning reads patterns in millions of DNA fragments from a blood sample to flag people likely to have lung cancer, who are then sent for a CT scan.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Studies report about 80% sensitivity for Delfi's test, but it is not FDA approved and a randomized trial on screening rates has not reported.",
+  "whyNow": "AI can now spot cancer patterns in DNA fragments from a routine blood draw, and the first randomized trial of whether this gets more people scanned reported in May 2026.",
+  "whatsUnsolved": "Getting people with a positive blood test to have the CT scan, and knowing how many cancers the test misses.",
+  "howAIIsUsed": "Delfi's test uses machine learning to read patterns in DNA fragments from a blood sample and flag people more likely to have lung cancer, who are then sent for a CT scan. PrognomiQ's test reads proteins instead, and its product page doesn't mention AI.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one randomized trial, 13.4% of people had a CT scan at clinics offering Delfi's blood test, against 8.4% at clinics without it. But the company sponsored the trial, only about 42% of people with a positive result got the scan, and nobody has measured the harm from missed cancers.",
   "startups": [
    {
     "name": "Delfi Diagnostics",
@@ -2946,15 +2946,15 @@
   "topic": "Healthcare billing",
   "rankInTopic": 5,
   "problem": "People lose Medicaid because of paperwork",
-  "whoHasIt": "Low-income families, and the clinics that treat them. After pandemic rules ended, about 70% of people dropped from Medicaid lost it for paperwork reasons.",
+  "whoHasIt": "Low-income families, and the clinics that treat them. After pandemic rules ended, about 70% of the people dropped from March 2023 to September 2024 lost coverage for paperwork reasons, though some of them no longer qualified.",
   "rootCause": "States need proof again and again. Many people do not send forms back in time, and many states still use old systems and manual checks.",
   "currentSolutions": "Renewing people automatically with data the state already has, text reminders, helpers at clinics, and apps that guide people through forms.",
   "whyTheyFallShort": "Some of the people dropped may still have qualified. They were removed because forms were missing, not because someone found that they earned too much.",
-  "whyNow": "New federal work rules were due in January 2027, but in November 2026 CMS gave states until June 30, 2027 without penalty. Budget experts estimated that over 5 million more people would be uninsured by 2034.",
+  "whyNow": "New federal work rules start January 1, 2027. States can hold off on dropping people for not meeting them until June 30, 2027, and 31 of them, counting Washington, D.C., had said by December 11 that they would. Budget experts estimated that over 5 million more people would be uninsured by 2034.",
   "whatsUnsolved": "Reaching people who move or lack internet. Apps can help with forms, but states decide the rules and run the systems.",
   "howAIIsUsed": "AI helps people check if they qualify, fill out renewal forms, gather documents and keep track of deadlines.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Health plans report better renewal rates in some places, but there are no outside studies yet, and experts raise privacy and accuracy concerns.",
+  "whyThatAnswer": "We found no independent test of whether AI help keeps more people on Medicaid. The best numbers come from a company testing its own tool and from one health plan before and after. The controlled tests we found were of ordinary calls, texts and mail.",
   "startups": [
    {
     "name": "Fortuna Health",
@@ -3327,7 +3327,7 @@
   "whatsUnsolved": "Cost and accuracy. At six health systems that announced AI scribes, higher-priced visit codes rose 12 to 20 percentage points for new patients. It is not proven that the scribes caused it.",
   "howAIIsUsed": "AI scribes listen to the doctor's visit and write a draft note, which the doctor checks and signs.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Time saved is smaller than many expect. In a UCLA trial of 238 doctors, one tool cut note time by 9.5% and the other made no clear difference, and doctors saw occasional errors.",
+  "whyThatAnswer": "AI scribes save some time on notes, about 22 minutes per eight-hour day in one randomized trial, but most studies found no clear drop in after-hours work. In a UCLA trial, only one of two tools clearly beat having no scribe. Drafts still contain errors.",
   "startups": [
    {
     "name": "Abridge",
@@ -4648,9 +4648,9 @@
   "whyTheyFallShort": "Older tools do not always give a clear answer. A study in 2023 listed sepsis as one of five illnesses behind 39% of serious harm from wrong diagnoses.",
   "whyNow": "New tests are reaching hospitals. US regulators cleared one from Inflammatix in 2025. It looks for infection and the risk of getting very sick.",
   "whatsUnsolved": "Showing that faster answers save lives. Researchers on a study of the Inflammatix test said more testing is needed to prove it helps patients.",
-  "howAIIsUsed": "New blood tests use AI and machine learning to read the immune system's response and tell doctors how likely sepsis is, within about 30 minutes to an hour.",
+  "howAIIsUsed": "New blood tests use machine learning to read the immune system's response. One scores the chance of sepsis, and the other scores the chance of a bacterial infection, a viral infection and needing intensive care. The machines take about 8 and 30 minutes, not counting the blood draw and other steps.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Studies show the tests catch more cases, but University of Iowa researchers say more testing is needed, and few hospitals use them yet.",
+  "whyThatAnswer": "The tests sort patients by risk, but the main studies were run or paid for by the companies, and some patients with sepsis got a low-risk result. We found no randomized trial showing that they get patients treated sooner or save lives.",
   "startups": [
    {
     "name": "Cytovale",

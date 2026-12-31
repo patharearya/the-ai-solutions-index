@@ -29592,11 +29592,11 @@
   "rootCause": "Big crewed warships are complex, designs change after building starts, and shipyards lack workers and capacity.",
   "currentSolutions": "Shipyard investment, design reforms, and fleets of smaller uncrewed vessels that AI steers and coordinates.",
   "whyTheyFallShort": "Delays and cost growth have continued for decades, and the fleet has not grown.",
-  "whyNow": "AI autonomy now lets small boats navigate and work in groups without crews, and they can be built far faster than warships.",
+  "whyNow": "AI autonomy now lets small boats navigate with less help from people, and smaller shipyards can build them. The Navy ordered 30 robot ships in September 2026.",
   "whatsUnsolved": "Whether autonomous boats can do real naval missions and how they hold up against jamming.",
   "howAIIsUsed": "AI autonomy software steers uncrewed surface vessels, avoids collisions and coordinates groups of boats, so the Navy can field many cheaper ships without crews.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The Navy has signed a production contract, but autonomous vessels are not yet proven in large naval operations.",
+  "whyThatAnswer": "Six companies' vessels passed a Navy test of about 26 hours in 2026, but it was pass or fail. We found no published proof that robot ships can work for months without people or give the Navy more working ships sooner.",
   "startups": [
    {
     "name": "Saronic",
@@ -30319,15 +30319,15 @@
   "topic": "Military readiness and logistics",
   "rankInTopic": 2,
   "problem": "US military supply lines in the Pacific fall well short of what a conflict would need, and logistics are still planned in spreadsheets",
-  "whoHasIt": "US forces in the Indo-Pacific and the logisticians who supply them. The head of Indo-Pacific Command testified that the Navy's combat logistics fleet is about 60% of the requirement.",
+  "whoHasIt": "US forces in the Indo-Pacific and the logisticians who supply them. The head of Indo-Pacific Command testified in April 2025 that the Navy's combat logistics fleet is about 60% of the requirement.",
   "rootCause": "Long distances, few secure ports and bases, and supply planning done by hand across separate systems that break when networks are cut.",
   "currentSolutions": "Pre-positioned stocks, allied support, more ships and aircraft, and AI software that forecasts supply needs and plans deliveries even offline.",
   "whyTheyFallShort": "RAND found Army logistics in the region face gaps it can't close alone, and manual planning is slow to adapt when plans change.",
-  "whyNow": "AI forecasting can now run on a laptop at the edge, without a steady link to distant data centers.",
+  "whyNow": "The Pentagon is paying companies to try AI on supply planning. In 2026 its Defense Innovation Unit gave out three contracts for tools that predict what forces will need weeks ahead.",
   "whatsUnsolved": "Whether AI plans hold up in real contested operations.",
-  "howAIIsUsed": "Deep learning and time series models forecast needs for fuel, food, parts and people and suggest supply plans, running on local machines when networks are down.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "In use with Army and Marine units, but we found no public results from exercises or operations.",
+  "howAIIsUsed": "Machine learning forecasts how much fuel, food and parts units will use, and planning software suggests routes, loads and schedules for people to choose from. Much of the planning is mathematical optimization, not machine learning.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "On past military records, machine learning has forecast spare parts better than the usual methods, though not on every measure, and an updated older method came close in one study. We found no fair test showing that AI makes better supply plans or gets more supplies to units.",
   "startups": [
    {
     "name": "Defcon AI",
@@ -30446,8 +30446,8 @@
   "whyNow": "Language models can now translate and summarize large volumes of foreign text and connect it to other sources.",
   "whatsUnsolved": "How to check AI summaries for errors before decisions rely on them.",
   "howAIIsUsed": "AI translates foreign-language data, organizes it into searchable form, finds patterns and drafts summaries for analysts to review.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Used across defense customers, but results are classified or company-reported, so outsiders can't check them.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In small tests, AI search helped soldiers answer intelligence questions, and analysts could sort foreign comments using machine translations. But the AI also got trick questions wrong and missed key facts, and no test we found measured whether important messages reach analysts sooner.",
   "startups": [
    {
     "name": "Vannevar Labs",
@@ -30768,7 +30768,7 @@
   "topic": "Satellites and space operations",
   "rankInTopic": 3,
   "problem": "Satellite operators need big teams to watch and fly fast-growing fleets",
-  "whoHasIt": "Companies and agencies that run satellites. ESA says about 11,000 active satellites were tracked in orbit at the end of 2024, and constellations keep growing each year.",
+  "whoHasIt": "Companies and agencies that run satellites. ESA counted about 15,700 working satellites in orbit in November 2026, and constellations keep growing each year.",
   "rootCause": "Each satellite type often has its own ground software, and operators watch health data and plan passes largely by hand, so staff needs grow with fleet size.",
   "currentSolutions": "Large in-house operations teams, custom-built ground software, outsourced ground station services, and AI tools that automate monitoring, planning and alerts.",
   "whyTheyFallShort": "Custom software is slow and costly to build. Manual monitoring doesn't scale to hundreds of satellites. Busier orbits mean more alerts to act on.",
@@ -30776,7 +30776,7 @@
   "whatsUnsolved": "Proof that AI-run operations let small teams fly large fleets safely, and rules for how much control AI may have over spacecraft.",
   "howAIIsUsed": "AI tools watch satellite health data, flag problems, plan passes and suggest actions across fleets from different makers, with people able to override.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Quindar's efficiency claims are its own. We found no independent study of how much AI satellite operations cut staff time or errors.",
+  "whyThatAnswer": "In a test on real spacecraft data, the best AI caught most faults on one spacecraft, but raised many false alarms when it watched all the readings. We found no independent test showing that AI lets fewer people run satellites safely, and the startups' claims are their own.",
   "startups": [
    {
     "name": "Quindar",

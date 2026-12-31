@@ -22348,7 +22348,7 @@
   "topic": "College enrollment and student success",
   "rankInTopic": 2,
   "problem": "Many students who are admitted and plan to attend college never show up on the first day",
-  "whoHasIt": "Low-income and first-generation students and the colleges counting on them. Brookings reports 10 to 20 percent of admitted seniors who plan to enroll never arrive, called summer melt.",
+  "whoHasIt": "Low-income and first-generation students and the colleges counting on them. Brookings reports 10 to 20 percent of admitted seniors who say they will go never arrive, called summer melt.",
   "rootCause": "After admission, students face a flood of forms (financial aid, transcripts, health records, payment) over the summer with little help.",
   "currentSolutions": "High school counselor outreach, college staff calls, text reminders, and AI chatbots that answer questions and nudge students about missing tasks.",
   "whyTheyFallShort": "Counselors are off for the summer and college staff cannot reach every student.",
@@ -22803,13 +22803,13 @@
   "topic": "HR and recruiting",
   "rankInTopic": 3,
   "problem": "Some job ads are not for real openings",
-  "whoHasIt": "Job seekers who spend time applying. About 18% to 22% of posted jobs in a typical quarter are ones companies are not really trying to fill.",
+  "whoHasIt": "Job seekers who spend time applying. About 18% to 22% of jobs posted on Greenhouse's own hiring platform in a typical quarter are ones companies are not really trying to fill.",
   "rootCause": "Some ads are old, fake or always open. Companies may leave them up to look like they are growing.",
   "currentSolutions": "Reporting fake ads, sites that check how old an ad is, and search tools that pull jobs straight from company websites.",
   "whyTheyFallShort": "It hurts trust. In the same company's data, 46% of candidates said they trust the hiring process less than before.",
   "whyNow": "Investors see a need. HiringCafe, which searches company career pages, raised $6.8 million in September 2026.",
   "whatsUnsolved": "Telling if a job is real. An ad on a company's own website can still be one that nobody is trying to fill.",
-  "howAIIsUsed": "AI pulls jobs straight from company websites and filters out old or repeated ads, so job seekers see real openings.",
+  "howAIIsUsed": "These sites pull jobs straight from company websites. HiringCafe says an AI model then filters out ghost jobs, scams and reposts. Role removes ads after 180 days, which is a time limit and not AI.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "These tools are new, and there's no outside study of how many fake ads they catch.",
   "startups": [
@@ -22844,7 +22844,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "About 18% to 22% of posted jobs are ones companies are not really trying to fill",
+    "finding": "About 18% to 22% of jobs posted on Greenhouse's own platform are ones companies are not really trying to fill",
     "publisher": "Axios, on Greenhouse data",
     "link": "https://www.axios.com/2026/08/21/job-seekers-ai-hiring-ghost-jobs-trust"
    }
@@ -23746,8 +23746,8 @@
   "whyNow": "AI speech models can now hold natural conversations and correct pronunciation in real time at low cost.",
   "whatsUnsolved": "Independent studies on whether AI speaking practice improves fluency and school results.",
   "howAIIsUsed": "AI speech models act as a conversation partner, listen to learners speak, and give instant feedback on pronunciation, grammar and word choice.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Speak is widely used, but we found no independent study of learning gains.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Small trials with university students in Vietnam and Iran found bigger gains with ELSA than with ordinary practice. The largest school trial we found, of a different program in South Korea, showed no clear gain. We found no independent study we could confirm tested Speak.",
   "startups": [
    {
     "name": "Speak",
@@ -23956,7 +23956,7 @@
   "whatsUnsolved": "Whether AI-written plans are private, legal and as good as ones teachers write. AI also doesn't add staff.",
   "howAIIsUsed": "Special education teachers use AI to draft students' learning plans (IEPs) and other paperwork. It eases the workload but doesn't add staff.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "57% of special education teachers used AI for these plans in 2024-25, and one district halved prep time. Advocates warn about privacy and special education law.",
+  "whyThatAnswer": "57% of the special education teachers in one survey used AI to help with these plans or 504 plans in 2024-25, and teachers in one district reported much shorter prep time. Small tests of drafting goals gave mixed results, and we found no timed test of a whole plan.",
   "startups": [
    {
     "name": "Parallel Learning",

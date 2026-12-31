@@ -605,3 +605,15 @@ P180, P017, P202, P152, P143 and P114 are written. P180 and P202 changed from "N
 **What settled it:** the checker read the paper's results and the caption of its chart. The test was a yes or no: did the order come from a real fault, or from something like routine maintenance or training?
 
 **Lesson:** before writing what an accuracy number measures, find the list of answers the AI could give.
+
+## 2026-12-31: another batch in Education & jobs
+
+P291, P087, P191 and P055 are written. P191 changed from "Not proven yet" to "Needs improvement". 184 of 271 stories are done.
+
+**What broke:** the P191 draft said we had seen no study of whether the Speak app improves speaking.
+
+**First diagnosis:** the writer and the second rater had both searched and found none, so it looked safe.
+
+**What settled it:** the checker searched Korean sources and found a 2022 trial of an AI speaking app with 50 university students. Its summary doesn't name the app, so the story now says we found no study we could confirm tested Speak.
+
+**Lesson:** before writing "no study", search in the country and language where the product is most used.

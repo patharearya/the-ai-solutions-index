@@ -32153,15 +32153,15 @@
   "topic": "Semiconductor design",
   "rankInTopic": 2,
   "problem": "There aren't enough chip engineers, and a new chip takes years to design",
-  "whoHasIt": "US chip companies and tech firms building their own chips. A 2023 study said about 67,000 US chip jobs, including 27,300 engineers, may go unfilled by 2030.",
+  "whoHasIt": "US chip companies and tech firms building their own chips. A 2023 study said about 67,000 US chip jobs, including 27,300 engineers in factories and design, may go unfilled by 2030.",
   "rootCause": "Chip design is done step by step by highly trained engineers, and too few students finish the needed degrees. AI needs new chips faster than this process allows.",
   "currentSolutions": "Training and visa programs, hiring abroad, design tools from big software makers, reusing older designs, and AI that plans and does design steps for engineers.",
   "whyTheyFallShort": "New training takes years. Big tool makers improve step by step, and smaller firms can rarely afford large design teams.",
   "whyNow": "AI models change every few months, while a chip can take years to go from idea to production. Investors are funding AI built for chip design.",
-  "whatsUnsolved": "A chip designed mostly by AI that works, and proof that AI lets small teams do what large teams do today.",
+  "whatsUnsolved": "A full-size chip designed mostly by AI that works, and proof that AI lets small teams do what large teams do today.",
   "howAIIsUsed": "AI models trained on chip design data plan the design, run several design steps at the same time, and handle routine work so engineers act as architects.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "In April 2026, TechCrunch reported Cognichip could not yet point to a new chip designed with its system. No outside results yet.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI can already do some design steps, but not reliably. In the best outside layout test, human experts beat Google's AI in 5 of 6 cases on larger designs. No test we read measured whether working engineers finish real chips sooner.",
   "startups": [
    {
     "name": "Cognichip",
@@ -32227,6 +32227,13 @@
     "link": "https://hpcwire.com/off-the-wire/chipagents-expands-series-a-funding-to-134m-as-demand-grows-for-agentic-ai-in-semiconductor-design/",
     "date": "Jul 29, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Google's AI layout tool compared with human experts",
+    "publisher": "UC San Diego",
+    "link": "https://arxiv.org/abs/2302.11014v3",
+    "date": "Mar 10, 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [

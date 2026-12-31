@@ -403,3 +403,15 @@ P037, P045, P096, P102, P107 and P199 are written. P107 and P199 changed from "N
 **What settled it:** the fact checker read the company's pages for each trade and its sample call logs, not only its main product page. One log shows "Gas smell from furnace", sent to a technician.
 
 **Lesson:** "we didn't find it" is a claim about our search. Before printing it, search the whole site.
+
+## 2026-12-30: last story in Chips & quantum
+
+P133 is written, which finishes the field. It changed from "Not proven yet" to "Needs improvement". 72 of 271 stories are done.
+
+**What broke:** a P133 draft said eight small circuits written with ChatGPT were made into a chip "and they worked". Three of the eight had not met their instructions.
+
+**First diagnosis:** a fair summary, because the paper says each circuit "behaved in hardware as expected from the simulations".
+
+**What settled it:** the paper's results table. Two of the eight are marked as failed, and the text calls a third, the dice roller, non-compliant. The chip matched the simulations, mistakes included.
+
+**Lesson:** matching a simulation isn't the same as doing the job. Look up each item in the results table.

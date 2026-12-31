@@ -9017,10 +9017,10 @@
   "currentSolutions": "Estimators who measure drawings by hand, spreadsheets, past bid prices, estimating software, and AI that counts materials from drawings.",
   "whyTheyFallShort": "The reasoning is often not recorded. Texas auditors reviewed 24 highway projects, and none had support for prices outside the normal range. Wrong quantities and prices led to contract changes on 12 of them.",
   "whyNow": "Prices are moving quickly. Costs for materials and services used in nonresidential construction rose 13.3% in the year to October 2026, and steel rose 32.9%.",
-  "whatsUnsolved": "AI still struggles to read drawings. In a 2026 test, general AI models were up to 95% accurate on text but often only 40-55% accurate at tasks like counting doors and windows.",
+  "whatsUnsolved": "AI still struggles to read drawings. In a 2026 test, general AI models were up to 95% accurate on text, but the best one counted a plan's doors exactly only 39% of the time.",
   "howAIIsUsed": "AI reads building drawings and counts materials like doors, pipes and concrete, so estimators can price jobs faster.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A 2026 test of AI on building drawings (not peer-reviewed) found AI still makes mistakes reading and counting from drawings.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "Outside tests check whether AI counts and measures drawings correctly, not whether the finished estimate lands closer to the real price. In a test on one building, 11 of 13 counts were exact, but most areas came out too low.",
   "startups": [
    {
     "name": "Bobyard",
@@ -9058,7 +9058,7 @@
     "link": "https://epress.lib.uts.edu.au/journals/index.php/AJCEB/article/download/5348/6036/24688?inline=1"
    },
    {
-    "finding": "AI read text on building plans with up to 95% accuracy, but often got only 40-55% when counting doors and windows",
+    "finding": "AI read text on building plans with up to 95% accuracy, but the best model got the exact number of doors on only 39% of plans",
     "publisher": "AECV-Bench, on arXiv",
     "link": "https://arxiv.org/abs/2601.04819v1"
    }
@@ -9098,6 +9098,13 @@
     "link": "https://www.thesaasnews.com/news/meltplan-raises-10-million-seed-round/",
     "date": "Feb 25, 2026",
     "type": "News"
+   },
+   {
+    "supports": "AI counts compared with a contractor's, on one building",
+    "publisher": "Utica University",
+    "link": "https://easychair.org/publications/paper/pkrRp/open",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -9456,9 +9463,9 @@
   "whyTheyFallShort": "Inspectors cannot be everywhere. A 2026 government review expected about one inspector for every 84,000 US workers.",
   "whyNow": "Deaths are falling slowly, down from 1,075 in 2023. AI can now check site photos for hazards every day.",
   "whatsUnsolved": "Preventing falls. The rules exist, but missing fall protection was the most cited federal safety violation in fiscal 2024. We found no outside study showing that AI cameras prevent deaths.",
-  "howAIIsUsed": "AI cameras on job sites spot hazards like missing harnesses or people near heavy machines and alert safety managers.",
+  "howAIIsUsed": "AI cameras on job sites spot hazards like missing harnesses or people near heavy machines and alert managers. Other AI reads crews' safety plans and reports, and ranks the dangers for supervisors.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "There are no outside studies yet showing fewer deaths, and there is about one government inspector for every 84,000 workers.",
+  "whyThatAnswer": "We found no outside test with a fair comparison showing that these tools lower injuries or deaths. The strongest camera result we found came from people reviewing video, not AI.",
   "startups": [
    {
     "name": "Sensera Systems",
@@ -9483,7 +9490,7 @@
      "round": "Series B",
      "leadInvestor": "Altira, Pelion Venture Partners and Frame VC (listed together)",
      "otherInvestors": "None named",
-     "date": "Mar 3, 2026",
+     "date": "Feb 24, 2026",
      "source": "https://www.foley.com/news/2026/03/foley-guides-mojo-ai-in-10m-series-b/",
      "whatTheFigureIs": "Latest round"
     }
@@ -9687,9 +9694,9 @@
   "whyTheyFallShort": "Factories still can't fill jobs. Nearly half a million technician jobs were open in 2026, according to Deloitte and the Manufacturing Institute.",
   "whyNow": "Need is growing. Factories and similar industries may have to fill 2.3 million technician jobs from 2025 to 2030.",
   "whatsUnsolved": "Proof that AI guides train people well. We found no outside study comparing them with learning from an experienced coworker.",
-  "howAIIsUsed": "AI turns videos of experts doing a job into step-by-step guides on a phone, and answers workers' questions on the spot.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "One big customer reported jobs done 50% faster, but that comes from the company's investor, not an outside study.",
+  "howAIIsUsed": "Some AI turns videos of experts doing a job into step-by-step guides on a phone and answers workers' questions. Other AI learns from how the best operators run machines and helps adjust them.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one small test, technicians gave better written answers with an AI chatbot, but only 4 of the 19 worked without it, and it searched existing documents. We found no outside test showing that guides made from an expert's video help workers do real factory jobs better.",
   "startups": [
    {
     "name": "Squint",
@@ -9714,7 +9721,7 @@
      "round": "Series A",
      "leadInvestor": "Elad Gil",
      "otherInvestors": "Felicis, Koch Disruptive Technologies, Pax Ventures, Lux Capital, General Catalyst",
-     "date": "Nov 2, 2026",
+     "date": "Oct 27, 2026",
      "source": "https://www.thesaasnews.com/news/lumaril-raises-66m-series-a/",
      "whatTheFigureIs": "Latest round"
     }
@@ -9755,6 +9762,13 @@
     "link": "https://siliconangle.com/2025/08/12/squint-gets-40m-funding-accelerate-human-machine-collaboration-manufacturing/",
     "date": "Aug 12, 2025",
     "type": "News"
+   },
+   {
+    "supports": "Test of an AI chatbot with train technicians",
+    "publisher": "International Journal of Production Research (free copy at ETH Zurich)",
+    "link": "https://doi.org/10.3929/ethz-b-000745594",
+    "date": "Jul 9, 2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -10077,11 +10091,11 @@
   "rootCause": "Many thefts now start with a lie. Thieves break into work email or pretend to be a real trucking company, then get handed the load.",
   "currentSolutions": "Checking a trucker's identity, tracking shipments, theft databases, roadside cameras that spot trucks, and security teams that respond to alerts.",
   "whyTheyFallShort": "Fewer thefts are being reported, but each one costs more. The average stolen load with a known value rose about 72%, to $448,456.",
-  "whyNow": "Tricks are becoming a bigger share of thefts. Fake pickups rose from 18% to about 25% of reported cases in the third quarter of 2026.",
+  "whyNow": "Tricks are becoming a bigger share of reported crimes. Fake pickups rose from 18% to about 25% of cases in the third quarter of 2026, though their number slipped from 147 to 138.",
   "whatsUnsolved": "Knowing the real size of the problem. These numbers only count reported thefts, and other estimates are far higher.",
-  "howAIIsUsed": "AI reads photos from roadside cameras to track real truck movements and checks them against a carrier's claims, flagging fake pickups and stolen loads.",
+  "howAIIsUsed": "AI reads photos from roadside cameras to check a trucking company's claims against where its trucks have been seen. Other tools score the risk of each carrier, driver and shipment, and help staff sort alerts from tracking devices.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These tools help recover stolen trucks, but cargo theft losses still rose 39% in 2026.",
+  "whyThatAnswer": "We found no outside test showing that these tools lead to fewer stolen loads or more recovered ones. The recovery numbers come from the companies.",
   "startups": [
    {
     "name": "GenLogs",
@@ -10093,7 +10107,7 @@
      "leadInvestor": "Battery Ventures",
      "otherInvestors": "IVP, Cathay Innovation, 9Yards, Venrock, Steel Atlas, HOF Capital, TitletownTech, Autotech Ventures",
      "date": "Feb 2, 2026",
-     "source": "https://www.ttnews.com/articles/genlogs-gets-60m-trucking-intel",
+     "source": "https://www.freightwaves.com/?p=570055",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -10128,16 +10142,16 @@
     "type": "Industry survey"
    },
    {
-    "supports": "Average value of a stolen load",
-    "publisher": "FleetOwner",
-    "link": "https://www.fleetowner.com/safety/news/55417063/cargo-theft-losses-rise-39-as-fictitious-pickups-remain-a-threat-to-trucking",
-    "date": "Nov 2026",
+    "supports": "Many cargo thefts are never reported",
+    "publisher": "FreightWaves, on a federal report",
+    "link": "https://www.freightwaves.com/?p=587676",
+    "date": "Dec 4, 2026",
     "type": "News"
    },
    {
-    "supports": "AI check: GenLogs uses roadside sensors and AI against cargo theft",
-    "publisher": "Transport Topics",
-    "link": "https://www.ttnews.com/articles/genlogs-gets-60m-trucking-intel",
+    "supports": "GenLogs: source for its funding, $60 million",
+    "publisher": "FreightWaves",
+    "link": "https://www.freightwaves.com/?p=570055",
     "date": "Feb 2026",
     "type": "News"
    },
@@ -10705,12 +10719,12 @@
   "whoHasIt": "Everyone on the road. In 2024, 5,340 people died in US crashes with large trucks. About 70% of them were in other vehicles.",
   "rootCause": "The heaviest trucks can weigh 20 to 30 times as much as a car, and they need 20% to 40% more distance to stop. Speeding, distraction and tired drivers also play a part in some crashes.",
   "currentSolutions": "Limits on driving hours, driver training, automatic brakes, and cameras that warn drivers and help managers coach them.",
-  "whyTheyFallShort": "Deaths in 2024 were 58% higher than in 2009. A rule to require automatic brakes on big trucks was proposed in 2023, and it was still not final in July 2026.",
+  "whyTheyFallShort": "Deaths in 2024 were 58% higher than in 2009, the lowest year on record. A rule to require automatic brakes on big trucks was proposed in 2023, and it was still not final in July 2026.",
   "whyNow": "AI cameras that spot risky driving are getting a lot of money. Motive, which sells them to truck companies, got more than $1.3 billion in September 2026.",
   "whatsUnsolved": "Getting drivers to change. In one study, warning lights alone did not clearly cut risky driving, but adding coaching from a manager did.",
   "howAIIsUsed": "AI cameras in trucks spot phone use, tiredness and close following, warn the driver right away and help managers coach.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A Virginia Tech test-track study found one AI camera caught phone distraction reliably, but Motive paid for it and it measured alerts, not crashes. Crash-cut numbers come from the companies. Truck crash deaths were 58% higher in 2024 than 2009.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no outside test that counted crashes with and without AI cameras. A federal test that did count them used older cameras, and crashes clearly fell at only one of its two trucking companies.",
   "startups": [
    {
     "name": "Netradyne",
@@ -10818,6 +10832,13 @@
     "link": "https://www.samsara.com/guides/fleet-safety/best-dash-cams-for-safety",
     "date": null,
     "type": "Company announcement"
+   },
+   {
+    "supports": "Crashes counted before and after older, non-AI cameras",
+    "publisher": "Federal Motor Carrier Safety Administration",
+    "link": "https://rosap.ntl.bts.gov/view/dot/31605/dot_31605_DS1.pdf",
+    "date": "Nov 2016",
+    "type": "Government"
    }
   ],
   "dealroomMaps": [
@@ -12031,15 +12052,15 @@
   "topic": "Voice AI for property and home services",
   "rankInTopic": 2,
   "problem": "Home service companies miss many customer calls, and callers who get no answer often call a competitor",
-  "whoHasIt": "HVAC, plumbing, roofing and other home service firms. A plumbing trade magazine reports that 27% of home service calls go unanswered.",
+  "whoHasIt": "HVAC, plumbing, roofing and other home service firms. In a 2026 report, a call-tracking company said a person answered 52% of calls to its home service customers, or 65% of those over 15 seconds.",
   "rootCause": "Technicians are on jobs, offices close at night, and calls spike in heat waves and storms. Hiring call staff for peak hours is costly.",
   "currentSolutions": "Office staff, answering services, voicemail, call-back lists, and AI voice agents that answer every call, book jobs and follow up.",
   "whyTheyFallShort": "Answering services often just take messages. Voicemail loses urgent jobs. Staffing for peaks leaves people idle at other times.",
   "whyNow": "AI voice models now sound natural and can book jobs straight into scheduling software.",
-  "whatsUnsolved": "Independent data on how AI call handling affects bookings and customer satisfaction.",
+  "whatsUnsolved": "Fair tests of AI against voicemail or an answering service, which is what a small company often uses at night.",
   "howAIIsUsed": "AI voice agents answer calls and texts at any hour, find out what the customer needs, book the job in the company's software, and pass hard calls to staff.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Both companies report large booking numbers, but those figures come from the companies. We found no outside study.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In comparisons published by a co-founder of a call-tracking company, one AI product booked more calls than staff, and the others ranged from close to far behind. Calls weren't assigned at random, and neither listed startup was named.",
   "startups": [
    {
     "name": "Avoca",
@@ -12072,9 +12093,9 @@
   ],
   "keyFindings": [
    {
-    "finding": "A plumbing trade magazine reports that 27% of home service calls go unanswered",
-    "publisher": "Plumbing & Mechanical",
-    "link": "https://www.pmmag.com/articles/107694-the-hidden-cost-of-missed-calls-for-plumbers"
+    "finding": "A person answered 52% of calls to home service companies, or 65% of those over 15 seconds, according to a company that sells call tracking and AI voice agents",
+    "publisher": "Invoca",
+    "link": "https://www.invoca.com/reports/the-invoca-home-services-lead-conversion-benchmarks-report-2026"
    }
   ],
   "sources": [
@@ -12098,6 +12119,20 @@
     "link": "https://theaiinsider.tech/2026/04/29/avoca-closes-125m-at-1b-valuation-to-power-americas-services-economy-with-ai/",
     "date": "Apr 29, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Share of calls answered by a person",
+    "publisher": "Invoca (sells call tracking and AI voice agents)",
+    "link": "https://www.invoca.com/reports/the-invoca-home-services-lead-conversion-benchmarks-report-2026",
+    "date": "2026",
+    "type": "Industry survey"
+   },
+   {
+    "supports": "AI and staff booking rates compared",
+    "publisher": "The Data-Driven Trades (by a co-founder of SearchLight)",
+    "link": "https://thedatadriventrades.substack.com/p/lead-quality-benchmarking-ai-csr",
+    "date": "Mar 5, 2026",
+    "type": "Industry survey"
    }
   ],
   "dealroomMaps": [

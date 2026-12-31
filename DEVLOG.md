@@ -391,3 +391,15 @@ P008, P020, P071, P078, P207 and P215 are written. P207 changed from "Needs impr
 **What settled it:** comparing the draft with the writer's version. The sentence was put in by the main session afterward, to avoid a phrase another story had used. A second edit from the same pass was too strong as well.
 
 **Lesson:** rewording for style can change a fact. Check an edit against the source, and send edited drafts to the fact checker.
+
+## 2026-12-30: batch of six in Construction, real estate & logistics
+
+P037, P045, P096, P102, P107 and P199 are written. P107 and P199 changed from "Not proven yet" to "Needs improvement". P037 and P096 changed from "Needs improvement" to "Not proven yet". 71 of 271 stories are done.
+
+**What broke:** a P199 draft said we had looked on both startups' sites for what their AI does when a caller smells gas, and found nothing. Avoca covers it on three pages.
+
+**First diagnosis:** a gap in what the company says, worth pointing out to readers.
+
+**What settled it:** the fact checker read the company's pages for each trade and its sample call logs, not only its main product page. One log shows "Gas smell from furnace", sent to a technician.
+
+**Lesson:** "we didn't find it" is a claim about our search. Before printing it, search the whole site.

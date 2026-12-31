@@ -15800,7 +15800,7 @@
   "whatsUnsolved": "Agents that are reliable, fast and cheap enough for long, multi-step work, and safe handling of logins and payments.",
   "howAIIsUsed": "AI agents look at a website or desktop app, then click, type and fill in forms like a person, running in cloud browsers so many tasks can run at once.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Top agents now report human-level scores on short test tasks. But a 2025 study found even the best took 1.4 to 2.7 times more steps than needed.",
+  "whyThatAnswer": "In one 2026 test, the best AI matched people at data entry inside one business program, but five other AIs did badly. In a test of long, repetitive tasks, people finished 83% and the best AI about 12%.",
   "startups": [
    {
     "name": "Browserbase",
@@ -16227,7 +16227,7 @@
   "whatsUnsolved": "Proof that routing keeps quality on real company tasks, not just test sets, and routers that keep up as new models are released.",
   "howAIIsUsed": "A small AI model reads each request, predicts which AI model can answer it well, and sends easy requests to cheaper models and hard ones to the strongest model.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Berkeley researchers cut costs by over 2 times, up to 85% on one test, while keeping 95% of top-model quality. Results are on test sets, not real company work.",
+  "whyThatAnswer": "In a 2026 test of eight routers, each was beaten on both accuracy and cost by at least one of two single models. Another test found one router saved money on coding jobs, so results depend on the product and the work.",
   "startups": [
    {
     "name": "Martian",
@@ -16612,8 +16612,8 @@
   "whyNow": "AI can now read documents from many apps and write a direct answer with links. Many AI agents also need this company data to do their work.",
   "whatsUnsolved": "Answers that are always correct and current, and making sure AI never shows a worker files they should not see.",
   "howAIIsUsed": "AI connects to a company's apps, searches all of them at once, and writes a short answer with links to the source files, following each person's access rights.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Time savings come from company and vendor surveys. We found no outside study of how much time AI search really saves.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a nine-person pilot at a Canadian utility, a search assistant cut the typical task from 14.2 to 8.3 minutes, but the team that built it ran the test. We found no outside test of Glean or Onyx, or of searching across several company apps.",
   "startups": [
    {
     "name": "Glean",
@@ -17171,7 +17171,7 @@
   "whatsUnsolved": "Reliable ways to measure AI quality that match what experts would say, and catching new failure types no one wrote a test for.",
   "howAIIsUsed": "AI models act as judges that score thousands of chatbot answers for accuracy and rule-breaking, and flag failures so engineers can fix them before or after launch.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A 2023 study found strong AI judges agreed with people over 80% of the time, about as often as people agree with each other, but showed biases.",
+  "whyThatAnswer": "In one company's test on its own customer chats, an AI judge caught 74% of the answers reviewers had flagged and missed 103 real errors. Other judges raised many false alarms. We found no test against ordinary spot checks on real customer chats.",
   "startups": [
    {
     "name": "Braintrust",
@@ -17787,7 +17787,7 @@
   "whatsUnsolved": "Labels for expert tasks, like medical or legal judgments, where AI is less reliable, and ways to know when AI labels can be trusted.",
   "howAIIsUsed": "AI models write first-pass labels from rules and examples written by experts, and people check and fix a sample, so far fewer labels are done by hand.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A peer-reviewed study found ChatGPT beat crowd workers on 4 of 5 text labeling tasks at about 1/30 of the cost. Expert-level tasks still need people.",
+  "whyThatAnswer": "In a 2026 study, fixing an AI's outlines took medical experts about 37% less time than starting from nothing, with equal accuracy. But models trained on the AI's labels alone did worse, and we found no outside timing test of Snorkel's or Encord's products.",
   "startups": [
    {
     "name": "Snorkel AI",
@@ -17799,7 +17799,7 @@
      "leadInvestor": "Insight Partners, S32",
      "otherInvestors": "Addition, Greylock, Wells Fargo",
      "date": "Sep 22, 2026",
-     "source": "https://www.thestar.com.my/tech/tech-news/2026/09/22/exclusive-snorkel-ai-valued-at-35-billion-amid-surging-demand-for-complex-ai-training-data",
+     "source": "https://snorkel.ai/press/snorkel-ai-raises-350m-to-scale-the-data-factory-for-frontier-ai/",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -17934,7 +17934,7 @@
      "leadInvestor": "Insight Partners, S32",
      "otherInvestors": "Addition, Greylock, Wells Fargo",
      "date": "Sep 22, 2026",
-     "source": "https://www.thestar.com.my/tech/tech-news/2026/09/22/exclusive-snorkel-ai-valued-at-35-billion-amid-surging-demand-for-complex-ai-training-data",
+     "source": "https://snorkel.ai/press/snorkel-ai-raises-350m-to-scale-the-data-factory-for-frontier-ai/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -18280,7 +18280,7 @@
   "whatsUnsolved": "Up-to-date independent tests of error gaps across accents and dialects for today's speech models.",
   "howAIIsUsed": "AI speech models trained on very large, varied audio sets turn speech into text, label speakers and summarize calls in real time.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Accuracy has improved, but the main independent study found big gaps, and we found no recent outside test showing they are closed.",
+  "whyThatAnswer": "In a 2026 test of nine models, errors for Black speakers fell from about 42 to 8.5 per 100 words between an older model and the best new one, but white speakers got 2.8. We found no outside test of AssemblyAI or Deepgram on real calls that compared groups.",
   "startups": [
    {
     "name": "AssemblyAI",

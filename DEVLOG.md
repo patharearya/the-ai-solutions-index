@@ -489,3 +489,15 @@ P117, P119, P157, P182, P193 and P194 are written. P182 and P194 changed from "N
 **What settled it:** the fact checker compared the ending with the sentence before it, which said nobody was rested, so nobody can tell what resting would have changed.
 
 **Lesson:** a flagged case isn't a prevented one. Check that the last line doesn't assume what the story says is unknown.
+
+## 2026-12-31: first batch in AI models & infrastructure
+
+P125, P126, P127, P129, P130 and P203 are written. P125 changed from "Not proven yet" to "Needs improvement". 110 of 271 stories are done.
+
+**What broke:** the P126 draft said an AI checker "caught 140 of 197 bad answers and wrongly flagged 73 of 207 good ones". It was the other way around: 207 answers were bad and 197 were good. It caught 134 bad ones and wrongly flagged 57 good ones.
+
+**First diagnosis:** none. The second rater read the table that way, the main session passed the numbers to the writer, and the writer agreed after opening the source.
+
+**What settled it:** the fact checker read the thesis's definition. Its "positive" cases are the good answers, and its charts are labelled "Hallucinated (n=207)" and "Faithful (n=197)".
+
+**Lesson:** two people reading the same table aren't two checks if one of them was told the answer first. Send a second reader the source and the question, not the number.

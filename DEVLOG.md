@@ -577,3 +577,15 @@ P002, P004, P041, P225, P226 and P229 are written. No labels changed. 156 of 271
 ## 2026-12-31: first batch of two in Finance & insurance
 
 P012, P014, P293, P047, P083 and P211 are written. P014 and P083 changed from "Not proven yet" to "Needs improvement", and P012 changed from "Needs improvement" to "Not proven yet". 162 of 271 stories are done.
+
+## 2026-12-31: a batch in Energy, climate & materials
+
+P137, P201, P018, P183, P112 and P281 are written. All six labels changed, with both raters agreeing on each. P137, P201, P183 and P281 went from "Not proven yet" to "Needs improvement". P018 and P112 went from "Needs improvement" to "Not proven yet". 168 of 271 stories are done.
+
+**What broke:** the P112 draft said a sorting robot near Barcelona picked with 97% purity but recovered only 13% of the textiles. The 97% was an average, and the 13% was the first of five tests. Average recovery was 67%.
+
+**First diagnosis:** none. The editor read the paragraph and passed it, and the fact checker confirmed it on the first pass.
+
+**What settled it:** the checker's second look went back to the paper's charts, which show recovery test by test.
+
+**Lesson:** when a paper ran several tests, find out which one a number belongs to before setting it beside another.

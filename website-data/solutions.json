@@ -12611,8 +12611,8 @@
   "whyNow": "AI chips run hotter and their loads swing fast, so cooling must react quickly. Power for new data centers is scarce, so saved power can run more computers.",
   "whatsUnsolved": "Independent proof of savings in real data centers, and AI control that operators trust enough to let it run on its own.",
   "howAIIsUsed": "AI learns from sensor data how a site's cooling plant behaves, predicts heat from coming workloads, and adjusts chillers, pumps and fans on its own to use less power.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "An Oak Ridge field test of AI control in a building used 21% less heating and cooling energy, but results in data centers come from the companies.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In live data centers, AI control has used less energy than ordinary controls on parts of the cooling system. But the builders ran those tests themselves, and we found no solid measure of what it saves across a whole data center.",
   "startups": [
    {
     "name": "Phaidra",
@@ -12659,7 +12659,7 @@
     "type": "Government"
    },
    {
-    "supports": "AI control used 21% less heating and cooling energy in a field test",
+    "supports": "In a computer model of a commercial test building, AI control used 21% less heating and cooling energy than an improved rulebook; it wasn't a data center",
     "publisher": "Oak Ridge National Laboratory, in Energy and Buildings",
     "link": "https://www.osti.gov/biblio/2478346",
     "date": "Dec 15, 2024",
@@ -12833,9 +12833,9 @@
   "whyTheyFallShort": "Simulations miss real-world effects, and a 2024 peer-reviewed review found that AI-predicted crystals from Google DeepMind were rarely new or useful. Research also needs more people for each advance: doubling chip density now takes over 18 times as many researchers as in the early 1970s.",
   "whyNow": "AI models and lab robots have improved, and investors are funding AI labs that aim to automate science.",
   "whatsUnsolved": "Proof that AI and robot labs find useful materials faster and cheaper than labs run by people.",
-  "howAIIsUsed": "AI models suggest new materials, robot labs make and test them, and the results train the models for the next round.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Both labs are young, their discoveries are company claims, and earlier AI materials claims drew strong expert criticism.",
+  "howAIIsUsed": "AI models suggest new materials and experiments, lab machines run many of them with help from people, and the results train the models for the next round.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI-guided labs often need fewer experiments than random searching. Against expert chemists the results are mixed: one program beat 50 of them, and another AI came close to a team of four. We found no outside test of either startup, and nobody has measured a faster road to a product.",
   "startups": [
    {
     "name": "Periodic Labs",
@@ -13536,11 +13536,11 @@
   "rootCause": "Drilling is about 30% to 60% of the total cost of a geothermal plant. Test wells are expensive, and a site can turn out to be unusable after the money is spent.",
   "currentSolutions": "Drilling methods borrowed from oil and gas, AI that helps choose where to drill, and new tools that use energy beams instead of drill bits.",
   "whyTheyFallShort": "Power from enhanced geothermal, which creates its own underground reservoirs, costs about $150 to $230 per MWh today. Natural gas costs about $50 to $130.",
-  "whyNow": "A national lab update found drilling costs have fallen 12% to 26% from a 2017 baseline, and demand for electricity is rising.",
+  "whyNow": "A Congressional Budget Office report says drilling costs for enhanced geothermal are 12% to 26% below earlier government projections, and demand for electricity is rising.",
   "whatsUnsolved": "The Congressional Budget Office says future cost cuts are not guaranteed.",
-  "howAIIsUsed": "AI studies maps and underground data to predict where hot water is hidden, so companies drill fewer bad wells. It doesn't make drilling itself cheaper.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "AI helped find Nevada's Big Blind site in 2025, the first such find by industry in over 30 years, confirmed by drilling. Drilling costs are still high.",
+  "howAIIsUsed": "AI studies maps and underground data to predict where hot water is hidden, so companies can try to drill fewer bad wells. Bedrock also uses software to adjust its drilling as the rock changes.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "AI maps ranked known geothermal sites well in government tests, but we found no outside test showing that AI-picked sites mean fewer failed wells or lower costs. The Big Blind find is the company's own report.",
   "startups": [
    {
     "name": "Zanskar",
@@ -14215,15 +14215,15 @@
   "topic": "Food and agriculture",
   "rankInTopic": 4,
   "problem": "Farms can't find enough workers, especially for orchards and specialty crops",
-  "whoHasIt": "Fruit and nut growers and other specialty crop farms. Farms were cleared for a record 435,000 seasonal guest worker jobs in fiscal 2026, more than seven times the 2005 number.",
+  "whoHasIt": "Fruit and nut growers and other specialty crop farms. Farms were cleared for a record 435,000 seasonal guest worker jobs in fiscal 2026, about nine times the 2005 number.",
   "rootCause": "Fewer US workers take farm jobs, and the workforce is aging. Orchard work is seasonal, hard and often far from towns.",
   "currentSolutions": "Guest worker visas, higher wages, labor contractors, mechanical harvesters, and AI vision systems that let tractors and harvesters drive themselves in orchards.",
   "whyTheyFallShort": "Visas are costly and slow. Higher wages squeeze thin margins.",
   "whyNow": "AI vision can now steer machines without GPS, and kits can be added to equipment farms already own.",
   "whatsUnsolved": "Independent data on how much self-driving orchard machines cut labor costs, and how well they work across crops.",
-  "howAIIsUsed": "AI cameras and vision models let orchard tractors, sprayers and harvesters steer themselves without GPS, so one worker can oversee several machines.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results come from the companies. We found no independent study of labor savings.",
+  "howAIIsUsed": "AI cameras and vision models help orchard tractors, sprayers and carts drive themselves, some without GPS. The aim is to let one worker oversee several machines.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Small tests of other self-driving farm machines, run by the people who built them, point to some saved work. We found no outside test of labor saved by Bonsai's or Burro's machines.",
   "startups": [
    {
     "name": "Bonsai Robotics",
@@ -14869,11 +14869,11 @@
   "rootCause": "About 76% is lost at home, before it ever reaches a recycling center. Only 43% of homes recycle, and many apartments have no easy way to.",
   "currentSolutions": "Curbside bins, city rules, fees on packaging companies, workers who sort by hand, and robots that sort with AI.",
   "whyTheyFallShort": "Having a bin isn't enough. About 73% of homes can recycle, but many of them still don't.",
-  "whyNow": "Little has changed. A 2026 report still put the share lost at 79%, and investors are paying for new sorting robots.",
+  "whyNow": "Investors are paying for new AI sorting plants and robots, and some places are running out of landfill space.",
   "whatsUnsolved": "Getting people to recycle at home. Sorting robots only help with items that make it into the system.",
-  "howAIIsUsed": "AI cameras recognize each item on the belt and robots pick out plastics, paper and metal much faster than people.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "One Virginia plant recycled 10% more after adding AI sorting, but only about 21% of recyclable items from US homes get recycled.",
+  "howAIIsUsed": "AI cameras recognize each item on the belt, and air jets or robot arms pull out plastics, paper and metal.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "An outside engineer watched one AI plant in Virginia pull 130 tons of mixed recyclables from 513 tons of trash in three days. We found no outside test showing that AI sorting recovers more than the usual sorting line.",
   "startups": [
    {
     "name": "AMP Robotics",
@@ -14927,11 +14927,11 @@
     "type": "News"
    },
    {
-    "supports": "AI check: AI sorting raised recycled volume 10% at one plant",
-    "publisher": "Ellen MacArthur Foundation",
-    "link": "https://ellenmacarthurfoundation.org/circular-examples/artificial-intelligence-for-recycling-amp-robotics",
+    "supports": "AMP says its robots gave one Virginia plant the capacity to capture 10% more of its higher-value materials (AMP's own claim)",
+    "publisher": "AMP (customer story)",
+    "link": "https://ampsortation.com/case-studies/how-rds-of-virginia-increased-recovery-by-10-and-b",
     "date": "Oct 1, 2021",
-    "type": "Research"
+    "type": "Company announcement"
    },
    {
     "supports": "Recycling robots market includes TOMRA",
@@ -15140,15 +15140,15 @@
   "topic": "Water infrastructure",
   "rankInTopic": 1,
   "problem": "US water mains break about 240,000 times a year and leaks waste billions of gallons a day, but utilities can't inspect buried pipes",
-  "whoHasIt": "Water utilities, the people who pay water bills, and cities with aging pipes. ASCE says nearly 20% of water mains, about 450,000 miles, are past their useful life.",
+  "whoHasIt": "Water utilities, the people who pay water bills, and cities with aging pipes. ASCE says nearly 20% of water mains are past their useful life.",
   "rootCause": "Pipes are buried and old, records are patchy, and utilities replace them by age or after breaks because digging to inspect is costly.",
   "currentSolutions": "Replacing pipes on a fixed schedule, leak surveys, acoustic sensors, and AI that predicts which mains are most likely to fail.",
   "whyTheyFallShort": "Utilities can only replace a small share of pipe each year, so money often goes to the wrong pipes while others burst.",
   "whyNow": "AI can now combine break history, soil, pipe age and other data across a whole network to rank risk without digging.",
   "whatsUnsolved": "Independent proof that AI-ranked replacement prevents more breaks than standard plans.",
   "howAIIsUsed": "AI models combine a utility's break records, pipe data and environmental data to predict which water mains are most likely to fail, so crews replace those first.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Used by utilities in many states, but we found no independent study comparing breaks avoided with standard plans.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In two cities, AI usually picked the pipes that later broke better than age or past breaks did, but not every time. We found no outside test of VODA.ai, and nobody has shown that using AI leads to fewer breaks.",
   "startups": [
    {
     "name": "VODA.ai",

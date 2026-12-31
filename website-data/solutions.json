@@ -26894,7 +26894,7 @@
   "whatsUnsolved": "Whether AI tools bring work back or cut local jobs further, and how copyright questions get settled.",
   "howAIIsUsed": "AI video models turn text and images into video, extend shots and change scenes, so small teams can make footage and effects that once took big crews.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Studios are testing these tools, but we found no independent data on cost savings or on effects on local jobs.",
+  "whyThatAnswer": "The savings claims come from the companies, their customers and partners, and one effects company owner described AI costing more. We found no outside test of cost, and nothing showing it brings work back to Los Angeles.",
   "startups": [
    {
     "name": "Runway",
@@ -27264,7 +27264,7 @@
   "topic": "Consumer tech",
   "rankInTopic": 2,
   "problem": "Parents can't easily tell when someone targets their child online",
-  "whoHasIt": "Families. A US child safety center got 1.4 million reports in 2025 of adults targeting children online. The center also gets many reports from outside the US.",
+  "whoHasIt": "Families. A US child safety center got 1.4 million reports in 2025 of someone targeting a child online. The center also gets many reports from outside the US.",
   "rootCause": "Kids use many apps, and chats are private. People who want to harm them often use fake accounts.",
   "currentSolutions": "Parental controls, phones made for kids, safety tools inside apps, and software that alerts parents to warning signs.",
   "whyTheyFallShort": "Parents have to set the tools up, and kids can use other devices. Watching private messages can also hurt trust.",
@@ -27272,7 +27272,7 @@
   "whatsUnsolved": "Making apps safer from the start. Part of the jump in reports comes from a 2024 law that makes companies report more.",
   "howAIIsUsed": "AI scans a child's texts, apps, photos and videos for signs of grooming, bullying or danger, and alerts parents only when something looks wrong.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "There is no outside study of how many dangers Bark catches, kids can use other devices, and watching private messages can hurt trust.",
+  "whyThatAnswer": "We found no outside study of how many real dangers Bark catches or misses. Small staged tests disagree, Bark can't read some apps on iPhones, and watching private messages can hurt trust.",
   "startups": [
    {
     "name": "Bark Technologies",
@@ -27383,8 +27383,8 @@
   "whyNow": "AI can now sort transactions automatically and answer plain questions about spending, bills and goals across all of a person's accounts.",
   "whatsUnsolved": "Proof that AI money apps actually raise savings or cut debt, and safeguards for the financial data they collect.",
   "howAIIsUsed": "AI sorts each transaction into categories, spots unusual spending and bills, and an AI assistant answers questions about a person's money across all accounts.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Claims that users save money come from Copilot Money. We found no independent study showing AI budgeting apps improve household savings.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a 2018 trial of 39,607 Mint users, the best overdraft warning cut overdraft-type fees by 8.9%, and higher earners gained most. A forecast in a German app didn't clearly help. We found no outside test of Copilot Money or Monarch.",
   "startups": [
    {
     "name": "Copilot Money",
@@ -27439,10 +27439,10 @@
    },
    {
     "supports": "Copilot Money launched an AI money assistant",
-    "publisher": "9to5Mac",
-    "link": "https://9to5mac.com/2026/10/27/copilot-money-gets-even-better-with-new-ai-powered-money-assistant/",
+    "publisher": "Copilot Money",
+    "link": "https://copilot.money/dispatch",
     "date": "Oct 27, 2026",
-    "type": "News"
+    "type": "Company announcement"
    },
    {
     "supports": "AI budgeting apps: Rowan by Rocket Money, Cleo, Monarch, Copilot Money",
@@ -27699,15 +27699,15 @@
   "topic": "Sports and fitness",
   "rankInTopic": 2,
   "problem": "Many adults don't sleep or recover enough, and generic advice rarely fits them",
-  "whoHasIt": "Everyday adults and people who train for sports. In 2024, 30.5% of US adults slept less than 7 hours a night on average, the minimum doctors recommend.",
+  "whoHasIt": "Everyday adults and people who train for sports. In 2024, 30.5% of US adults slept less than 7 hours in a 24-hour period on average, the minimum doctors recommend.",
   "rootCause": "Sleep, stress, training and diet affect each person differently. Most people don't know how their own habits change their sleep and recovery.",
   "currentSolutions": "General health tips, sleep apps, doctors and coaches, fitness trackers that show scores, and AI coaches that turn tracker data into personal advice.",
   "whyTheyFallShort": "Tips are one-size-fits-all. Trackers give numbers that many people don't know how to act on, and personal coaches cost a lot.",
   "whyNow": "Wearables now collect years of heart, sleep and activity data. AI models can explain the numbers and suggest changes in plain words.",
   "whatsUnsolved": "Proof that AI advice from wearables improves sleep and health over time, and clear rules on how such health data is used.",
-  "howAIIsUsed": "AI coaches read a person's heart rate, sleep and activity data from a wearable, explain what it means and suggest changes to sleep, training and stress habits.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Benefits come from the companies' own surveys. We found no independent trial showing AI wearable coaching improves sleep or health.",
+  "howAIIsUsed": "AI coaches read a person's heart rate, sleep and activity data from a wearable, explain what it means and suggest changes to sleep, training and stress habits. In smart beds, AI adjusts the temperature during the night.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a test of 16 adults, an AI sleep coach added 22 minutes of sleep a night over a plain chatbot, but sleep scores didn't clearly change. We found no outside test of Whoop's or Eight Sleep's AI coaching.",
   "startups": [
    {
     "name": "Whoop",
@@ -27740,7 +27740,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "In 2024, 30.5% of US adults slept less than 7 hours a night on average",
+    "finding": "In 2024, 30.5% of US adults slept less than 7 hours in a 24-hour period on average",
     "publisher": "CDC National Center for Health Statistics",
     "link": "https://cdc.gov/nchs/products/databriefs/db559.htm"
    }

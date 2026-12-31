@@ -537,3 +537,7 @@ P166, P172, P175, P177, P231 and P262 are written, which finishes the field. P17
 **What settled it:** the fact checker opened the paper's results section, and a search of its full text for both names showed the same thing.
 
 **Lesson:** when a study tests a story's product beside a rival, name which one did the work. A warning in a writer's report does nothing until the sentence changes, so check each one against the draft.
+
+## 2026-12-31: last batch in consumer & media
+
+P118, P144, P156 and P195 are written, which finishes the field. P144 and P156 changed from "Not proven yet" to "Needs improvement". 132 of 271 stories are done.

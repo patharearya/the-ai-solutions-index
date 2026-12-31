@@ -427,3 +427,15 @@ P059, P060, P061, P062 and P064 are written, which finishes the field. P059 chan
 **What settled it:** the fact checker redid the sum from the table in the same report. Calls went from 26,800 in August to 30,000 in September, which is 16% more a day. The report never says what the 25% is compared with.
 
 **Lesson:** three people reading the same sentence isn't three checks. Redo the number from the table.
+
+## 2026-12-30: batch of five in Defense & space
+
+P042, P197, P198, P278 and P289 are written. P042 and P198 changed from "Not proven yet" to "Needs improvement". P287 was skipped, because a safety filter stopped its second rater. 82 of 271 stories are done.
+
+**What broke:** a P197 draft called an airport test from 2021 the closest public test of drone radars. A newer government test, with results for a radar that uses AI, was in a slide deck the same story already linked.
+
+**First diagnosis:** no newer test had been published, since the writer and the second rater had each searched and found none.
+
+**What settled it:** the fact checker read the whole deck instead of the one slide the story used. The results were a few slides further on.
+
+**Lesson:** two separate searches can miss the same thing. Read a linked document to the end before saying what doesn't exist.

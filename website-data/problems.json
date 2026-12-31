@@ -29714,11 +29714,11 @@
   "topic": "Autonomous military systems",
   "rankInTopic": 3,
   "problem": "Supply convoys have been a major source of US troop casualties, and moving supplies to the front still puts soldiers at risk",
-  "whoHasIt": "Soldiers and Marines who drive and guard supply convoys. The National Academies cited about 1 casualty per 50 supply convoys in Iraq and Afghanistan.",
+  "whoHasIt": "Soldiers and Marines who drive and guard supply convoys. The National Academies cited about 1 casualty per 50 supply convoys in Iraq and Afghanistan, without naming the source.",
   "rootCause": "Fuel, water and ammunition must be trucked along predictable routes, which enemies target with bombs and drones.",
   "currentSolutions": "Armored trucks, escorts, air drops, leader-follower vehicles, and fully autonomous ground vehicles that drive off-road without a crew.",
   "whyTheyFallShort": "Convoys still need drivers and guards, and future conflicts are expected to make supply routes even more dangerous.",
-  "whyNow": "AI driving systems can now handle rough terrain without roads or GPS, and one operator can control several vehicles.",
+  "whyNow": "AI driving systems are getting better at rough terrain without roads or GPS, and one operator can control several vehicles.",
   "whatsUnsolved": "Whether autonomous vehicles are reliable enough under fire and jamming.",
   "howAIIsUsed": "AI autonomy software drives ground vehicles off-road without a driver, and lets one operator send several vehicles on resupply and scouting missions.",
   "isItWorking": "Not proven yet",
@@ -29836,11 +29836,11 @@
   "rootCause": "The area is huge: US waters cover over 3.4 million square nautical miles. Tracking relies on boats sharing their own location.",
   "currentSolutions": "Radar, patrol ships and aircraft, satellites, cameras mounted on commercial ships, and sea drones.",
   "whyTheyFallShort": "Information is not shared well. RAND counted 67 separate systems that do or could help, and staff often have to watch several screens at once.",
-  "whyNow": "Undersea cables are being damaged. A US senator said in April 2026 that the Baltic Sea had at least eight suspected sabotage cases since 2022.",
-  "whatsUnsolved": "Proving who did it. Experts told the Senate that finding out still takes weeks, and that intent is hard to prove.",
+  "whyNow": "Undersea cables are being damaged. In April 2026, the chairman of a US Senate committee counted at least eight undersea sabotage incidents in the Baltic Sea since 2022, though the cases described mostly involved larger ships.",
+  "whatsUnsolved": "Proving who did it. A senator said at the April 2026 hearing that finding out still takes weeks, and that intent is hard to prove.",
   "howAIIsUsed": "AI scans satellite images and camera feeds from ships to find boats that hide or fake their location, so fewer people have to watch screens.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The Navy signed a contract for AI tracking of hidden ships in 2026, but there are no public results yet.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In published tests, AI found many small boats in clear pictures and missed plenty. No test we found measured whether it can find and follow small boats that are trying to hide.",
   "startups": [
    {
     "name": "Quartermaster",
@@ -30100,15 +30100,15 @@
   "topic": "Defense and national security",
   "rankInTopic": 3,
   "problem": "Officials can't quickly tell real drones from planes and stars, so waves of sightings cause alarm and waste time",
-  "whoHasIt": "Police, federal agencies and the public. In late 2024 the FBI got more than 5,000 tips about drone sightings in New Jersey and nearby states; officials said many were lawful drones, planes or stars.",
+  "whoHasIt": "Police, federal agencies and the public. By December 17, 2024, the FBI had more than 5,000 tips about drone sightings in New Jersey and nearby states; officials said many were lawful drones, planes or stars.",
   "rootCause": "Lights in the night sky are hard to judge by eye. Most towns have no sensors to confirm what is flying, so every report must be checked by hand.",
   "currentSolutions": "Visual observers, phone videos, flight tracking sites, and portable radar with AI that detects objects and labels them as drones, people or vehicles.",
   "whyTheyFallShort": "Eyewitness reports are often wrong. The 5,000 tips produced only about 100 leads. Large radar systems are costly and hard to move.",
   "whyNow": "Portable radar and on-device AI have become cheaper, so local agencies can now check the sky themselves.",
   "whatsUnsolved": "Public data on how often AI radar correctly identifies drones in busy skies.",
-  "howAIIsUsed": "Small radar units run AI on the device to detect objects and label them as drones, people or vehicles in real time, even at night.",
+  "howAIIsUsed": "Small radar units run AI on the device to detect objects and label them as drones, birds, planes or other objects in real time, even at night.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "MatrixSpace has been tested by the military, but we found no public data on its accuracy in real use.",
+  "whyThatAnswer": "Homeland Security tested radars, and results varied a lot, but its slides don't name the makers or count false alarms. No outside test we found compares these tools with how officials check sightings now.",
   "startups": [
    {
     "name": "MatrixSpace",
@@ -30199,7 +30199,7 @@
   "topic": "Military readiness and logistics",
   "rankInTopic": 1,
   "problem": "Most US military aircraft fleets miss their readiness goals year after year, often because of maintenance and parts problems",
-  "whoHasIt": "The US military and the crews who depend on working aircraft. GAO found only one of 53 fleets met its mission capable goal in each of the last 10 years, and the F-22 was near 32% against a 75% goal.",
+  "whoHasIt": "The US military and the crews who depend on working aircraft. GAO found that 41 of 53 fleets never met a yearly mission capable goal from fiscal 2016 through 2025, though some had goals for only part of that time, and the F-22 was near 32% against a 75% goal.",
   "rootCause": "Aging aircraft, parts shortages and supply chain delays, with maintenance planned using scattered data from many systems.",
   "currentSolutions": "More spare parts funding, depot maintenance, contractor support, and AI that predicts failures and plans maintenance, parts and manpower together.",
   "whyTheyFallShort": "Readiness has fallen for most fleets over a decade despite tens of billions spent each year on sustainment.",
@@ -30219,7 +30219,7 @@
      "leadInvestor": null,
      "otherInvestors": null,
      "date": "Sep 1, 2026",
-     "source": "https://vcbeast.com/deals/virtualitics-form-d-2026-08-20",
+     "source": "https://www.sec.gov/Archives/edgar/data/1702634/000170263426000003/xslFormDX01/primary_doc.xml",
      "whatTheFigureIs": "Reported, not announced"
     }
    },
@@ -30241,17 +30241,17 @@
   "keyFindings": [
    {
     "finding": "Readiness fell over the last decade for nearly two thirds of 53 US military aircraft fleets",
-    "publisher": "Stars and Stripes (on GAO report)",
-    "link": "https://www.stripes.com/theaters/us/2026-12-17/gao-aircraft-mission-readiness-declines-23789410.html"
+    "publisher": "US Government Accountability Office",
+    "link": "https://www.gao.gov/products/gao-27-109568"
    }
   ],
   "sources": [
    {
-    "supports": "Mission capable rates fell since 2016 for nearly two thirds of 53 aircraft fleets GAO reviewed, and only the MQ-9 met its goal every year",
-    "publisher": "Stars and Stripes (on GAO report)",
-    "link": "https://www.stripes.com/theaters/us/2026-12-17/gao-aircraft-mission-readiness-declines-23789410.html",
-    "date": "Dec 17, 2026",
-    "type": "News"
+    "supports": "41 of 53 aircraft fleets never met a yearly mission capable goal from fiscal 2016 through 2025, and rates fell for nearly two thirds",
+    "publisher": "US Government Accountability Office",
+    "link": "https://www.gao.gov/products/gao-27-109568",
+    "date": "Dec 16, 2026",
+    "type": "Government"
    },
    {
     "supports": "GAO found 26 of 49 aircraft did not meet their annual mission capable goal in any year from 2011 to 2021",
@@ -30297,10 +30297,10 @@
    },
    {
     "supports": "Virtualitics reported $10 million sold in an offering of up to $15 million, in an SEC Form D filed Sep 1, 2026",
-    "publisher": "VCBeast (summary of SEC filing)",
-    "link": "https://vcbeast.com/deals/virtualitics-form-d-2026-08-20",
+    "publisher": "US Securities and Exchange Commission (Form D)",
+    "link": "https://www.sec.gov/Archives/edgar/data/1702634/000170263426000003/xslFormDX01/primary_doc.xml",
     "date": "Sep 1, 2026",
-    "type": "Company database or review site"
+    "type": "Government"
    }
   ],
   "dealroomMaps": [
@@ -30874,15 +30874,15 @@
   "topic": "Satellites and space operations",
   "rankInTopic": 4,
   "problem": "Earth-imaging satellites collect far more data than they can send down, so most images never reach the ground",
-  "whoHasIt": "Satellite operators and users of imagery for disasters, farming and defense. A University of Chicago study says over 90% of images taken by Earth observation satellites are never downloaded.",
+  "whoHasIt": "Satellite operators and users of imagery for disasters, farming and defense. A 2025 University of Chicago paper says over 90% of images never reach the ground, but it's an estimate that rests on a simulation of one satellite.",
   "rootCause": "Satellites pass over ground stations for only minutes at a time, and radio links are limited. Sensors keep getting sharper, so data grows faster than links.",
   "currentSolutions": "More ground stations, image compression, skipping cloudy images, and computers on the satellite that run AI on images in orbit and send down only results.",
   "whyTheyFallShort": "Ground stations are costly. Compression loses detail. Computers in space are limited by power, heat and radiation.",
   "whyNow": "Small AI chips are now powerful and cheap, and more companies are flying test missions with AI computers in orbit.",
   "whatsUnsolved": "Proof over many missions that AI in orbit works reliably and that customers trust results without the raw images.",
   "howAIIsUsed": "Computers on the satellite run AI models that spot ships, fires or changes in images and send down alerts instead of full image files.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Both companies have early missions in orbit, but we found no independent data on results at scale.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a simulation by the researchers who built the method, choosing images on board fit far more useful data into the same radio link. Tests in orbit were small and made mistakes, and none measured how much more useful data reached the ground.",
   "startups": [
    {
     "name": "Aethero",
@@ -30915,16 +30915,16 @@
   ],
   "keyFindings": [
    {
-    "finding": "A University of Chicago study says over 90% of Earth observation satellite images are never downloaded",
+    "finding": "A University of Chicago paper estimates that over 90% of Earth observation satellite images are never downloaded, based on a simulation of one satellite",
     "publisher": "University of Chicago (Earth+ paper)",
-    "link": "https://knowledge.uchicago.edu/record/14843/files/Earth%2B.pdf"
+    "link": "https://knowledge.uchicago.edu/records/rfx56-j4c66"
    }
   ],
   "sources": [
    {
-    "supports": "Due to limited downlink capacity, over 90% of images captured by Earth observation satellites are not downloaded",
+    "supports": "Says over 90% of images captured by Earth observation satellites are not downloaded; the study it cites is a simulation",
     "publisher": "University of Chicago (Earth+ paper)",
-    "link": "https://knowledge.uchicago.edu/record/14843/files/Earth%2B.pdf",
+    "link": "https://knowledge.uchicago.edu/records/rfx56-j4c66",
     "date": "2025 (ASPLOS 2025)",
     "type": "Research"
    },

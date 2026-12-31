@@ -372,7 +372,7 @@ P267, P268, P272, P275 and P276 are in the new format. No label changed. No old-
 
 P011, P013, P026, P081, P082 and P219 are written. P011 changed from "Not proven yet" to "Needs improvement". The other five labels stayed the same.
 
-**What broke:** the link check in `tools/check_posts.py` names itself "Mozilla/5.0", so it breaks our own rule that no script may pose as a browser. Fixed later the same day: curl now gives its own name and tests two links at a time, in both copies of the script. A local test server saw `Mozilla/5.0` before the change and `curl/8.23.0` after it.
+**What broke:** the link check in `tools/check_posts.py` names itself "Mozilla/5.0", so it breaks our own rule that no script may pose as a browser. Fixed later the same day: curl now gives its own name and tests two links at a time, in both copies of the script. A local test server saw `Mozilla/5.0` before the change and `curl/8.23.0` after it. The link check now also covers links that appear only in a story's source list. It had skipped 13 of them, in four stories.
 
 **First diagnosis:** earlier slips were put down to scripts the agents wrote themselves, so the fix was a warning in every agent's prompt.
 

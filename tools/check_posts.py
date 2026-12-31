@@ -33,7 +33,8 @@ def number_set(text):
 
 def check(path, test_links):
     bad, look = [], []
-    meta, body = split(path.read_text(encoding="utf-8"))
+    text = path.read_text(encoding="utf-8")
+    meta, body = split(text)
     p = PROBLEMS.get(meta.get("id", ""))
     if not p: return [f"id '{meta.get('id')}' is not in problems.json"], []
     for k in ("title", "quickProblem", "isItWorking", "lastChecked"):
@@ -74,7 +75,8 @@ def check(path, test_links):
         look.append(f"number not in the data, check it against its source: {n}")
     if test_links:
         with ThreadPoolExecutor(2) as pool:
-            unique = list(dict.fromkeys(links))
+            listed = re.findall(r'link: *"(https?://[^"\s]+)"', text)  # the source list at the top
+            unique = list(dict.fromkeys(links + listed))
             for l, why in zip(unique, pool.map(link_problem, unique)):
                 if why: look.append(f"link did not open for the script, click it by hand: {l} ({why})")
     return bad, look

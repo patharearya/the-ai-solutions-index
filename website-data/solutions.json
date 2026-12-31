@@ -5127,9 +5127,9 @@
   "whyTheyFallShort": "Quality depends on the firm. The gap rate was 8% at the four largest US firms, but 32% at smaller US firms that are inspected every three years.",
   "whyNow": "Audits are improving: the rate was 46% in 2023. More students are also choosing accounting, with enrollment in four-year programs up 8.9% in spring 2026.",
   "whatsUnsolved": "Knowing why it got better. The inspectors have not studied the cause, and the 2025 numbers are still estimates.",
-  "howAIIsUsed": "AI tests every record instead of a sample, gathers evidence and drafts work papers for auditors to check.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The US audit regulator says AI use in audits is still mostly for research and admin tasks, and it opened a unit in 2026 to look into AI misuse.",
+  "howAIIsUsed": "AI agents gather evidence, match documents to a chosen sample of records and draft work papers. Other software can scan every record for odd entries. Auditors check and approve the work.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a trial with 100 auditors at one firm, an AI tool led to better and faster work on one task. We found no outside test of these two startups, or proof that AI leaves fewer audits short of evidence.",
   "startups": [
    {
     "name": "Fieldguide",
@@ -5141,7 +5141,7 @@
      "leadInvestor": "Goldman Sachs Alternatives",
      "otherInvestors": "Geodesic, Bessemer Venture Partners, 8VC, Thomson Reuters",
      "date": "Feb 2, 2026",
-     "source": "https://accountingtoday.com/news/fieldguide-announces-75-million-in-new-funding",
+     "source": "https://www.fieldguide.io/blog/why-fieldguides-series-c-is-a-defining-moment-for-audit-and-advisory",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -5575,7 +5575,7 @@
   "whatsUnsolved": "There is no national standard. GAO asked Congress to consider one in 2022, but no bill had been introduced as of February 2026.",
   "howAIIsUsed": "AI agents track where a business owes sales tax, check exemption forms and watch state tax websites for notices. A rules engine does the math.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Customer growth numbers come from the company. There is no outside study of accuracy yet.",
+  "whyThatAnswer": "We found no outside test showing how often these tools put products in the right tax category. The results we found come from the companies.",
   "startups": [
    {
     "name": "Numeral",
@@ -6147,12 +6147,12 @@
   "whoHasIt": "Businesses of all sizes. The ACFE estimates organizations lose about 5% of revenue to fraud each year, with billing schemes a common, costly type.",
   "rootCause": "Expense reports and invoices are reviewed by people sampling a few items, so fake, inflated or duplicate charges slip through for months.",
   "currentSolutions": "Manual approvals, spot audits, spending policies, corporate cards with limits, and AI that reviews every transaction against policy and receipts.",
-  "whyTheyFallShort": "Fraud schemes run for about a year before detection, and most are found by tips rather than controls.",
+  "whyTheyFallShort": "Fraud schemes run for about a year before detection, and tips are the most common way they are found, at 43% of cases in a 2026 report rather than controls.",
   "whyNow": "Corporate cards now capture every transaction digitally, and AI can read receipts and invoices and flag oddities in real time.",
   "whatsUnsolved": "Whether AI spend review measurably cuts fraud losses, shown in independent audits.",
   "howAIIsUsed": "AI reads receipts and invoices, checks each charge against company policy and past patterns, flags duplicates or suspicious spending, and can block purchases in real time.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Ramp is widely used, but we found no independent study measuring fraud prevented by its AI.",
+  "whyThatAnswer": "We found no outside study showing that these tools catch more fraud or cut losses. In a 2026 test of other AI systems, the best made the right call on whole claims 83% of the time, and never paying in full scored 76%.",
   "startups": [
    {
     "name": "Ramp",
@@ -6968,7 +6968,7 @@
   "whatsUnsolved": "Getting customers to use and trust AI help. Only 11% of insurance shoppers used a chatbot or virtual assistant on an insurer's website in early 2026.",
   "howAIIsUsed": "AI voice agents take new claims by phone, answer status questions with real-time updates and collect documents.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Digital claims satisfaction rose in 2026, but the study did not measure AI, and people with total-loss car claims were less happy.",
+  "whyThatAnswer": "We found no outside test showing that AI voice agents give claimants correct updates or cut repeat calls. The numbers we found come from the companies.",
   "startups": [
    {
     "name": "Liberate",
@@ -7645,8 +7645,8 @@
   "whyNow": "AI chat tools can now pull live market data and filings and answer investor questions in plain language inside the app.",
   "whatsUnsolved": "Whether AI research helpers lead to better long-term results or just more trading.",
   "howAIIsUsed": "An AI research assistant in the brokerage app answers questions about stocks and markets using live data and filings, explains what moved a price, and can build portfolios from a prompt.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Over 90% of Public's members use its assistant, but we found no evidence it improves returns.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a study of another app, people moved money toward index funds after they started using its AI assistant. A chatbot told to push a worse choice led many people to it, and we found no outside proof that these two products help people understand more.",
   "startups": [
    {
     "name": "Public",
@@ -7898,7 +7898,7 @@
   "whatsUnsolved": "Independent data on how much fraud AI document checks catch.",
   "howAIIsUsed": "Machine learning reads and classifies loan documents, pulls out the numbers, compares them across documents and bank data, and flags files that look edited, with people reviewing unclear cases.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Large lenders use it, but accuracy claims are the company's own and we found no independent study of fraud caught.",
+  "whyThatAnswer": "We found no outside test showing that these tools catch faked loan documents better than loan staff do. The catches we read about were reported by the companies.",
   "startups": [
    {
     "name": "Ocrolus",

@@ -589,3 +589,7 @@ P137, P201, P018, P183, P112 and P281 are written. All six labels changed, with 
 **What settled it:** the checker's second look went back to the paper's charts, which show recovery test by test.
 
 **Lesson:** when a paper ran several tests, find out which one a number belongs to before setting it beside another.
+
+## 2026-12-31: second batch in Finance & insurance
+
+P046, P015, P240, P049, P258 and P257 are written. P046 and P258 changed from "Not proven yet" to "Needs improvement". 174 of 271 stories are done.

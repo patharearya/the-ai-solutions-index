@@ -26667,12 +26667,12 @@
   "whoHasIt": "Adults and teens. The US Surgeon General said in 2023 that about half of US adults report experiencing loneliness.",
   "rootCause": "People see friends less, move more often and spend more time online. Lonely people often find it hard to reach out.",
   "currentSolutions": "Therapy, community programs, social apps, and AI companion chatbots that hold ongoing, personal conversations.",
-  "whyTheyFallShort": "Programs reach few people. A 2025 MIT and OpenAI study found heavier chatbot use went with more loneliness and less time with other people.",
+  "whyTheyFallShort": "Programs reach few people. A 2025 MIT and OpenAI study found heavier ChatGPT use went with slightly more loneliness and less time with other people, but it couldn't show which caused which.",
   "whyNow": "AI chatbots became fluent and cheap, and millions now talk with AI characters daily.",
   "whatsUnsolved": "Whether any AI companion lowers loneliness over time without replacing time with people.",
   "howAIIsUsed": "Large language models play characters that remember past chats and hold personal conversations at any hour.",
   "isItWorking": "Not working yet",
-  "whyThatAnswer": "The best study so far, on ChatGPT, linked heavy use to more loneliness, and the FTC is probing companion bots' effects on kids. Character.ai itself filed for Chapter 11 in October 2026, and a judge approved its $24.7 million sale in December.",
+  "whyThatAnswer": "A chat can ease loneliness for a short while, but in the best trials lasting two weeks or more, people who used AI chatbots ended up no less lonely than people who kept a journal, played word games or carried on as usual. Character.ai filed for Chapter 11 in October 2026, and a judge approved its sale in December.",
   "startups": [
    {
     "name": "Character.ai (sold in bankruptcy, Dec 2026)",
@@ -26774,15 +26774,15 @@
   "topic": "AI for everyday life",
   "rankInTopic": 2,
   "problem": "Patients often see lab results online before a doctor explains them, and many don't understand them",
-  "whoHasIt": "Patients who use online portals. A JAMA Network Open study from NYU found 68.6% viewed their results before hearing from a provider.",
+  "whoHasIt": "Patients who use online portals. In a 2024 US survey, an NYU-led study found that 68.6% of people with online records and a recent test result had seen it before hearing from a health worker.",
   "rootCause": "Results now reach patients right away. Lab reports use medical terms and ranges that are hard to read, and doctors lack time to explain each one.",
   "currentSolutions": "Doctor messages, nurse calls, portals with normal ranges, web searches, and AI tools that explain lab results in plain language.",
   "whyTheyFallShort": "Doctors get flooded with messages. Web searches can scare or mislead. Some patients in studies reported poor understanding and worry.",
   "whyNow": "Patients now get results instantly, and AI models can explain medical terms in plain words.",
   "whatsUnsolved": "Whether AI explanations are accurate and safe, and whether they reduce worry and doctor workload.",
-  "howAIIsUsed": "AI reads a member's lab and scan results and explains them in plain language with suggested next steps. The core service is still the lab testing itself.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "We found no independent study of how accurate or helpful Function Health's AI explanations are.",
+  "howAIIsUsed": "AI chats answer members' questions about their own lab results and health records, and Superpower's AI also builds a plan from them. At Function, doctors write the result explanations. Similar AI inside patient websites explains results a doctor ordered.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests with right and wrong answers, AI explanations of scan reports sometimes helped people understand more, but the largest trial found almost no difference. Lab results have barely been tested, and we found no outside study of Function Health's or Superpower's AI.",
   "startups": [
    {
     "name": "Function Health",
@@ -27159,7 +27159,7 @@
   "whatsUnsolved": "Whether AI picks better matches. There is little outside proof, and apps can lose their customers when they work.",
   "howAIIsUsed": "AI matchmakers chat with users to learn what they want, then suggest a few people instead of endless swiping, and some plan the date.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These apps are new and small, and there's no outside study yet of whether they lead to better dates.",
+  "whyThatAnswer": "We found no outside test of whether AI matchmakers lead to better dates or less tiredness than ordinary apps. A 2017 speed-dating study could predict who was generally liked, but not which two people would click.",
   "startups": [
    {
     "name": "Ditto",
@@ -27497,7 +27497,7 @@
   "whatsUnsolved": "Independent proof that AI try-on and styling cut return rates, not just add engagement.",
   "howAIIsUsed": "AI image models build a realistic avatar from a shopper's photos to show how clothes would look, and AI stylists suggest outfits based on the shopper's body, closet and budget.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Both startups are early. We found no independent study showing AI try-on or AI styling lowers clothing return rates.",
+  "whyThatAnswer": "We found no outside test showing that AI pictures made from a shopper's own photos lead to fewer returns. Older fitting rooms built from typed-in measurements did cut the cost of returns in one store's experiments, but they work differently.",
   "startups": [
    {
     "name": "Doji",
@@ -27607,15 +27607,15 @@
   "topic": "Sports and fitness",
   "rankInTopic": 1,
   "problem": "Athletes often get hurt with no clear warning",
-  "whoHasIt": "Runners and team athletes. In a study of 5,205 runners, 35% got a running injury within 18 months.",
+  "whoHasIt": "Runners and team athletes. In a study of 5,205 runners, 35% got a running injury while they were followed, for up to 18 months.",
   "rootCause": "Doing too much at once can be enough. Running far more than your longest run of the past 30 days was linked to more injuries.",
   "currentSolutions": "Training plans, smartwatches, physical therapy, muscle scans, and AI that studies how an athlete moves on video.",
   "whyTheyFallShort": "Some common advice may be wrong. The researchers say the method many sports watches use can't predict running injuries.",
   "whyNow": "New tools are getting funded. GameRun raised $4 million in April 2026 for AI that looks for injury risk.",
-  "whatsUnsolved": "Help for everyday athletes. Most of the new tools are sold to pro and college teams, and few have outside proof that they cut injuries.",
+  "whatsUnsolved": "Help for everyday athletes. Many of the new tools are sold to teams, and few have outside proof that they cut injuries.",
   "howAIIsUsed": "AI turns MRI scans into 3D maps of every muscle to spot weak or uneven areas, and AI studies how athletes move on video.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Teams use these tools, but there's no outside proof yet that they predict or prevent injuries. A big runner study found common watch methods couldn't predict injuries.",
+  "whyThatAnswer": "The AI can measure muscles, but we found no outside test showing that its muscle maps or video readings lead to fewer injuries. In one small study of American football players, a plain strength measure scored as well as the AI at picking out who would get hurt.",
   "startups": [
    {
     "name": "GameRun",
@@ -27945,8 +27945,8 @@
   "whyNow": "Wearable glucose monitors are now sold without a prescription in the US, and AI can turn the data into simple daily feedback.",
   "whatsUnsolved": "Proof that glucose-guided coaching improves health for people without diabetes over the long run.",
   "howAIIsUsed": "A wearable glucose sensor tracks blood sugar, and the app uses software and AI to link spikes to meals, sleep and exercise and suggest changes.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The research shows responses differ, but we found no strong evidence that glucose tracking improves long-term health for people without diabetes.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In its inventors' own trial, food advice based on a person's data lowered blood sugar a little more than a Mediterranean diet. Two later trials with the same algorithm found no such advantage, and the tests of Levels and January AI are small or have no comparison group.",
   "startups": [
    {
     "name": "Levels",

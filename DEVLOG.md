@@ -477,3 +477,15 @@ P003, P217, P228, P232, P249 and P266 are written. P266 changed from "Not proven
 **What settled it:** the fact checker opened the paper's results table. Sales fell at both stores, and the counted store did about 11% better than the other store's trend predicted.
 
 **Lesson:** a gain measured against a forecast isn't a rise. Look for the plain before and after numbers before writing "rose".
+
+## 2026-12-31: first batch in Consumer & media
+
+P117, P119, P157, P182, P193 and P194 are written. P182 and P194 changed from "Not proven yet" to "Needs improvement". 104 of 271 stories are done.
+
+**What broke:** the P119 draft ended by saying a soccer team that followed an AI's advice would "still have had 17 injuries left" out of 22. That counted the 5 injuries the AI flagged as prevented.
+
+**First diagnosis:** none. The 5 and the 22 were both right, and the main session read the ending twice without objecting.
+
+**What settled it:** the fact checker compared the ending with the sentence before it, which said nobody was rested, so nobody can tell what resting would have changed.
+
+**Lesson:** a flagged case isn't a prevented one. Check that the last line doesn't assume what the story says is unknown.

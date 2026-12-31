@@ -513,3 +513,15 @@ P128, P145, P165, P169, P171 and P173 are written. P145, P169, P171 and P173 cha
 **What settled it:** the fact checker read how the paper defines each score. "Natural Integration" is about the topic, and a separate score, "Reference", counts the facts.
 
 **Lesson:** a right number with the wrong name is still a wrong fact. Read the definition of a score before saying what it measures.
+
+## 2026-12-31: third batch in AI models & infrastructure
+
+P167, P170, P174, P176, P255 and P259 are written. All but P167 changed from "Not proven yet" to "Needs improvement". 122 of 271 stories are done.
+
+**What broke:** the P255 draft said data scientists with IBM's automatic tool finished in 3.6 minutes, and those without it took 29. Both numbers describe the same group: its average was 29.0 minutes, and 3.6 was the standard deviation. The fair comparison is 4.3 minutes to set up and run the tool against 15 minutes to a first model by hand.
+
+**First diagnosis:** none. The writer's saved rating had the same mistake, and the fact checker marked the IBM numbers as right.
+
+**What settled it:** the fixer opened the paper's Table 2 to fix something else and read the column headings, which are mean and standard deviation. The second rater had the right figures all along, so the label didn't depend on the mistake.
+
+**Lesson:** two numbers side by side in a table aren't always two groups. Read the column headings. And compare the two raters' numbers for the same study, because here they disagreed and nobody looked.

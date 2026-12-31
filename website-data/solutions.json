@@ -16061,8 +16061,8 @@
   "whyNow": "AI agents now write and run code by themselves, and AI also makes attacks easier.",
   "whatsUnsolved": "Independent proof that AI security tools find more real holes, and AI models that write secure code by default.",
   "howAIIsUsed": "AI agents scan a company's code and systems to find security holes, decide which ones matter, and write fixes for developers to approve.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results come from the companies, and we found no independent test. Veracode found the security of AI-written code has not improved over time.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one study, general AI agents found far more known holes than older scanners did. But many warnings are false, AI-written fixes often fail, and results vary by test. We found no outside test of depthfirst or Endor Labs.",
   "startups": [
    {
     "name": "depthfirst",
@@ -16913,8 +16913,8 @@
   "whyNow": "Companies are rushing to connect AI to their own files, and vision-capable AI can now read page layouts, not just text.",
   "whatsUnsolved": "Independent tests of how accurately these tools read real business documents, and proof that better data prep saves AI projects.",
   "howAIIsUsed": "AI document tools read PDFs, slides and scans, recognize tables and layouts, and turn them into clean pieces other AI systems can search and use.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Gartner's numbers show the problem, but we found no independent test of how well these tools work on real company files.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside tests, keeping a file's layout and headings helped AI answer questions, but a fancier reader alone didn't always beat plain copying. Nobody measured whether cleaner files get stalled AI projects moving.",
   "startups": [
    {
     "name": "Unstructured",
@@ -18006,15 +18006,15 @@
   "topic": "Data for building AI",
   "rankInTopic": 3,
   "problem": "Many AI datasets contain wrong labels, so models learn mistakes and tests give misleading scores",
-  "whoHasIt": "Teams building vision and other AI models. An MIT study found test sets of 10 popular AI datasets had at least 3.3% wrong labels on average, including about 6% of ImageNet's.",
+  "whoHasIt": "Teams building vision and other AI models. An MIT study found test sets of 10 popular AI datasets had at least 3.3% wrong labels on average, including at least 6% of ImageNet's.",
   "rootCause": "Labels are made by many people working fast, and errors slip through. Few teams check every label, and wrong test labels hide which model is really best.",
   "currentSolutions": "Hiring more labelers, having two people label each item, spot checks, and AI tools that scan datasets to flag likely wrong labels, duplicates and gaps.",
   "whyTheyFallShort": "Double labeling doubles cost. Spot checks miss most errors. Big datasets are too large to review by hand.",
   "whyNow": "Datasets for robots, cars and medical imaging are growing fast, and AI can now search images and video by meaning to find problems.",
   "whatsUnsolved": "Proof that fixing flagged labels leads to better models in real products, and agreed ways to measure dataset quality.",
   "howAIIsUsed": "AI tools scan large image and video datasets, find likely mislabeled, duplicate or missing examples, and show them to people to fix before training.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The research shows label errors are common, but we found no independent study measuring how much these tools improve models in real use.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "These methods find wrong labels faster than checking at random, but they miss many, and fixing what they find doesn't always make a better model. We found no outside test of Voxel51 or Encord.",
   "startups": [
    {
     "name": "Voxel51",
@@ -18406,8 +18406,8 @@
   "whyNow": "Foundation models trained on billions of tables can now make predictions from raw data with little setup.",
   "whatsUnsolved": "Whether table foundation models beat well-tuned custom models in independent tests.",
   "howAIIsUsed": "AutoML software trains and compares many models automatically, and a large tabular foundation model trained on billions of tables predicts from raw company data with little manual prep.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Both report large customers, but we found no independent benchmark showing they reach production faster or predict better than custom models.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Automatic tools build models much faster, but in the one published study we found of the whole path from idea to use, it got only 30% shorter on average. We found no outside test of DataRobot or Fundamental's NEXUS.",
   "startups": [
    {
     "name": "Fundamental",
@@ -19220,8 +19220,8 @@
   "whyNow": "New compact model designs and phone and robot chips can now run capable AI models locally.",
   "whatsUnsolved": "Whether on-device models are good enough to replace cloud AI for most everyday tasks.",
   "howAIIsUsed": "Compact AI models built with a new, more efficient design run directly on phones, laptops, cars and robots, so data can stay on the device and work offline.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Strong funding and chip partnerships, but we found no independent tests showing Liquid AI's models match cloud AI in real products.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Phone-size models finished far fewer simulated home, car and phone tasks than the best cloud model. Larger local models came close in one test, but on a computer with far more memory than a phone. We found no test of daily life offline.",
   "startups": [
    {
     "name": "Liquid AI",

@@ -73,15 +73,15 @@ def check(path, test_links):
     for n in sorted(number_set(plain(body)) - data_numbers):
         look.append(f"number not in the data, check it against its source: {n}")
     if test_links:
-        with ThreadPoolExecutor(8) as pool:
+        with ThreadPoolExecutor(2) as pool:
             unique = list(dict.fromkeys(links))
             for l, why in zip(unique, pool.map(link_problem, unique)):
                 if why: look.append(f"link did not open for the script, click it by hand: {l} ({why})")
     return bad, look
 
 def link_problem(link):
-    """None if the page opens. Uses curl because Python on this computer rejects good certificates as expired."""
-    r = subprocess.run(["curl", "-sSL", "-m", "25", "-A", "Mozilla/5.0", "-o", "-", "-w", "%{stderr}%{http_code}", "--", link],
+    """None if the page opens. Curl gives its own name, because no script may pose as a browser. Uses curl because Python on this computer rejects good certificates as expired."""
+    r = subprocess.run(["curl", "-sSL", "-m", "25", "-o", "-", "-w", "%{stderr}%{http_code}", "--", link],
                        stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, errors="replace")
     code = r.stderr.strip()[-3:]
     if r.returncode: return r.stderr.strip()[:120]

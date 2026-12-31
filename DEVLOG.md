@@ -573,3 +573,7 @@ P021, P069, P076, P079, P247 and P269 are written. No labels changed. 150 of 271
 ## 2026-12-31: second batch in Robotics & physical AI
 
 P002, P004, P041, P225, P226 and P229 are written. No labels changed. 156 of 271 stories are done.
+
+## 2026-12-31: first batch of two in Finance & insurance
+
+P012, P014, P293, P047, P083 and P211 are written. P014 and P083 changed from "Not proven yet" to "Needs improvement", and P012 changed from "Needs improvement" to "Not proven yet". 162 of 271 stories are done.

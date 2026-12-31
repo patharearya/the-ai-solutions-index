@@ -5050,8 +5050,8 @@
   "whyNow": "The share typing invoices by hand rose from 66% to 77% in a year, while 58% of teams in another survey were using or testing AI.",
   "whatsUnsolved": "Slow approvals and problem invoices that still need a person to fix them.",
   "howAIIsUsed": "AI reads invoices, matches them to orders and sends them for approval, so people only handle the ones with problems.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "58% of AP teams were using or testing AI in 2026, but about 1 in 5 invoices still hit a problem that needed a person.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no outside test comparing these tools with staff on whole invoices. Tests of other systems show AI reads some details well and misses others, and none counted bills paid twice.",
   "startups": [
    {
     "name": "AppZen",
@@ -5077,7 +5077,7 @@
      "leadInvestor": "Innovius Capital",
      "otherInvestors": "Dell Technologies Capital, Sentinel Global, Venrock, NeoTribe Ventures, Engineering Capital, KPMG Ventures",
      "date": "Feb 24, 2025",
-     "source": "https://coverager.com/auditoria-ai-raises-38-million/",
+     "source": "https://www.auditoria.ai/news-and-press/auditoria-ai-raises-38m-in-series-b-funding-to-usher-agentic-ai-era-for-enterprise-finance-teams/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -5455,10 +5455,10 @@
   "currentSolutions": "Treasury software, spreadsheets, and newer tools that pull bank data together and use AI to forecast.",
   "whyTheyFallShort": "Forecasts are often off. 65% of treasurers surveyed by EY don't have highly accurate 12-month cash forecasts, and about 1 in 5 large companies still use spreadsheets and manual work.",
   "whyNow": "Nearly half of corporate treasury teams have used AI to improve cash forecasting or plan to.",
-  "whatsUnsolved": "Forecasting. It was the top challenge in a 2026 survey of US-focused treasury teams (49%). In the EY survey, AI helped only modestly: 42% of frequent users had highly accurate yearly forecasts, versus 35% overall.",
+  "whatsUnsolved": "Forecasting. It was the top challenge in a 2026 survey of treasury teams (49%). In the EY survey, AI users did a little better by their own account: 42% of frequent users had highly accurate yearly forecasts, versus 35% overall.",
   "howAIIsUsed": "AI pulls together data from many bank accounts and predicts how much cash the company will have in the coming weeks.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Cash forecasting is still the top challenge for treasury teams in 2026, and only 34% rated themselves good at using AI.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a study at one large German company, a machine learning model beat the company's own forecasts over six months, but not one month ahead. At 28 of 54 small Spanish companies, it did no better than a simple average. We found no outside test of these two products.",
   "startups": [
    {
     "name": "Trovata",
@@ -6305,9 +6305,9 @@
   "whyTheyFallShort": "Losses keep rising, and families often learn about a scam only after the money is gone.",
   "whyNow": "Reported losses over $100,000 grew more than five times from 2020 to 2024, and AI can now watch many accounts at once for unusual patterns.",
   "whatsUnsolved": "Whether AI alerts reach families and banks in time to stop the money from leaving.",
-  "howAIIsUsed": "AI scans an older customer's accounts for over 50 warning signs, such as unusual payments, scam patterns or signs of memory decline, and alerts the bank or a family member.",
+  "howAIIsUsed": "AI scans an older customer's accounts for more than 80 warning signs, such as unusual payments, scam patterns or signs of memory decline, and alerts the bank or a family member.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Carefull is used by some banks and credit unions, but there is no public data yet showing how much loss it prevents.",
+  "whyThatAnswer": "In one Irish study, a model found 66 of 74 suspicious cases with less than half the alerts. We found no outside test showing that older people keep more of their money, or of these two startups' tools at catching fraud.",
   "startups": [
    {
     "name": "Carefull",
@@ -6874,9 +6874,9 @@
   "whyTheyFallShort": "Owners often think they are safe. Of those without cyber insurance, 39% believed their systems were secure and 30% thought they were too small to be attacked.",
   "whyNow": "Online risk is growing, but small firms are not catching up. A 2026 Nationwide survey found that 42% buy cyber insurance, compared with 73% of mid-size firms.",
   "whatsUnsolved": "Knowing how big the gap really is. The numbers come from companies that sell insurance, and Hiscox says it cannot judge a business exactly without a full review.",
-  "howAIIsUsed": "AI brokers collect a business's details by phone or online, fill out forms and get quotes from many insurers in a day or two.",
+  "howAIIsUsed": "Harper's AI takes a business's details by phone, fills out forms and collects quotes from many insurers. Corgi is mainly an insurer that takes applications online. Licensed people check Harper's quotes.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These brokers are new and still small. There is no outside data yet on whether they close the coverage gap.",
+  "whyThatAnswer": "We found no outside test showing that AI brokers leave small businesses better covered than a human broker does. The speed numbers come from the companies.",
   "startups": [
    {
     "name": "Harper",
@@ -7158,8 +7158,8 @@
   "whyNow": "More owners are trying online lenders. The share that did rose from 17% in 2020 to 29% in 2025.",
   "whatsUnsolved": "Firms with weaker credit. Faster paperwork helps banks, but it does not make a risky loan safer.",
   "howAIIsUsed": "AI collects a business's documents, fills in the loan application and does much of the checking, so banks can handle small loans that used to cost too much to process.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Banks like Live Oak are using it for small loans, but speed numbers come from the company, and 58% of firms that applied in 2025 still didn't get all they asked for.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Studies of automated and AI lending are split: one found more loans to Black-owned firms, another found no rise in total small business lending. We found no outside test of these two tools.",
   "startups": [
    {
     "name": "Casca",

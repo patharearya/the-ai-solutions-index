@@ -593,3 +593,15 @@ P137, P201, P018, P183, P112 and P281 are written. All six labels changed, with 
 ## 2026-12-31: second batch in Finance & insurance
 
 P046, P015, P240, P049, P258 and P257 are written. P046 and P258 changed from "Not proven yet" to "Needs improvement". 174 of 271 stories are done.
+
+## 2026-12-31: second batch in Energy, climate & materials
+
+P180, P017, P202, P152, P143 and P114 are written. P180 and P202 changed from "Not proven yet" to "Needs improvement", and P017 changed from "Needs improvement" to "Not proven yet". 180 of 271 stories are done.
+
+**What broke:** the P180 draft said an AI matched experts' labels more than 91% of the time "when naming symptoms" in repair orders for backup power systems.
+
+**First diagnosis:** the draft read the paper's phrase "classifying symptomatic work orders" as putting a name to each symptom.
+
+**What settled it:** the checker read the paper's results and the caption of its chart. The test was a yes or no: did the order come from a real fault, or from something like routine maintenance or training?
+
+**Lesson:** before writing what an accuracy number measures, find the list of answers the AI could give.

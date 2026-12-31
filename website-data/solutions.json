@@ -12732,11 +12732,11 @@
   "rootCause": "Backup batteries, switches and generators wear out or fail when needed. Many sites still use fixed maintenance schedules and paper checklists.",
   "currentSolutions": "Fixed maintenance schedules, backup systems, manual inspections, and AI maintenance software that tracks equipment health and flags problems early.",
   "whyTheyFallShort": "Fixed schedules miss parts that wear faster. Backups themselves fail. Uptime says most operators believe better processes would have prevented their last outage.",
-  "whyNow": "Sensors on equipment are cheap now, and AI can spot unusual readings and write work orders automatically.",
+  "whyNow": "Data centers can now track their power equipment with sensors all the time, and AI can flag unusual readings and send its findings to the maintenance team's software.",
   "whatsUnsolved": "Independent proof that AI maintenance tools cut data center outages, not just general factory downtime.",
-  "howAIIsUsed": "AI watches equipment sensor data and maintenance history, flags parts likely to fail, and creates work orders so technicians fix them before an outage.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Downtime cuts are company claims across all industries. We found no independent study for data centers.",
+  "howAIIsUsed": "AI learns how each machine normally runs from sensor readings and maintenance records, flags unusual changes and suggests what to check. Technicians confirm the problem and do the repair.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In Tencent's own data center records, an AI model predicted which backup batteries would be replaced about 15 days ahead. We found no test that counted fewer outages, and no independent trial of Tractian on data center power equipment.",
   "startups": [
    {
     "name": "Tractian",
@@ -12769,9 +12769,9 @@
     "type": "Industry survey"
    },
    {
-    "supports": "57% said their most recent major outage cost over $100,000; one in five over $1 million",
-    "publisher": "Uptime Institute",
-    "link": "https://intelligence.uptimeinstitute.com/resource/annual-outage-analysis-2026",
+    "supports": "One in five recent major outages cost over $1 million",
+    "publisher": "The Register, on the Uptime Institute report",
+    "link": "https://www.theregister.com/on-prem/2026/05/13/datacenters-are-having-fewer-but-bigger-failures/5239951",
     "date": "May 2026",
     "type": "Industry survey"
    },
@@ -13037,10 +13037,10 @@
   "currentSolutions": "Lab trial and error, small changes to known recipes, physics simulations, and AI models that screen huge numbers of molecules and predict properties before lab tests.",
   "whyTheyFallShort": "Lab testing is slow and costly. Physics simulations are too slow to cover billions of options. Good public data on electrolytes is scarce.",
   "whyNow": "AI models trained on simulation data can now predict key properties fast, and demand for safer, better batteries is high.",
-  "whatsUnsolved": "Independent proof that AI-designed electrolytes perform better in real cells at production scale.",
-  "howAIIsUsed": "AI models trained on physics simulations screen billions of molecules, predict properties like stability and flash point, and suggest mixes to test in the lab.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Aionics has shipped test samples to customers, but we found no independent results from real battery cells.",
+  "whatsUnsolved": "Independent proof that AI-designed electrolytes last longer in full-size batteries. SES AI says its batteries already contain AI-found materials, but we found no outside check.",
+  "howAIIsUsed": "AI models learn from physics simulations or past lab tests, rate huge numbers of possible mixes, and suggest a short list for people to make and test.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "University teams used AI to find promising mixes in small lab batteries. They compared them with random picks or known mixes, not with expert chemists. We found no outside test of Aionics' or Chemix's product.",
   "startups": [
    {
     "name": "Aionics",
@@ -13052,7 +13052,7 @@
      "leadInvestor": "Trousdale Ventures, UP.Partners",
      "otherInvestors": "University of Michigan, Avila VC",
      "date": "Dec 5, 2024",
-     "source": "https://theaircurrent.com/feed/dispatches/aionics-aviation-expansion-evtol-battery-electrolytes/",
+     "source": "https://aionics.io/aionics-announces-new-funding-expansion-into-aviation/",
      "whatTheFigureIs": "Not disclosed"
     }
    },
@@ -13405,9 +13405,9 @@
   "whyTheyFallShort": "Projects finished in 2025 typically took more than five years from first request to operation. Even after signing a connection agreement, more than 40% withdraw.",
   "whyNow": "Demand for power is rising. The backlog is shrinking but still large: 2,061 GW at the end of 2025, down 10% in a year. Gas requests rose 86%.",
   "whatsUnsolved": "Most projects never get built. Of the capacity requested from 2000 to 2020, only 13% was running by the end of 2025. It is too early to judge the full effect of the new rules.",
-  "howAIIsUsed": "AI reads project applications, maps and legal papers and checks them for the grid operator, so engineers spend less time on early reviews.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "PJM's AI tool checked 811 applications in about six minutes each, but it only speeds up early steps. Projects still take years to connect.",
+  "howAIIsUsed": "AI reads project applications, maps and legal papers and checks them for the grid operator. Other AI tools help engineers set up the grid studies that come next.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "PJM's AI tool checked 811 applications in about six minutes each, not counting human checks. That shortens only the first step. We found no measured results for Piq Energy or GridUnity, and projects still wait years to be built.",
   "startups": [
    {
     "name": "Piq Energy",
@@ -13418,8 +13418,8 @@
      "round": "Seed",
      "leadInvestor": "Active Impact Investments",
      "otherInvestors": "Cisco Foundation, Mobilize AI x Energy Ventures, New Climate Ventures, Ascent Energy Ventures, Umami Capital, CLAI Ventures, 9Zero",
-     "date": "Jul 20, 2026",
-     "source": "https://datacenterdynamics.com/en/news/agentic-grid-planning-platform-piq-raises-5m-in-seed-funding",
+     "date": "Jul 8, 2026",
+     "source": "https://www.globenewswire.com/news-release/2026/07/08/3324265/0/en/piq-energy-raises-oversubscribed-5-million-seed-round-to-help-unlock-north-america-s-grid-bottleneck.html",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -13433,7 +13433,7 @@
      "leadInvestor": "US Department of Energy",
      "otherInvestors": "Not applicable",
      "date": "Oct 18, 2024",
-     "source": "https://kurrant.com/kurrantly-news/piq-energy-raises-5-million-seed-to-accelerate-grid-interconnection-studies/",
+     "source": "https://www.gridunity.com/resources/gridunitys-digital-project-awarded-49-5-million-in-federal-funding-to-accelerate-grid-interconnection",
      "whatTheFigureIs": "Government grant, not a normal round"
     }
    }
@@ -14582,12 +14582,12 @@
   "whoHasIt": "US carmakers, grid battery builders and battery makers. The IEA says China made 98% of LFP cathode material and almost all LFP cells in 2024.",
   "rootCause": "China built the supply chain, equipment and patents for iron-based (LFP) batteries over many years. New cathode materials normally take years of lab trial and error.",
   "currentSolutions": "Importing from China, licensing Chinese technology, building US plants with tax credits, and AI-guided labs that design and test new cathode recipes faster.",
-  "whyTheyFallShort": "Imports face export controls and tariffs. New US plants lack know-how. China added export controls on LFP cathode materials and equipment from 2023 to 2025.",
-  "whyNow": "Machine learning plus automated labs can now test thousands of material recipes a month, which may shorten the time to make new US cathode materials.",
+  "whyTheyFallShort": "Imports face tariffs. China announced export controls on some LFP cathode powder in October 2025, then paused them until January 10, 2027. New US plants lack know-how.",
+  "whyNow": "China announced export controls on some LFP battery powder in 2025, then paused them. US companies are using AI to learn faster how to make the powder at home.",
   "whatsUnsolved": "Proof that AI-designed cathodes reach mass production in the US at a competitive cost.",
-  "howAIIsUsed": "Machine learning models and automated labs simulate, make and test thousands of cathode recipes a month to find cheaper iron-based battery materials faster.",
+  "howAIIsUsed": "Machine learning studies past experiments and suggests which cathode recipe to try next. Mitra Chem says its AI also plans experiments, measures particles in microscope images and models the factory process.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The claim of 90% shorter development time comes from Mitra Chem and GM. We found no independent proof that its cathodes have reached mass production.",
+  "whyThatAnswer": "Mitra Chem says it makes LFP powder by the ton and that customers are testing it. We found no outside test showing that its AI got it there faster or cheaper, and no proof that its powder is in batteries on sale.",
   "startups": [
    {
     "name": "Mitra Chem",
@@ -14963,15 +14963,15 @@
   "topic": "Waste and circular economy",
   "rankInTopic": 3,
   "problem": "Sorting recycling by hand is dangerous, and plants struggle to keep workers",
-  "whoHasIt": "Recycling sorting plants and their workers. A 2015 study found recycling workers were more than twice as likely to be hurt at work as the average worker.",
+  "whoHasIt": "Recycling sorting plants and their workers. In 2024, sorting plant workers had 5.9 recorded injuries and illnesses per 100 full-time workers, against 2.3 across private industry.",
   "rootCause": "Workers pull items off fast belts by hand and face needles, broken glass, chemicals and heavy machines. The work is hard and low paid, so many plants rely on temp workers.",
   "currentSolutions": "Safety training, guards on machines, hiring more temp workers, optical sorting machines, and AI cameras with robot arms that pick items off the belt.",
   "whyTheyFallShort": "Training and rules help but don't remove the danger. Plants have had trouble finding workers. Older sorting machines struggle with mixed and dirty items.",
   "whyNow": "AI vision can now spot dozens of kinds of material on a belt in real time, and robot arms that pick them have become cheaper.",
   "whatsUnsolved": "Outside proof of how much AI robots cut injuries and raise recovery, and robots cheap enough for small plants.",
-  "howAIIsUsed": "AI cameras over the sorting belts spot each item and its material, and robot arms pick out recyclables and dangerous items so fewer people work the line.",
+  "howAIIsUsed": "AI cameras over the sorting belts spot each item and its material, and robot arms pick out chosen items so fewer people have to stand at the line.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Pick rates and recovery gains come from EverestLabs. We found no outside study of injuries or recovery after AI robots arrived.",
+  "whyThatAnswer": "Robots pick items in working plants, but the reported gains come mostly from the companies selling them. We found no study that measured injuries or how long workers stay, before and after robots arrived.",
   "startups": [
    {
     "name": "Everestlabs.AI",
@@ -15566,12 +15566,12 @@
   "whoHasIt": "Fire crews and nearby towns. Aircraft have usually been able to fight fires for only about 8 of every 24 hours.",
   "rootCause": "Pilots fly low and need to see. Darkness, thick smoke, strong wind and stray hobby drones can all keep them on the ground.",
   "currentSolutions": "Night vision gear for pilots, crews on the ground, small drones that start planned burns or find hot spots, and aircraft that fly themselves.",
-  "whyTheyFallShort": "Few aircraft are ready. Less than 10% have night vision gear, and it doesn't work well in heavy smoke or bright flames.",
-  "whyNow": "Testing may pick up. A provision in the pending defense bill (NDAA) would set up a pilot program to try firefighting drone aircraft at military bases.",
-  "whatsUnsolved": "Proof in real fires. Most flights by self-flying aircraft have been tests, and strong wind can still ground drones.",
+  "whyTheyFallShort": "Few aircraft are ready. A former Interior Department aviation director wrote in 2025 that less than 10% have night vision gear, and that it works less well in heavy smoke or bright flames.",
+  "whyNow": "Drones and helicopters that fly themselves are now being tested on fires. Congress weighed a three-year trial at military bases, but the defense bill holding it stalled in December 2026.",
+  "whatsUnsolved": "Proof in real fires at night. Most flights by self-flying firefighting aircraft have been tests or controlled burns.",
   "howAIIsUsed": "Aircraft and drones that fly themselves, using AI, could fight fires at night when pilots can't. Night vision gear for pilots is the other fix.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These are still tests. A military base pilot program for self-flying firefighting aircraft is in the pending defense bill, not yet law.",
+  "whyThatAnswer": "Rain and Seneca have shown their aircraft on set fires and controlled burns. We found no published case of either one putting out a real wildfire at night.",
   "startups": [
    {
     "name": "Rain Industries",

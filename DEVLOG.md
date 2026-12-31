@@ -465,3 +465,15 @@ P034, P043, P089, P093, P185 and P188 are written. P089, P185 and P188 changed f
 **What settled it:** the fact checker added up the eight times in the table: 105 minutes by hand and 68 with AI. Leaving out the one alert where AI was slower gives about 41%.
 
 **Lesson:** a paper can round its own result in its favor. Redo every percentage from the table, even when the text states one.
+
+## 2026-12-31: first batch in Robotics & physical AI
+
+P003, P217, P228, P232, P249 and P266 are written. P266 changed from "Not proven yet" to "Needs improvement". 98 of 271 stories are done.
+
+**What broke:** the P266 draft said a store's sales rose about 11% after its stock was counted by hand. Sales had fallen.
+
+**First diagnosis:** none. The writer took the 11% from the paper, and the main session read past it.
+
+**What settled it:** the fact checker opened the paper's results table. Sales fell at both stores, and the counted store did about 11% better than the other store's trend predicted.
+
+**Lesson:** a gain measured against a forecast isn't a rise. Look for the plain before and after numbers before writing "rose".

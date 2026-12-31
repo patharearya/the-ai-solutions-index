@@ -25138,7 +25138,7 @@
   "whatsUnsolved": "Independent data on how much AI charge scheduling saves across many fleets.",
   "howAIIsUsed": "AI predicts when each vehicle must leave and how much energy it needs, then schedules charging to avoid peaks and use cheaper power, and flags faulty chargers.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Savings figures come from the company; we found no independent study.",
+  "whyThatAnswer": "Limits and timers cut peaks at real depots, but we found no fair outside test showing that AI predictions lower the bill further. At a Salzburg bus depot, the energy forecast was never allowed to control charging.",
   "startups": [
    {
     "name": "Ampcontrol",
@@ -25372,12 +25372,12 @@
   "whoHasIt": "Patients in areas losing pharmacies, especially independent ones, and health systems sending prescriptions home. Of 88,930 retail pharmacies operating in 2010 to 2020, 29.4% (about 26,000) had closed by 2021.",
   "rootCause": "Chain pharmacy consolidation and pressure from pharmacy benefit managers closed stores, and delivery by car is slow and costly over long distances.",
   "currentSolutions": "Mail order, courier and car delivery, telehealth, and fleets of autonomous delivery drones run by health systems such as Cleveland Clinic.",
-  "whyTheyFallShort": "Mail order takes days, couriers are costly, and closures hit Black, Latino and rural communities hardest.",
+  "whyTheyFallShort": "Mail order takes days, couriers are costly, and closures hit independent pharmacies and Black and Latino communities hardest.",
   "whyNow": "FAA approvals for beyond-sight drone flights are growing, and US health systems have started prescription drone delivery programs.",
   "whatsUnsolved": "Whether drone delivery improves medicine access and health results in the US, not just speed.",
-  "howAIIsUsed": "Autonomous drones fly and land on their own, using onboard sensors and AI to detect and avoid aircraft and obstacles, while software routes a large fleet across many orders.",
+  "howAIIsUsed": "Autonomous drones fly set routes and stay clear of other aircraft, mostly with ordinary software. AI helps check whether a yard is a good place to drop a package, and a person looks at a picture when the drone can't tell.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Cleveland Clinic began the first long-term US health-system prescription drone program in 2026, but we found no study of US prescription delivery results.",
+  "whyThatAnswer": "We found no study that timed real prescriptions flown to US homes against driving, a courier or the mail. Tests in Japan, India and Africa were small, used other drones, or measured supplies for hospitals and clinics.",
   "startups": [
    {
     "name": "Zipline",
@@ -25737,15 +25737,15 @@
   "topic": "Robots for hard manual jobs",
   "rankInTopic": 3,
   "problem": "Skilled welders are retiring and hard to replace",
-  "whoHasIt": "Manufacturers and shipyards. In a 2025 GAO report, all seven shipbuilders studied had trouble with recruiting, keeping or training workers.",
+  "whoHasIt": "Manufacturers and shipyards. In a 2025 GAO report, all seven shipbuilders studied had workforce problems, such as finding workers, keeping them or having enough skill.",
   "rootCause": "Skilled workers such as welders are retiring and fewer people are learning the trade, according to GAO. The US needs about 40,300 welders a year, mostly to replace those who leave.",
   "currentSolutions": "Higher pay, training programs and welding robots.",
   "whyTheyFallShort": "Shipyard trades take three to five years to master. Robots that follow a fixed plan can be thrown off when heat bends the metal.",
   "whyNow": "US shipbuilding needs an estimated 174,000 new workers over ten years to meet Navy goals. Newer AI welding robots can adjust as the metal changes shape.",
   "whatsUnsolved": "Experience. Most shipbuilders must hire thousands of workers, mostly inexperienced. At one, 57% of trade workers had under five years of experience.",
-  "howAIIsUsed": "Welding robots use cameras, lasers and AI to see each part, find the seam and plan the weld, so no one has to program them first.",
+  "howAIIsUsed": "Welding robots use cameras, lasers and AI to see each part, find the seam and plan the weld, so an engineer marks the seams on a drawing instead of programming each movement.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The robots are used in real factories, but the speed and quality numbers come from the company, not an outside study.",
+  "whyThatAnswer": "The robots are used in real factories, but the speed and quality numbers come from the companies. We found no outside test comparing their welds with a skilled welder's on the same job.",
   "startups": [
    {
     "name": "Path Robotics",
@@ -26096,7 +26096,7 @@
   "whatsUnsolved": "Independent data on cost and speed gains from robots across many sites and weather conditions.",
   "howAIIsUsed": "Robots use AI vision and sensors to find mounting rails and place each panel within millimeters, while workers check and fasten them. Software also plans and tracks the build.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Both companies report faster installs on real projects, but the figures come from the companies. We found no independent study.",
+  "whyThatAnswer": "The startups' speed figures are their own, and we found no outside test of their machines. In a mining company's trial of a similar robot in Australia, it cut lifting by hand but was slower than the usual hand crew speed.",
   "startups": [
    {
     "name": "Terabase",
@@ -26333,15 +26333,15 @@
   "topic": "Robots in factories and stores",
   "rankInTopic": 1,
   "problem": "Forklift accidents kill and seriously injure workers every year, and warehouses struggle to staff forklift drivers",
-  "whoHasIt": "Warehouse and factory workers. Forklifts were involved in 84 US worker deaths in 2024 and about 25,110 serious injury cases over 2023-2024, per the National Safety Council.",
+  "whoHasIt": "Warehouse and factory workers. Forklifts were involved in 84 US worker deaths in 2024 and about 25,110 injury cases that meant days off, lighter duty or a different job over 2023-2024, per the National Safety Council.",
   "rootCause": "Forklifts are heavy, drivers work near people on foot, and tip-overs and collisions happen when drivers are tired, rushed or poorly trained.",
   "currentSolutions": "Operator training and licensing, speed limits, warning lights and cameras, and autonomous forklifts that drive themselves with AI.",
   "whyTheyFallShort": "Accident numbers have stayed high for decades, and forklift operator jobs are hard to fill.",
   "whyNow": "AI vision and lidar now let forklifts navigate busy aisles, and remote operators can step in when the AI is unsure.",
   "whatsUnsolved": "Whether autonomous forklifts cut injuries in independent safety data, and whether they work in messy, mixed-traffic sites.",
-  "howAIIsUsed": "AI uses cameras and lidar to drive forklifts, lift pallets to high racks and avoid people; when unsure, it asks a remote human operator for help.",
+  "howAIIsUsed": "AI uses cameras and lidar to drive forklifts, lift pallets (some to high racks) and avoid people; when unsure, it asks a remote human operator for help.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Fleets are in early use, and we found no independent study showing fewer injuries or lower costs.",
+  "whyThatAnswer": "We found no outside study showing fewer injuries with AI forklifts than with human drivers. In the closest speed test, by the makers of a prototype for construction sites, an expert driver was faster.",
   "startups": [
    {
     "name": "Third Wave Automation",
@@ -26548,8 +26548,8 @@
   "whyNow": "Computer vision can now recognize thousands of products and prices from shelf images.",
   "whatsUnsolved": "Independent proof that shelf-scanning robots raise sales after their cost.",
   "howAIIsUsed": "An autonomous robot drives the aisles several times a day, and computer vision identifies each product to flag empty, misplaced or mispriced items for staff.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Used in many stores, but accuracy and sales gains are company figures; we found no independent study.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a test by its own makers, a shelf robot in one Italian supermarket found missing items eight times faster than a person. We found no outside test of the robots and cameras on sale, or of whether shelves stayed fuller.",
   "startups": [
    {
     "name": "Simbe Robotics",

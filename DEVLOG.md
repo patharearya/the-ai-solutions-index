@@ -569,3 +569,7 @@ P021, P069, P076, P079, P247 and P269 are written. No labels changed. 150 of 271
 **What settled it:** the fixer went to the paper's methods to check that word and found "directly delivered to the duodenum". The editor confirmed it in the paper.
 
 **Lesson:** a paper's summary says "oral" for more than one thing. For any test of a drug, read how the dose was given before comparing numbers.
+
+## 2026-12-31: second batch in Robotics & physical AI
+
+P002, P004, P041, P225, P226 and P229 are written. No labels changed. 156 of 271 stories are done.

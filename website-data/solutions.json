@@ -24674,9 +24674,9 @@
   "whyTheyFallShort": "High setup cost keeps small factories from automating, and robots stay stuck on a few repetitive tasks.",
   "whyNow": "Large AI models trained on robot and video data now let robots follow instructions for new tasks, and investors are pouring billions in.",
   "whatsUnsolved": "Whether general robot models work reliably for long periods in real factories, not just in demos.",
-  "howAIIsUsed": "Robot foundation models learn from large amounts of robot, video and text data so one AI brain can control different robots and handle new tasks from plain instructions.",
+  "howAIIsUsed": "Robot foundation models learn from large amounts of robot, video and text data. They are then taught a new task with recorded examples, a video or plain instructions, instead of code for each motion.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Physical Intelligence says its newest model can work on a task for about seven minutes alone; results are company demos without independent factory tests.",
+  "whyThatAnswer": "The companies report success in their own tests. In one outside factory test, Siemens adapted an older Physical Intelligence model and the results fell short of its engineers' expectations. We found no test that timed or priced the setup against programming.",
   "startups": [
    {
     "name": "Physical Intelligence",
@@ -24861,7 +24861,7 @@
   "whatsUnsolved": "Whether humanoids can match human speed and safety at a cost that makes sense, at scale.",
   "howAIIsUsed": "AI controls a human-shaped robot's walking and hands, letting it pick up and move totes and parts using vision and learned skills.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Deployments are pilots or small fleets; we found no independent data on injuries avoided, speed or cost.",
+  "whyThatAnswer": "Robots have worked in real factories, but the numbers come from the companies and their customers. In June 2026 a BMW executive said they were still slower than people. We found no independent data on injuries avoided, speed or cost.",
   "startups": [
    {
     "name": "Figure",
@@ -25653,14 +25653,14 @@
   "rankInTopic": 2,
   "problem": "Robots struggle to pick up items of different shapes",
   "whoHasIt": "Warehouses and stores that handle many different products, and the workers who still do the picking by hand.",
-  "rootCause": "Items vary widely, are packed closely together and are often partly hidden. In a Toyota Research Institute test in real grocery stores, the robot succeeded in 61% of 335 tries.",
+  "rootCause": "Items vary widely, are packed closely together and are often partly hidden. In a Toyota Research Institute test in a real grocery store, the robot succeeded in 61% of 335 tries.",
   "currentSolutions": "Robot arms with suction or soft grippers, cameras and AI that plans each grasp. Hard items are sent to people.",
   "whyTheyFallShort": "Amazon's test system, Vulcan Pick, could take on up to 80% of customer requests. It picked successfully in 91% of the tries it made.",
   "whyNow": "Robots are now being tested on real orders. Amazon's system processed more than 12,000 over six months, ending in March 2025.",
   "whatsUnsolved": "Heavy, bulky or awkward items caused 36% of the failures in Toyota's test. In Amazon's, 65% of failures were missed picks, often from weak suction.",
   "howAIIsUsed": "Robot arms use cameras and AI to plan how to grab each item. Items the robot can't handle are sent to people.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Amazon's Vulcan Pick succeeded on 91% of its tries, but a 2026 grocery store test of robot picking found 61% success.",
+  "whyThatAnswer": "Amazon's Vulcan Pick succeeded on 91% of its tries, but 19% of requests went to people instead. In a test in one grocery store, another robot succeeded 61% of the time. We found no test against working warehouse pickers.",
   "startups": [
    {
     "name": "Nimble",
@@ -25693,14 +25693,14 @@
   ],
   "keyFindings": [
    {
-    "finding": "Amazon's picking robot got 91% of its tries right, but in real grocery stores another lab's robot managed only 61%",
+    "finding": "Amazon's picking robot got 91% of its tries right, but in one real grocery store another lab's robot managed only 61%",
     "publisher": "Toyota Research Institute",
     "link": "https://arxiv.org/html/2504.12512v2"
    }
   ],
   "sources": [
    {
-    "supports": "61% success in grocery stores and causes of failure (preprint)",
+    "supports": "61% success in one grocery store and causes of failure (listed by its authors under the ICRA 2026 robotics conference)",
     "publisher": "Toyota Research Institute",
     "link": "https://arxiv.org/html/2504.12512v2",
     "date": "May 28, 2026",
@@ -25870,9 +25870,9 @@
   "whyTheyFallShort": "Most contractors (73%) have never tried self-driving equipment. 56% said paying enough to compete is a challenge.",
   "whyNow": "85% of contractors surveyed planned to add staff in 2026.",
   "whatsUnsolved": "Getting contractors to trust and use the equipment. Of those who have never tried it, 45% said they are not likely to.",
-  "howAIIsUsed": "Cleaning drones and self-driving pressure washing robots use AI trained on past cleaning jobs, so fewer workers can clean more buildings.",
+  "howAIIsUsed": "Self-driving sweepers use cameras, laser sensors and AI to map a site and clean it. Cleaning drones are flown by a pilot, with software that helps. The aim is to let fewer workers clean more.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Only 23% of cleaning contractors in a 2026 survey used self-driving equipment, and there is no outside study of results yet.",
+  "whyThatAnswer": "We found no outside study of Lucid Bots' or Viabot's machines that measured worker hours. The closest test, of a different self-driving sweeper in Norway in 2020, didn't measure labor. In a 2026 survey, 73% of contractors had never tried self-driving equipment.",
   "startups": [
    {
     "name": "Lucid Bots",
@@ -25971,7 +25971,7 @@
   "whatsUnsolved": "Acting in time. The rotted Texas pole had been inspected and marked for replacement weeks before the fire. A federal lab also says detailed data on a large system can cost too much and take too long to collect.",
   "howAIIsUsed": "Drones take pictures of power lines and AI scans the images for damaged parts, so crews know where to go first.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Utilities use it, but EPRI says plane patrols still cost less per mile, and FAA rules limit drones that fly out of the pilot's sight.",
+  "whyThatAnswer": "Results on finding damage in pictures are mixed. A San Diego utility's own models caught 78% of the damaged poles they were built to spot, but in a 2019 outside test the best AI found far fewer faults than a person. We found no outside test of BrightAI or Skydio.",
   "startups": [
    {
     "name": "BrightAI",
@@ -26460,12 +26460,12 @@
   "whoHasIt": "Makers of packaged and prepared meals. A PMMI study found 95% of consumer packaged goods companies struggle to hire skilled operators and technicians.",
   "rootCause": "Meal lines change recipes often and handle soft, sticky foods, so fixed machines don't fit and plants rely on many hand workers.",
   "currentSolutions": "Manual lines, temp staffing, single-purpose depositing machines, and AI robot arms that learn to scoop and place many ingredients.",
-  "whyTheyFallShort": "Food plants report cutting output when they can't find workers, and labor costs keep rising.",
+  "whyTheyFallShort": "One food executive said the only answer to missing labor is to make less, and labor costs keep rising.",
   "whyNow": "AI trained on real production data now lets robot arms handle varied foods and switch recipes quickly.",
   "whatsUnsolved": "Whether AI food robots match human speed and accuracy across many recipes at a cost plants accept.",
-  "howAIIsUsed": "AI vision and learned control let robot arms pick, scoop and place varied ingredients into meal trays, improving as they gather more production data.",
+  "howAIIsUsed": "Cameras and software let robot arms scoop and place ingredients into meal trays. A calculation sets how deep to scoop, and a scale corrects the next one. Learning from human demonstrations helps with new movements.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The company reports tens of millions of servings made, but we found no independent study of cost, speed or labor impact.",
+  "whyThatAnswer": "The speed and staffing results come from Chef's own case studies, without a full method. We found no outside test of its robots against people filling the same trays.",
   "startups": [
    {
     "name": "Chef",
@@ -26512,11 +26512,11 @@
     "type": "News"
    },
    {
-    "supports": "Chef's robots have handled more than 120 million servings; Amy's Kitchen saw a 17% labor productivity gain",
-    "publisher": "PYMNTS",
-    "link": "https://www.pymnts.com/?p=4328115",
-    "date": null,
-    "type": "News"
+    "supports": "Chef's robots have assembled more than 150 million servings (the company's own count)",
+    "publisher": "Chef Robotics",
+    "link": "https://www.chefrobotics.ai/post/using-google-deepminds-gemini-robotics-models-for-dexterous-food-manipulation",
+    "date": "Dec 21, 2026",
+    "type": "Company announcement"
    },
    {
     "supports": "Chef pivoted away from fast casual restaurants to packaged meal assembly",

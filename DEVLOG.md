@@ -501,3 +501,15 @@ P125, P126, P127, P129, P130 and P203 are written. P125 changed from "Not proven
 **What settled it:** the fact checker read the thesis's definition. Its "positive" cases are the good answers, and its charts are labelled "Hallucinated (n=207)" and "Faithful (n=197)".
 
 **Lesson:** two people reading the same table aren't two checks if one of them was told the answer first. Send a second reader the source and the question, not the number.
+
+## 2026-12-31: second batch in AI models & infrastructure
+
+P128, P145, P165, P169, P171 and P173 are written. P145, P169, P171 and P173 changed from "Not proven yet" to "Needs improvement". 116 of 271 stories are done.
+
+**What broke:** the P169 draft said a chatbot "worked the fact into an ordinary reply" 22.2% of the time, and that Mem0 raised this to 58.3%. That score only counts replies that showed the bot remembered the topic. The facts themselves got into 7.9% of replies with the whole history and 7.3% with Mem0, so Mem0 didn't help there at all.
+
+**First diagnosis:** none. The numbers were copied correctly, and the main session read past the description.
+
+**What settled it:** the fact checker read how the paper defines each score. "Natural Integration" is about the topic, and a separate score, "Reference", counts the facts.
+
+**Lesson:** a right number with the wrong name is still a wrong fact. Read the definition of a score before saying what it measures.

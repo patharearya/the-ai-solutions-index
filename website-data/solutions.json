@@ -15927,8 +15927,8 @@
   "whyNow": "Agents are now used for multi-day work, and memory layers can use AI itself to decide what to keep, update or forget.",
   "whatsUnsolved": "Independent tests showing memory layers make agents more accurate over weeks, and clear rules for user privacy and deleting memories.",
   "howAIIsUsed": "AI reads each conversation, pulls out the facts and preferences worth keeping, resolves conflicts with older memories, and feeds back only what is relevant next time.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The research shows the problem is real, but performance claims for memory layers come mostly from the companies. We found no independent long-term test.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "With simulated users, adding Mem0 cut reminders about preferences from 2.98 to 2.19 on average. But outside tests are split on whether memory tools beat simply resending the whole history, and we found none showing real users of Mem0 or Letta repeating themselves less.",
   "startups": [
    {
     "name": "Mem0",
@@ -16359,8 +16359,8 @@
   "whyNow": "Small models have improved a lot, and phones and laptops now have chips built to run AI locally.",
   "whatsUnsolved": "Independent proof of how much energy small models save in real use, and whether savings are cancelled out by more AI use overall.",
   "howAIIsUsed": "Companies use smaller, more efficient AI models that run on less hardware or directly on devices, cutting the computing and electricity each AI task needs.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Efficient models exist, but we found no independent study measuring real energy savings, and total AI energy use keeps rising.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one 2026 lab test, sending easy math prompts to a small model cut typical energy per prompt by 72%, but correct answers fell from 92% to 76%. We found no study that measured a real service before and after, and no outside energy test of Liquid AI or EnCharge AI.",
   "startups": [
    {
     "name": "Liquid AI",
@@ -16761,11 +16761,11 @@
   "rootCause": "An AI model only knows what was in its training data, which stops at a cutoff date. Without a way to look things up, it may guess and sound sure when it is wrong.",
   "currentSolutions": "Retraining models, letting AI search the web, linking AI to trusted company documents, and search engines built for AI to read pages quickly.",
   "whyTheyFallShort": "Normal web search is built for people, not for AI. When chatbots search the open web, they can pick up false claims from low-quality sites.",
-  "whyNow": "AI agents now run many searches for each task, so they need fast, clean web results. A Stanford study found AI did much better with curated evidence.",
+  "whyNow": "AI agents now run many searches for each task, so they need fast, clean web results. Many chatbots can now search the web, but they still repeat false claims.",
   "whatsUnsolved": "Search results for AI that pick trusted sources and skip junk, and making sure AI answers match what the cited sources say.",
   "howAIIsUsed": "AI search engines read the web and return clean page text so other AI models can look up current facts and cite sources, instead of answering from memory.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Stanford found AI did better with curated evidence. But after chatbots added web search, a NewsGuard audit found false claims rose from 18% to 35% of news answers.",
+  "whyThatAnswer": "In a 2026 test of six chatbots on fresh news questions, turning web search off cost 31 to 46 points of accuracy on US and Canada questions. On questions real users had typed, search clearly helped only one of three AI models, and wrong answers remain common.",
   "startups": [
    {
     "name": "Exa",
@@ -16798,7 +16798,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "As chatbots added live web search, their rate of repeating false news claims rose from 18% in 2024 to 35% in 2025",
+    "finding": "When NewsGuard tested leading chatbots with false news claims, they repeated them 18% of the time in 2024 and 35% in 2025, after adding live web search",
     "publisher": "NewsGuard (audit)",
     "link": "https://www.newsguardtech.com/?p=31313"
    }
@@ -17317,7 +17317,7 @@
   "whatsUnsolved": "Proof that tracing and testing tools raise agent success rates in real work, and shared standards for judging agent quality.",
   "howAIIsUsed": "Tools record every step an AI agent takes, use AI graders to score its answers and actions, and flag failures so developers can fix and re-test the agent.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Testing tools help find failures, but independent benchmarks show agents still fail most multi-step office tasks, so the underlying problem remains.",
+  "whyThatAnswer": "In a 2026 test of six leading AI models as judges, none found the first wrong step in even a third of failed coding and computer runs. On Meta's own agents, an AI and a person together judged results better than either alone. We found no outside test of LangSmith or Braintrust.",
   "startups": [
    {
     "name": "LangChain",
@@ -17901,14 +17901,14 @@
   "rankInTopic": 2,
   "problem": "AI makers are running low on new human-written text to train on",
   "whoHasIt": "Companies that build or customize AI models. A peer-reviewed study estimates models will have used up the stock of public human text between 2026 and 2032.",
-  "rootCause": "Training data has grown about 2.5 times a year, but new human writing grows much more slowly. Using the same text again helps less each time.",
+  "rootCause": "Training data has grown about 2.4 times a year, but new human writing grows much more slowly. Using the same text again helps less each time.",
   "currentSolutions": "Licensing private data like books and news, reusing text, making synthetic data with AI, and using AI to pick the most useful data so less is needed.",
   "whyTheyFallShort": "Licensing is costly and limited. AI-made data is not well understood and has only reliably helped in narrow areas. Picking data by hand doesn't scale.",
   "whyNow": "AI tools can now score, filter and generate training data at huge scale, so smaller and cheaper models can be trained on better data.",
   "whatsUnsolved": "Independent tests showing AI-curated data matches more data, and legal clarity on what text can be used for training.",
   "howAIIsUsed": "AI models score and filter huge piles of training data, drop repeats and low-quality text, and generate new data, so models learn more from less.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "DatologyAI's claims of 10 to 150 times less training compute are its own. TechRepublic says these are not independent tests.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests on small models, some AI filters and AI rewriting helped models learn more from the same text, though not always at a lower total cost. DatologyAI's test on a mid-sized model is its own, and we found no fair test on the biggest models.",
   "startups": [
    {
     "name": "DatologyAI",
@@ -18967,9 +18967,9 @@
   "whyTheyFallShort": "Bans push staff to use AI in secret. Contracts still mean trusting an outside firm. Running models yourself takes skills and hardware many firms lack.",
   "whyNow": "Open models are now close to top private models in quality, and cloud services make it easier to run and tune them privately.",
   "whatsUnsolved": "Evidence that private open-model setups really cut data leaks, and how their quality and cost compare to big provider tools.",
-  "howAIIsUsed": "Companies run and fine-tune open AI models in private cloud setups they control, so sensitive data stays out of outside AI providers' hands.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Private setups are growing, but we found no independent study showing they reduce leaks or match the quality of big providers' tools in practice.",
+  "howAIIsUsed": "Companies run and fine-tune open AI models on computers they control or rent from a provider, which gives them more say over who can see their data.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In hospital tests, the best open models run privately came close to people or big closed models on narrow tasks, while others did much worse. We found no study showing that private setups leak less or get companies to lift their bans.",
   "startups": [
    {
     "name": "Together AI",

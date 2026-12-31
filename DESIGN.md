@@ -1,5 +1,5 @@
 ---
-name: The Problem Index
+name: The AI Solutions Index
 description: Real problems, and who's fixing them.
 colors:
   forest: "#1f5a4c"
@@ -101,7 +101,7 @@ components:
     padding: "0.9rem 1.25rem"
 ---
 
-# Design System: The Problem Index
+# Design System: The AI Solutions Index
 
 The site's look, written down so new pages match the old ones. The values above come from the code. If you change one there, change it here too.
 

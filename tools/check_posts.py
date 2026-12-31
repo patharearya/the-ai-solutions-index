@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PROBLEMS = {p["id"]: p for p in json.loads((ROOT / "website-data/problems.json").read_text(encoding="utf-8"))}
+PROBLEMS = {p["id"]: p for p in json.loads((ROOT / "website-data/solutions.json").read_text(encoding="utf-8"))}
 # TITLES holds the titles the site shows. The handoff copy of this tool has no titles file.
 TITLES = ROOT / "website-data/titles.json"
 TITLES = json.loads(TITLES.read_text(encoding="utf-8")) if TITLES.exists() else {}
@@ -36,7 +36,7 @@ def check(path, test_links):
     text = path.read_text(encoding="utf-8")
     meta, body = split(text)
     p = PROBLEMS.get(meta.get("id", ""))
-    if not p: return [f"id '{meta.get('id')}' is not in problems.json"], []
+    if not p: return [f"id '{meta.get('id')}' is not in solutions.json"], []
     for k in ("title", "quickProblem", "isItWorking", "lastChecked"):
         if not meta.get(k): bad.append(f"missing '{k}' at the top")
     if meta.get("isItWorking") and meta["isItWorking"] != p["isItWorking"]:

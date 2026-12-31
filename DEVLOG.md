@@ -2,7 +2,9 @@
 
 One entry per significant defect: what broke, what we first thought had broken, and the measurement that settled it. Newest at the bottom.
 
-Three earlier entries (funding notes in the startup descriptions, the Tractian founder fact, cut-off phone screenshots) are in `../problem-site-handoff/DEVLOG.md`.
+Three earlier entries (funding notes in the startup descriptions, the Tractian founder fact, cut-off phone screenshots) are in `../ai-solutions-handoff/DEVLOG.md`.
+
+**December 30, 2026:** folders and files were renamed to match The AI Solutions Index. `the-problem-index` is now `the-ai-solutions-index`, `problem-site-handoff` is now `ai-solutions-handoff`, and `problems.json` is now `solutions.json`. Older entries keep the old file name.
 
 The entries dated 2026-12-28 were written on 2026-12-29 from the saved session transcripts.
 
@@ -220,7 +222,7 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 **What settled it:** Most of the numbers matched their sources. What was missing was the condition around them. P227 said a camera-only robot lit a match "20% at best", but another version in the same paper reached 40%. P205 compared whole sentences with single words. P212 said AI overstated effects without saying people did too.
 
-**Fix:** Each kind of mistake became a rule in `../problem-site-handoff/docs/writer-lessons.md`, which every writer now reads. The checker stays in every batch.
+**Fix:** Each kind of mistake became a rule in `../ai-solutions-handoff/docs/writer-lessons.md`, which every writer now reads. The checker stays in every batch.
 
 **Watch for:** "At best", "only" and "never" need a search of the whole paper.
 
@@ -238,35 +240,35 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 59 are written, so 212 are left, counting the skipped P196. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 59 are written, so 212 are left, counting the skipped P196. The finished ones are listed at the end of `../ai-solutions-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
-- **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
+- **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `solutions.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
 
 **Start here in the next session:** No batch is running. Arya starts one with the `/story-batch` skill.
 
 Batches 2 to 12 are finished. All their label changes and data fixes are in the workbook. Batch 12 (P040, P100, P063) changed no labels. Next is another batch of three:
 
-1. Run `/story-status` to see what's left in each field, then `/story-batch field 3` (or another number). Several sessions can run at once, one field each. It follows `../problem-site-handoff/docs/batch-process.md`, which replaces the one-story steps below, and it commits and pushes by itself.
-2. Skipped problems, starting with P196, are listed in `../problem-site-handoff/ratings/skipped.md`. Arya reviews everything together at the end, using `ratings/final-review.md` in the same folder.
+1. Run `/story-status` to see what's left in each field, then `/story-batch field 3` (or another number). Several sessions can run at once, one field each. It follows `../ai-solutions-handoff/docs/batch-process.md`, which replaces the one-story steps below, and it commits and pushes by itself.
+2. Skipped problems, starting with P196, are listed in `../ai-solutions-handoff/ratings/skipped.md`. Arya reviews everything together at the end, using `ratings/final-review.md` in the same folder.
 3. Before launch, go through the "To do" rows in the workbook's Weak points tab. They include court dates, a possible sale of Ottonomy, and links that stopped working.
 
 The handoff folder isn't in git, so its files exist only on this computer and in OneDrive.
 
-Blocked pages may be read in Arya's Chrome, and each story gets a record of how its sources were read. Both rules are in `../problem-site-handoff/docs/source-rules.md`.
+Blocked pages may be read in Arya's Chrome, and each story gets a record of how its sources were read. Both rules are in `../ai-solutions-handoff/docs/source-rules.md`.
 
 **Read first:**
 
-- `../problem-site-handoff/docs/batch-process.md`, `writer-brief.md`, `writer-lessons.md`, `rater-brief.md` and `checker-brief.md`
+- `../ai-solutions-handoff/docs/batch-process.md`, `writer-brief.md`, `writer-lessons.md`, `rater-brief.md` and `checker-brief.md`
 - `RATING.md`: how "Is it working?" is decided
 - `posts/P106.md`: the approved example, about 1,150 words, built around one idea
-- `../problem-site-handoff/docs/blog-template.md` and `source-rules.md`
-- The problem's entry in `website-data/problems.json`. Never edit that file by hand.
+- `../ai-solutions-handoff/docs/blog-template.md` and `source-rules.md`
+- The problem's entry in `website-data/solutions.json`. Never edit that file by hand.
 
 **For each story, if one is written on its own:**
 
 1. Open and read every source it uses. Look for the sample size and the study's own warnings. P106 had a date we couldn't support and a study that was weaker than it sounded.
-2. Write `posts/<id>.md` with the same fields at the top as P106. Put sources that aren't in `problems.json` under `sources`.
+2. Write `posts/<id>.md` with the same fields at the top as P106. Put sources that aren't in `solutions.json` under `sources`.
 3. Run `python tools/check_posts.py posts --links`. It checks length, sections, startups and numbers. It can't tell whether a story is true.
 4. Run `npm run build` and look for "Complete!". The page, its "Read the story" button and its smaller sources list update on their own.
 5. Show Arya the page with `npm run dev -- --port 4391`.
@@ -275,7 +277,7 @@ Blocked pages may be read in Arya's Chrome, and each story gets a record of how 
 
 - "Report a mistake" form link for the About page. Arya is providing it.
 - The home page paused for 691 ms while loading when last measured on 2026-12-28.
-- Before the repo goes public: remove the practice lines in `README.md`, and check `tools/`, the notes in `problems.json` and the git history for anything private.
+- Before the repo goes public: remove the practice lines in `README.md`, and check `tools/`, the notes in `solutions.json` and the git history for anything private.
 - Run `npm audit` again before launch.
 - At launch, delete the `noindex` line from `src/layouts/Page.astro` and `src/pages/index.astro`. It keeps the preview site on GitHub Pages out of search results.
 
@@ -285,7 +287,7 @@ A friend read the preview and said it was about problems, when the research is a
 
 - Page titles live in `website-data/titles.json`, keyed by ID, and show everywhere. `build_data.py` does not touch them. The `title` lines in `posts/` are the old ones and are not shown.
 - Titles say what the AI does and never that it works. `npm run check` fails on a missing, repeated or long title.
-- Page addresses are made from the titles (`slugOf` in `src/lib/site.js`). After launch, changing a title breaks links people have shared. The `slug` in `problems.json` is no longer used.
+- Page addresses are made from the titles (`slugOf` in `src/lib/site.js`). After launch, changing a title breaks links people have shared. The `slug` in `solutions.json` is no longer used.
 - New stories are paused until the template and `check_posts.py` match the new P106 draft. Then the 53 finished stories get redone. This replaces the older "Next" sections.
 
 ## 2026-12-29: a published 64% drop in falls was really about 35%
@@ -302,7 +304,7 @@ A friend read the preview and said it was about problems, when the research is a
 
 ## 2026-12-29: redo round 1
 
-P024, P025, P035, P036, P040 and P051 are in the new format. 43 old-format stories are left. The current plan is `../problem-site-handoff/PLAN.md`, which replaces "Next: a story for every problem" above.
+P024, P025, P035, P036, P040 and P051 are in the new format. 43 old-format stories are left. The current plan is `../ai-solutions-handoff/PLAN.md`, which replaces "Next: a story for every problem" above.
 
 ## 2026-12-30: a school bus story blamed Zum's software for routes Zum didn't draw
 

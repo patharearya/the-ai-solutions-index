@@ -12,7 +12,7 @@ const expected = {
 };
 
 // Every bracketed name in the real data must be one of the five, and split as expected.
-const problems = JSON.parse(readFileSync(new URL("../../website-data/problems.json", import.meta.url), "utf8"));
+const problems = JSON.parse(readFileSync(new URL("../../website-data/solutions.json", import.meta.url), "utf8"));
 const names = new Set(problems.flatMap((p) => p.startups.map((s) => s.name)));
 const bracketed = [...names].filter((n) => n.includes("("));
 assert.deepEqual(bracketed.sort(), Object.keys(expected).sort());

@@ -12,3 +12,6 @@ launch-checks.md
 node_modules/
 dist/
 .astro/
+
+# Python cache
+__pycache__/

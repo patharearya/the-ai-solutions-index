@@ -1,6 +1,6 @@
 ---
 import Page from "../../layouts/Page.astro";
-import problems from "../../../website-data/problems.json";
+import problems from "../../../website-data/solutions.json";
 import fields from "../../../website-data/fields.json";
 import titles from "../../../website-data/titles.json";
 import { STATUSES, STATUS_COLORS, slugOf, splitName, money, longDate, url } from "../../lib/site.js";
@@ -15,7 +15,7 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const post = postFor(p.id);
 const fm = post?.frontmatter;
-// without a post, the page is a summary built from problems.json
+// without a post, the page is a summary built from solutions.json
 const facts = [
   ["How AI is used", p.howAIIsUsed],
   ["Is it working?", p.whyThatAnswer, p.isItWorking],

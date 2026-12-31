@@ -5,7 +5,7 @@ Run it again whenever the workbook changes:
 Needs: pip install openpyxl
 
 Writes:
-  website-data/problems.json                safe to publish
+  website-data/solutions.json                safe to publish
   website-data/fields.json                  safe to publish
   private-do-not-publish/writer-notes.json  PRIVATE, only for writing posts
 """
@@ -131,7 +131,7 @@ slugs = [p["slug"] for p in problems]
 assert len(set(slugs)) == len(slugs), "two problems share a web address"
 OUT.mkdir(exist_ok=True)
 dump = lambda path, data: path.write_text(json.dumps(data, indent=1, ensure_ascii=False), encoding="utf-8")
-dump(OUT / "problems.json", problems)
+dump(OUT / "solutions.json", problems)
 dump(OUT / "fields.json", fields)
 dump(PRIVATE / "writer-notes.json", notes)
 print(len(problems), "problems,", sum(len(f["topics"]) for f in fields), "topics,",

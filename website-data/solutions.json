@@ -22269,9 +22269,9 @@
   "whyTheyFallShort": "Manual review is slow and inconsistent, and students still find out late which credits will not count.",
   "whyNow": "AI can now read transcripts and match courses quickly, and a national effort led by community college groups is testing AI course matching.",
   "whatsUnsolved": "Whether AI matching is accurate enough that colleges accept its suggestions.",
-  "howAIIsUsed": "AI reads student transcripts, matches each course to the new college's requirements, and helps registrars build credit rules faster instead of reviewing every course by hand.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Used by over 100 colleges per the company, but no independent data yet showing fewer credits lost.",
+  "howAIIsUsed": "AI reads student transcripts and suggests which of the new college's courses match. EdVisorly reuses a college's past decision when there is one, and faculty approve or deny new matches.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a study led by the creator of one tool, AI's first suggestion matched a decision faculty had already made about 76% of the time. We found no study showing that students keep more credits.",
   "startups": [
    {
     "name": "EdVisorly",
@@ -22693,8 +22693,8 @@
   "whyNow": "AI hiring tools for hourly jobs are growing. Humanly raised $25 million in May 2026 for this kind of work.",
   "whatsUnsolved": "Keeping workers. Faster hiring fills open spots, but it does not fix the reasons people leave.",
   "howAIIsUsed": "AI texts or chats with applicants right away, answers questions, screens them and books interviews, even at night.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results come from the companies, and quitting in stores rose in 2026.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a large trial for customer service jobs in the Philippines, applicants interviewed by AI were more likely to be hired and still working a month later. We found no outside test in restaurants or stores, or of these two startups by name.",
   "startups": [
    {
     "name": "Humanly",
@@ -22907,9 +22907,9 @@
   "whyTheyFallShort": "It happens at large scale. Amazon said it blocked more than 1,800 applicants it suspected were from North Korea.",
   "whyNow": "Employers are reacting. In a 2026 survey of the US and four other countries, 86% of employers said they changed how they hire because of fake or AI-made applications.",
   "whatsUnsolved": "Stopping fraud without hurting real people. Extra checks can slow hiring and may wrongly flag honest applicants.",
-  "howAIIsUsed": "AI checks video interviews and IDs for signs of deepfakes and stolen identities.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "There is no outside study yet of how well these tools catch fake applicants.",
+  "howAIIsUsed": "GetReal Security's AI looks for deepfakes in video interviews and for odd patterns in applications. Yardstik checks IDs and selfies for signs of a false identity.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In government tests, some ID checkers caught nearly all fakes, while others missed most of them or turned away many real people. We found no outside test on job applicants, or of these two startups by name.",
   "startups": [
    {
     "name": "GetReal Security",
@@ -23519,7 +23519,7 @@
   "whatsUnsolved": "Fitting it into the day. The researchers say the main challenge is getting schools to do enough tutoring. We found no large outside study of the AI tutors listed here.",
   "howAIIsUsed": "AI tutors help students directly, and AI assistants coach human tutors in real time with hints and better questions.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a Stanford trial with about 1,000 students, an AI helper for tutors raised topic mastery by 4 points, more for weaker tutors. The gains were real but small.",
+  "whyThatAnswer": "In a Stanford trial, an AI helper for tutors raised end-of-lesson pass rates from 62% to 66%, with no clear gain on year-end tests. Trials of AI that tutors students directly disagree, and gains on broad tests are often small or missing.",
   "startups": [
    {
     "name": "Wild Zebra",
@@ -23841,9 +23841,9 @@
   "whyTheyFallShort": "Progress is slow. The rate fell 0.9 points in a year, from 23.5%, after peaking at 28.3% in 2022. An early RAND survey estimate for 2025-26 is lower, at about 18%.",
   "whyNow": "In September 2026, a federal watchdog said the national attendance data is not reliable, so it is hard to see what works.",
   "whatsUnsolved": "Good data and proof. At least 25 states use their own definition, and about 2.5% of schools reported rates that could not be right.",
-  "howAIIsUsed": "AI texts families in their own language within minutes of an absence, asks why the child missed school and flags serious problems to staff.",
+  "howAIIsUsed": "AI texts families in their own language soon after an absence, asks why the child missed school and flags serious problems to staff.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Text messages to families have helped in federal studies, but the AI tools' own results come from the company.",
+  "whyThatAnswer": "We found no finished outside test of AI that texts families. Ordinary automatic texts helped in a large federal study, but not in a December 2026 trial. A randomized test of Edia is underway.",
   "startups": [
    {
     "name": "Edia",
@@ -24299,9 +24299,9 @@
   "whyTheyFallShort": "Courses are one-time events and fade fast. Human coaches reach only a small share of managers. Many managers have no one to practice with.",
   "whyNow": "AI can now hold a natural talk, play the role of an upset employee and give feedback at any hour, so coaching can reach every manager at low cost.",
   "whatsUnsolved": "Proof that AI coaching changes how managers lead, not just how they feel about a session, and knowing when a human coach is still needed.",
-  "howAIIsUsed": "AI coaches talk with managers, help them plan hard conversations, play the other person in practice role plays and give feedback, and hand off to a human coach when needed.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a 2025 peer-reviewed study, managers rated human coaches higher than an AI coach on every factor after one session. A field test found AI feedback helped training.",
+  "howAIIsUsed": "AI coaches talk with managers, help them plan hard conversations, play the other person in practice role plays and give feedback, and, at BetterUp, hand off to a human coach when needed.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no outside test showing that AI coaching makes managers better in their teams' eyes. In a 2026 trial with 114 managers, an AI chatbot did no better than a waiting list on goals the managers set for themselves.",
   "startups": [
    {
     "name": "BetterUp",
@@ -24324,8 +24324,8 @@
     "latestKnownRound": {
      "amountUSD": 7300000,
      "round": "Series A extension",
-     "leadInvestor": null,
-     "otherInvestors": "Advantage Capital, Conductive Ventures, Cintrifuse Capital",
+     "leadInvestor": "Advantage Capital",
+     "otherInvestors": "Conductive Ventures, Cintrifuse Capital",
      "date": "Mar 27, 2024",
      "source": "https://www.finsmes.com/2024/03/cloverleaf-interview-with-ceo-darrin-murriner.html",
      "whatTheFigureIs": "Latest round"

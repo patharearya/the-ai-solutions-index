@@ -553,3 +553,7 @@ P033, P090, P091, P092, P186 and P296 are written, which finishes the field. P09
 **What settled it:** the fact checker read the company's later blog posts, and the editor opened the same three posts to confirm the dates and the plan for under-18 users.
 
 **Lesson:** writers search for news about the startups. Do the same for any other company the ending depends on.
+
+## 2026-12-31: first Sonnet batch in Education & jobs
+
+P290, P088, P056, P054, P142 and P086 are written. P290, P088 and P086 changed from "Not proven yet" to "Needs improvement", and P142 changed from "Needs improvement" to "Not proven yet". 144 of 271 stories are done.

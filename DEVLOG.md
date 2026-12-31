@@ -557,3 +557,15 @@ P033, P090, P091, P092, P186 and P296 are written, which finishes the field. P09
 ## 2026-12-31: first Sonnet batch in Education & jobs
 
 P290, P088, P056, P054, P142 and P086 are written. P290, P088 and P086 changed from "Not proven yet" to "Needs improvement", and P142 changed from "Needs improvement" to "Not proven yet". 144 of 271 stories are done.
+
+## 2026-12-31: fourth batch in Health & biotech
+
+P021, P069, P076, P079, P247 and P269 are written. No labels changed. 150 of 271 stories are done.
+
+**What broke:** the P247 draft used a pig test (0.58% against 6.54% of a dose reaching the blood) as its best evidence about swallowed drugs. The pigs hadn't swallowed anything. They were sedated, and the drug was put straight into the small intestine.
+
+**First diagnosis:** the fact checker saw that the pigs got a liquid and not a pill, and asked only for that word to be added.
+
+**What settled it:** the fixer went to the paper's methods to check that word and found "directly delivered to the duodenum". The editor confirmed it in the paper.
+
+**Lesson:** a paper's summary says "oral" for more than one thing. For any test of a drug, read how the dose was given before comparing numbers.

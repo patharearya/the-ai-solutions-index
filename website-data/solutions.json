@@ -1213,7 +1213,7 @@
   "whatsUnsolved": "Medicare Advantage plans denied 4.1 million requests in 2024. Only 11.5% of denials were appealed, but 80.7% of those appeals were fully or partly overturned. The new federal deadlines do not cover drugs.",
   "howAIIsUsed": "AI reads the patient's chart, fills in the insurer's approval forms and gathers the proof the insurer asks for.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Doctors still spent about 13 hours a week on approvals in 2026, and Stanford researchers warn AI without enough oversight could make things worse.",
+  "whyThatAnswer": "We found no fair outside test of whether AI that prepares these requests gets patients approval or care sooner. Most time savings are reported by the companies, and one review's report of faster approvals rests on a paper we couldn't open.",
   "startups": [
    {
     "name": "Latent",
@@ -1954,14 +1954,14 @@
   "rankInTopic": 4,
   "problem": "It takes months to open a trial at a new site",
   "whoHasIt": "Drug companies, hospitals, and patients waiting for new treatments. In 2026, more than half of sites said starting a study takes three months or longer.",
-  "rootCause": "Contracts, budgets and safety reviews are done separately at each site. In the 2026 survey, 56% blamed budget talks for delays.",
+  "rootCause": "Contracts, budgets and safety reviews are done separately at each site. In the 2026 survey, 56% named preparing and negotiating the budget as a main cause of delays.",
   "currentSolutions": "Standard contracts, one shared safety review for many sites, outside negotiators, and AI that turns the trial plan into ready-to-use forms.",
   "whyTheyFallShort": "The US is slower than some countries. Approvals and contracts can add up to 13 months, while Australia starts trials in under 70 days.",
   "whyNow": "In 2026, the US health department started a plan called Operation Trialblazer to make early trials faster.",
   "whatsUnsolved": "Agreement on shared rules. Most of the government's planned fixes have no dates yet, and each hospital still has its own lawyers and steps.",
-  "howAIIsUsed": "AI keeps up-to-date profiles of research sites, picks the best ones for a trial and pre-fills the forms needed to start.",
+  "howAIIsUsed": "AI keeps profiles of research sites, ranks them for a trial and pre-fills their questionnaires (Ryght). It also reads a trial's plan so that a chosen site's worksheets can be built from it (Concordare).",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Speed-up figures come from the company's own case study; we found no independent data.",
+  "whyThatAnswer": "The speed-up figures are the companies' own, and we found no outside test of whether AI opens trial sites faster. In two programs where opening times fell sharply, the reports credit contracts and reviews agreed in advance, not AI.",
   "startups": [
    {
     "name": "Concordare Trials",
@@ -2739,7 +2739,7 @@
   "whatsUnsolved": "Catching errors without wrongly blocking good claims. Startups in this area mainly sell to insurers, so doctors and patients may see it differently.",
   "howAIIsUsed": "AI checks claims against medical records to catch errors and fraud, and Medicare began testing AI to review some requests before paying in 2026.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Use of targeted services fell 19% during Medicare's AI pilot (CMS says this does not prove the pilot caused it), and its own audit found half of early approvals didn't meet the rules, and digital rights groups warned about delays and denials.",
+  "whyThatAnswer": "AI can point reviewers to likelier problems, but we found no fair test of whether it cuts wrong payments. Three months into Medicare's pilot, an audit of four types of service found that nearly all denials were right but half of approvals were not.",
   "startups": [
    {
     "name": "Alaffia Health",
@@ -3741,7 +3741,7 @@
   "whatsUnsolved": "Independent proof that AI follow-up lowers readmissions.",
   "howAIIsUsed": "AI pulls hospital discharge data in real time, books follow-up appointments, contacts patients by text and phone, and flags concerns to care teams.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The reports we found of more follow-up visits come from Kouper, now owned by Ellipsis Health, and no readmission results are published.",
+  "whyThatAnswer": "We found no independent test showing that AI follow-up leads to more visits kept or fewer readmissions. The gains we found come from the companies, or from a hospital chain that invested in one of them.",
   "startups": [
    {
     "name": "Hippocratic AI",
@@ -4522,15 +4522,15 @@
   "topic": "Peptide drugs",
   "rankInTopic": 3,
   "problem": "Most peptide and protein drugs must be injected because only about 1% of a swallowed dose gets into the blood",
-  "whoHasIt": "Patients on injected peptide drugs such as GLP-1 obesity and diabetes medicines. Oral semaglutide, the first oral GLP-1, has about 0.8% bioavailability.",
+  "whoHasIt": "Patients on injected peptide drugs such as GLP-1 obesity and diabetes medicines. The original tablet of oral semaglutide, the first oral GLP-1, has about 0.8% bioavailability.",
   "rootCause": "Stomach acid and gut enzymes break peptides down, and the gut wall blocks large molecules from passing into the blood.",
   "currentSolutions": "Injections, a few pills that use absorption enhancers with large doses, and labs that use robotic gut tissue tests and AI to find better oral recipes.",
   "whyTheyFallShort": "Low absorption means oral versions need much larger doses, cost more to make, vary a lot from person to person, and exist for very few drugs.",
   "whyNow": "Demand for GLP-1 drugs is huge, many patients prefer pills to needles, and robotic screening with AI models can test far more recipes than before.",
   "whatsUnsolved": "Whether AI-guided screening can raise oral absorption enough for many peptides, not just a few.",
-  "howAIIsUsed": "A robotic system tests drug recipes on living gut tissue at high speed, and AI and computer models use the results to predict which recipes will absorb best.",
+  "howAIIsUsed": "A robotic system tests drug recipes on living gut tissue, and Vivtex says AI uses the results to predict which ones will absorb best. Aizen uses AI to design new peptides meant to be swallowed.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Novo Nordisk signed a deal worth up to $2.1 billion, but no Vivtex-made oral drug has reported human trial results we could find.",
+  "whyThatAnswer": "We found no test showing that AI picked a recipe that works in people. The main published pig test used no AI, and we found no human results for an oral drug from Vivtex or Aizen.",
   "startups": [
    {
     "name": "Vivtex",
@@ -4563,7 +4563,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Only 0.8% of a swallowed oral semaglutide dose reached the blood under recommended dosing",
+    "finding": "Only 0.8% of a swallowed dose of the original oral semaglutide tablet reached the blood under recommended dosing",
     "publisher": "Clinical Pharmacokinetics (peer-reviewed, via NIH PubMed Central)",
     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505367"
    }
@@ -4748,15 +4748,15 @@
   "topic": "Testing and diagnosis",
   "rankInTopic": 2,
   "problem": "There are not enough doctors to read tissue samples",
-  "whoHasIt": "Cancer patients and hospitals. Pathologists are the doctors who study tissue to find disease, and the US had fewer of them in 2017 than in 2007.",
-  "rootCause": "Fewer pathologists and more cancer cases. From 2007 to 2017, the cancer work for each US pathologist rose by about 42%.",
+  "whoHasIt": "Cancer patients and hospitals. Pathologists are the doctors who study tissue to find disease, and one count found fewer of them in the US in 2017 than in 2007. A later study says that count left out many pathologists.",
+  "rootCause": "Too few pathologists in many places, and more cancer cases. One count found that from 2007 to 2017 the cancer work for each US pathologist rose by about 42%, but a later study says it left out many pathologists.",
   "currentSolutions": "Hiring and training, sending samples to bigger labs, scanning slides so doctors can read them from anywhere, and AI that helps.",
   "whyTheyFallShort": "Most places still use glass slides and microscopes. In 2026, fewer than 15% of US health care groups had picked a digital system.",
   "whyNow": "Big companies are buying in. In 2026, Roche agreed to buy PathAI, and Agilent agreed to buy Proscia.",
   "whatsUnsolved": "The cost of switching for smaller hospitals. With two leading startups being bought, few independent ones are left.",
   "howAIIsUsed": "AI scans digital images of tissue slides and points out areas that may be cancer, so pathologists can read faster.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "AI needs slides to be scanned first, and fewer than 15% of US health care groups had picked a digital system in 2026.",
+  "whyThatAnswer": "In some studies AI saved reading time or helped doctors spot more cancer, but others found no time saved. We found no test of whether more patients got answers.",
   "startups": [
    {
     "name": "Gestalt Diagnostics",
@@ -4765,9 +4765,9 @@
     "latestKnownRound": {
      "amountUSD": 7500000,
      "round": "Series A",
-     "leadInvestor": "Cowles Ventures",
-     "otherInvestors": "TVF Funds, Inland Imaging Investments, KickStart Funds, angel investors",
-     "date": "Apr 29, 2025",
+     "leadInvestor": "Cowles Ventures, TVF Funds, Inland Imaging Investments, KickStart Funds and angel investors (co-led)",
+     "otherInvestors": null,
+     "date": "Apr 28, 2025",
      "source": "https://www.geekwire.com/2025/spokane-startup-gestalt-diagnostics-raises-7-5m-to-advance-ai-enabled-cancer-detection/",
      "whatTheFigureIs": "Latest round"
     }
@@ -4789,7 +4789,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Cancer work for each US pathologist rose about 42% from 2007 to 2017",
+    "finding": "One count found that cancer work for each US pathologist rose about 42% from 2007 to 2017, but a later study says it left out many pathologists",
     "publisher": "JAMA Network Open",
     "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6547243"
    }
@@ -4843,6 +4843,13 @@
     "link": "https://www.cbinsights.com/compare/paigeai-vs-proscia",
     "date": null,
     "type": "Company database or review site"
+   },
+   {
+    "supports": "The earlier count of US pathologists left out many of them: 12,839 against 21,292",
+    "publisher": "JAMA Network Open",
+    "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7366184/",
+    "date": "2020",
+    "type": "Research"
    }
   ],
   "dealroomMaps": []

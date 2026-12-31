@@ -541,3 +541,15 @@ P166, P172, P175, P177, P231 and P262 are written, which finishes the field. P17
 ## 2026-12-31: last batch in consumer & media
 
 P118, P144, P156 and P195 are written, which finishes the field. P144 and P156 changed from "Not proven yet" to "Needs improvement". 132 of 271 stories are done.
+
+## 2026-12-31: last batch in Cybersecurity & AI safety
+
+P033, P090, P091, P092, P186 and P296 are written, which finishes the field. P090 and P186 changed from "Not proven yet" to "Needs improvement". The other four labels stay the same. 138 of 271 stories are done.
+
+**What broke:** the P186 draft ended on Character.AI's October 2025 promise to end open-ended chat for under-18s, as if that were the latest news. The company had filed for bankruptcy in October 2026, and a court had approved its sale in December.
+
+**First diagnosis:** none. The editor read the draft and passed it to the fact checker as good.
+
+**What settled it:** the fact checker read the company's later blog posts, and the editor opened the same three posts to confirm the dates and the plan for under-18 users.
+
+**Lesson:** writers search for news about the startups. Do the same for any other company the ending depends on.

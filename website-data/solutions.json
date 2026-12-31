@@ -28162,9 +28162,9 @@
   "whyTheyFallShort": "Companies can't fix a supplier's problems themselves. Only 23% of outside companies had fully fixed weak login protection on their cloud accounts.",
   "whyNow": "It is growing fast. The share of break-ins that involved an outside company rose 60% in one year.",
   "whatsUnsolved": "Trusting code and companies you don't control. Tools can flag bad code, but not every weak supplier.",
-  "howAIIsUsed": "AI reads the code in every new version of shared software packages to spot hidden malware before companies install it.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "A 2024 study with NC State tested this method, but there's no outside proof it has cut real break-ins through suppliers.",
+  "howAIIsUsed": "AI reads the code in new versions of shared software packages to spot hidden malware before companies install it. Socket works this way. Chainguard mostly rebuilds packages from their public source code.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests, AI that reads code often caught bad packages with far fewer false alarms than rule-based scanners, but results varied widely. We found no outside test of Socket's or Chainguard's live service, and no proof of fewer break-ins.",
   "startups": [
    {
     "name": "Socket",
@@ -28219,9 +28219,9 @@
    },
    {
     "supports": "AI check: Using AI models to detect malicious code packages",
-    "publisher": "North Carolina State University and Socket (preprint)",
+    "publisher": "North Carolina State University and Socket (published at ICSE 2025)",
     "link": "https://arxiv.org/abs/2403.12196",
-    "date": "2024",
+    "date": "2025",
     "type": "Research"
    },
    {
@@ -28270,12 +28270,12 @@
   "whoHasIt": "Workers and their employers. People played a part, such as by mistake or by being tricked, in 62% of the break-ins studied in 2026.",
   "rootCause": "Tricks work because they look like normal messages from a boss, a bank or the help desk. AI makes fake messages and voices easier to make.",
   "currentSolutions": "Yearly training, practice fake emails, email filters, and a second login step.",
-  "whyTheyFallShort": "Attackers moved past email. Practice tricks sent to phones worked about 40% more often than ones sent by email.",
+  "whyTheyFallShort": "Attackers moved past email. Practice tricks sent to phones worked about 40% more often than ones sent by email, though only 35 phone tests were counted.",
   "whyNow": "It costs a lot. People and companies reported about $3 billion in losses from fake business emails in 2025, the FBI says.",
   "whatsUnsolved": "Stopping tricks by phone and text, where there are fewer filters. Training helps, but people will still make mistakes.",
   "howAIIsUsed": "AI creates realistic fake phishing texts, calls and deepfakes to train workers, and finds and takes down fake sites that copy a company.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Phone-based tricks worked about 40% more often than email in 2026, and there's no outside study yet of how much AI training helps.",
+  "whyThatAnswer": "We found no outside study of whether practice with AI-made scams protects workers better than ordinary training. In two large tests, ordinary training made little or no difference.",
   "startups": [
    {
     "name": "Adaptive Security",
@@ -28371,9 +28371,9 @@
   "whyTheyFallShort": "Many attacks need a fast human response, and most small firms don't have a security team. Good protection can cost more than they can pay.",
   "whyNow": "Ransomware was part of 48% of break-ins, up from 44% a year earlier. More victims now refuse to pay, about 69%.",
   "whatsUnsolved": "Good protection that the smallest businesses can afford and run without an expert.",
-  "howAIIsUsed": "Security services use AI agents to gather data and investigate alerts around the clock, with human experts making the final call, so small firms don't need their own team.",
+  "howAIIsUsed": "Security services use AI agents to gather data and investigate alerts around the clock, with human experts handling the unclear cases, so small firms don't need their own team.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Small firms were still 96% of known ransomware victims in 2026, and results for AI-run services come from the companies.",
+  "whyThatAnswer": "We found no independent study that compares similar small firms with and without these services. Two insurers report good results, but they sell the service too, and neither separates out what the AI adds.",
   "startups": [
    {
     "name": "Huntress",
@@ -28554,7 +28554,7 @@
   "topic": "Cyber defense",
   "rankInTopic": 6,
   "problem": "Companies test their own defenses only now and then, while attackers now exploit new software flaws in about 5 days",
-  "whoHasIt": "Companies and government agencies. Human penetration testers are scarce: CyberSeek counted over 514,000 US cyber job postings in a year.",
+  "whoHasIt": "Companies and government agencies. CyberSeek counted over 514,000 US cybersecurity job postings in a year, though not how many were for testers.",
   "rootCause": "Manual penetration tests are slow and costly, so most are done once or twice a year, and there are not enough skilled testers.",
   "currentSolutions": "Yearly penetration tests, bug bounty programs, vulnerability scanners, and AI agents that attack a company's own systems nonstop.",
   "whyTheyFallShort": "Point-in-time tests miss weaknesses added between tests, and scanners flag possible holes without proving they can be used.",
@@ -28562,19 +28562,19 @@
   "whatsUnsolved": "Whether AI testers are safe to run on live systems and whether fixing keeps up with what they find.",
   "howAIIsUsed": "AI agents act like attackers, probing a company's own apps and networks around the clock, proving which weaknesses can really be used, and reporting them.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "AI testers found real flaws at scale, including topping HackerOne's US leaderboard, but humans still review findings and fixing remains the bottleneck.",
+  "whyThatAnswer": "AI testers find real flaws, and in one live test an AI agent finished ahead of 9 of 10 professionals. But people found more in other tests, some AI reports were wrong, and no test measured fewer break-ins.",
   "startups": [
    {
     "name": "XBOW",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 120000000,
+     "amountUSD": 155000000,
      "round": "Series C",
      "leadInvestor": "DFJ Growth, Northzone",
      "otherInvestors": "Sofina, Alkeon, Altimeter, NFDG, Sequoia Capital",
-     "date": "Mar 18, 2026",
-     "source": "https://www.securityweek.com/autonomous-offensive-security-firm-xbow-raises-120m-at-1b-valuation/",
+     "date": "May 6, 2026",
+     "source": "https://xbow.com/news/xbow-secures-additional-35m-from-strategic-investors",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -28595,7 +28595,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Average time to exploit fell to about five days in 2023",
+    "finding": "Average time to exploit fell to about five days in 2023, leaving out 15 unusual cases",
     "publisher": "Google Cloud, Mandiant",
     "link": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023?hl=en"
    }
@@ -28802,8 +28802,8 @@
   "whyNow": "Companion apps have grown fast, regulators are asking hard questions, and AI can now review huge numbers of messages as they happen.",
   "whatsUnsolved": "Public proof of how often real-time AI checks stop harmful chats with minors, and how many they miss.",
   "howAIIsUsed": "AI models review chats, images and AI replies against a platform's written safety rules as they happen, and block or flag the ones that break them.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Moonbounce reports large daily volumes, but we found no independent test of how well it protects kids.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests, some AI checkers caught most harmful chats while others missed most, and some flagged many harmless ones. We found no outside test of Moonbounce or Cinder, and no test that measured whether teens were safer.",
   "startups": [
    {
     "name": "Moonbounce",
@@ -29008,7 +29008,7 @@
   "whatsUnsolved": "A defense that always works. The same study found that no type of attack was blocked every time.",
   "howAIIsUsed": "Companies use AI to attack their own AI systems thousands of times to find weak spots, and AI filters screen out hidden harmful instructions.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a 2026 NIST-reported contest with over 250,000 attack attempts, every one of 13 leading AI models was tricked at least once.",
+  "whyThatAnswer": "In simulated tests, some filters blocked many hidden instructions, but attackers who adapt still got through, and some filters stopped much of the AI's normal work. We found no outside test of Straiker's or Gray Swan's own filters.",
   "startups": [
    {
     "name": "Straiker",

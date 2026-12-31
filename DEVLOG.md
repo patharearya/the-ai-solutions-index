@@ -238,7 +238,7 @@ Four stories were added: P206 on its own, then P113, P053 and P248 as a trial ba
 
 ## Next: a story for every problem
 
-Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 53 are written, so 218 are left, counting the skipped P196. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
+Arya decided on 2026-12-29 that all 271 problems get a full story before the site launches. 59 are written, so 212 are left, counting the skipped P196. The finished ones are listed at the end of `../problem-site-handoff/docs/batch-process.md`. This replaces the earlier plan to launch with stories for only a few fields. There is no set order or schedule, only two dates:
 
 - **January 4, 2027:** a final data check runs in the original research chat. If facts change, update `problems.json` with `tools/build_data.py` and fix any story they affect.
 - **January 6 to 7, 2027:** the launch target.
@@ -367,3 +367,15 @@ P267, P268, P272, P275 and P276 are in the new format. No label changed. No old-
 **What settled it:** the full sentence in the 2026 review, and the trial's own summary, which reports both increases.
 
 **Lesson:** when a study reports several results together, give the ones that point the other way too.
+
+## 2026-12-30: batch of six in Finance & insurance
+
+P011, P013, P026, P081, P082 and P219 are written. P011 changed from "Not proven yet" to "Needs improvement". The other five labels stayed the same.
+
+**What broke:** the link check in `tools/check_posts.py` names itself "Mozilla/5.0", so it breaks our own rule that no script may pose as a browser. Not fixed yet, because every session uses the script.
+
+**First diagnosis:** earlier slips were put down to scripts the agents wrote themselves, so the fix was a warning in every agent's prompt.
+
+**What settled it:** a writer read the script. Line 84 passes `-A "Mozilla/5.0"` to curl, and the writer brief told every writer to run it.
+
+**Lesson:** when agents keep breaking a rule, check whether our own tools and instructions break it first.

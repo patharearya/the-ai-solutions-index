@@ -4945,9 +4945,9 @@
   "whyTheyFallShort": "Much of the work is still manual. Among teams using 7 or 8 systems, 52% spent at least half of the close on manual work.",
   "whyNow": "New AI accounting tools are attracting money. Rillet raised $100 million in August 2026.",
   "whatsUnsolved": "Accuracy. 78% of teams had to correct their numbers after the close was marked complete. Better links between systems was the top request.",
-  "howAIIsUsed": "AI software matches bank transactions to the books, flags errors and drafts the reports, so the monthly close takes fewer days.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Finance teams want it (37% of executives in a 2026 survey said AI error-flagging would help), but there is no outside data yet on how much it shortens the close.",
+  "howAIIsUsed": "AI software matches bank transactions to the books, flags errors and drafts the reports, with the goal of closing the month in fewer days.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "A Stanford and MIT study of 79 US companies found transactions were entered about 7.5 days sooner with AI. But it covers one unnamed seller's customers, it didn't measure when each close was finished or count mistakes in the finished books.",
   "startups": [
    {
     "name": "Numeric",
@@ -5346,7 +5346,7 @@
   "whatsUnsolved": "One late payment can still cause real harm. 39% said one made it hard to cover payroll or bills in the past year.",
   "howAIIsUsed": "AI agents send payment reminders, log into customer payment websites and match incoming payments to the right invoices.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These tools are new, and late payments got worse in 2026. There is no outside study of results yet.",
+  "whyThatAnswer": "We found no fair outside test of whether AI gets invoices paid sooner. The numbers so far come from the sellers, or from one company with no comparison group. Random tests of AI on people's personal debts split.",
   "startups": [
    {
     "name": "Stuut",
@@ -5372,7 +5372,7 @@
      "leadInvestor": "F-Prime",
      "otherInvestors": "Gradient, Y Combinator, Wayfinder, Pioneer Fund, Ritual Capital",
      "date": "May 7, 2026",
-     "source": "https://www.pymnts.com/news/investment-tracker/2026/fazeshift-secures-22-million-to-automate-accounts-receivable-workflows/",
+     "source": "https://thepaypers.com/fintech/news/fazeshift-obtains-usd-17-mln-in-series-a-round-for-ai-accounts-receivable",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -5415,9 +5415,9 @@
    },
    {
     "supports": "Fazeshift: source for its funding, $17 million",
-    "publisher": "PYMNTS",
-    "link": "https://www.pymnts.com/news/investment-tracker/2026/fazeshift-secures-22-million-to-automate-accounts-receivable-workflows/",
-    "date": "May 7, 2026",
+    "publisher": "The Paypers",
+    "link": "https://thepaypers.com/fintech/news/fazeshift-obtains-usd-17-mln-in-series-a-round-for-ai-accounts-receivable",
+    "date": "May 14, 2026",
     "type": "News"
    }
   ],
@@ -5782,19 +5782,19 @@
   "whatsUnsolved": "Getting money back, since bank transfers are hard to recover, and whether AI tools catch new scams fast enough.",
   "howAIIsUsed": "AI scans texts, emails and links for scam signs before a person clicks. For banks, it studies the device, typing and behavior during a payment to spot scams before money leaves.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Banks use these tools widely, but reported fraud losses still hit a record $15.9 billion in 2025. We found no independent data showing consumer scam apps lower losses.",
+  "whyThatAnswer": "In a test, AI's explanations helped people spot scam texts, but they also misled people when the AI was wrong. We found no outside measurement showing that people protected by these tools lose less money.",
   "startups": [
    {
     "name": "Sardine",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 70000000,
-     "round": "Series C",
-     "leadInvestor": "Activant Capital",
+     "amountUSD": 25000000,
+     "round": "Series C extension",
+     "leadInvestor": "National Bank of Canada",
      "otherInvestors": null,
-     "date": "Feb 2025",
-     "source": "https://www.sardine.ai/blog/series-c-announcement",
+     "date": "May 20, 2026",
+     "source": "https://www.bnnbloomberg.ca/press-releases/2026/05/20/national-bank-of-canada-partners-with-sardine-to-strengthen-digital-banking-security-and-fraud-operations-efficiency/",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -5908,6 +5908,13 @@
     "publisher": "Aura",
     "link": "https://www.aura.com/press/release/aura-completes-qoria-acquisition",
     "date": "Jul 17, 2026",
+    "type": "Company announcement"
+   },
+   {
+    "supports": "Sardine: source for its $25 million Series C extension",
+    "publisher": "BNN Bloomberg (Sardine press release)",
+    "link": "https://www.bnnbloomberg.ca/press-releases/2026/05/20/national-bank-of-canada-partners-with-sardine-to-strengthen-digital-banking-security-and-fraud-operations-efficiency/",
+    "date": "May 20, 2026",
     "type": "Company announcement"
    }
   ],
@@ -6632,7 +6639,7 @@
   "whatsUnsolved": "Making sure AI decisions are fair. In a 2025 survey by state regulators, 84% of health insurers said they already use AI.",
   "howAIIsUsed": "AI reads insurance applications and outside data, then points out risks, so underwriters spend less time collecting facts.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a 2025 survey, 99% of underwriters and pricing experts struggled to get their tools working as hoped.",
+  "whyThatAnswer": "Two studies found AI cut the time spent on an application, but one could be read only as a summary and the other used hand-picked cases. Nobody has shown that business insurers end up with better risks.",
   "startups": [
    {
     "name": "Sixfold AI",
@@ -7046,7 +7053,7 @@
   "whatsUnsolved": "Fairness and privacy when lenders look at bank accounts. The problem is also shrinking. In 2010, about 43 million adults had no score.",
   "howAIIsUsed": "Lenders use models, often built with machine learning, that study bank account activity like income and bills, so people with no score can be judged on how they really pay.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Big lenders such as Chase and PayPal have started using it, but there is no outside data yet on how many people without scores now get approved.",
+  "whyThatAnswer": "The strongest US study of AI on bank data removed people without a score. In a trial by several banks, more than 110,000 people without scores got cards, but the report doesn't say if AI was used or how many fell behind.",
   "startups": [
    {
     "name": "Prism Data",
@@ -7512,7 +7519,7 @@
   "whatsUnsolved": "Whether any AI trading agent can beat the market after fees, over a long period, in independent tests.",
   "howAIIsUsed": "Large language models read market data and news, decide what to buy or sell, and place trades with no human in the loop. Nof1 runs public contests with real money to test them.",
   "isItWorking": "Not working yet",
-  "whyThatAnswer": "In Nof1's stock contest the combined AI portfolio lost about a third of its money, and Bloomberg reports most AI trading contests so far show losses.",
+  "whyThatAnswer": "In a test over 20 years of US prices, simply holding the stocks beat two AI trading agents. In Nof1's two-week stock contest, the AI accounts together lost about a third of their money, Bloomberg reported.",
   "startups": [
    {
     "name": "Nof1",

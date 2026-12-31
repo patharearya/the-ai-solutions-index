@@ -31098,9 +31098,9 @@
   "whyTheyFallShort": "Facts are hard to find. The head of Augintel, a company that sells software for this, told Congress that 80% of child welfare data sits in written case notes, often in outdated systems. Workers may have to read hundreds of notes to answer one question.",
   "whyNow": "All 50 states joined a federal effort in 2026 to have a home for every child. The goal is at least one home per child.",
   "whatsUnsolved": "Outside proof that AI notes save time and stay accurate. Less paperwork also doesn't create more foster homes: the US had 57 licensed homes for every 100 children in care in 2025.",
-  "howAIIsUsed": "AI drafts caseworkers' forms and notes from recorded meetings, and software helps find relatives who could take a child. This saves time but doesn't create more homes.",
+  "howAIIsUsed": "AI drafts caseworkers' notes and forms from recorded meetings, and the caseworker checks them. Other AI reads notes that are already written, so workers can find a fact or prepare for court without rereading the whole file.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Maryland doubled relative placements in 11 areas using search software, but time savings from the AI tools come from Binti.",
+  "whyThatAnswer": "We found no outside test of these tools with a fair comparison. The time savings come from the companies or from workers' own estimates, and nobody has measured whether families get more time.",
   "startups": [
    {
     "name": "Binti",
@@ -31257,9 +31257,9 @@
   "whyTheyFallShort": "The decline has lasted for years. It was the 14th yearly drop in 15 years, partly because agencies combine contracts into bigger ones.",
   "whyNow": "Rules are changing, and AI can now read long contract documents. GovDash raised $30 million in January 2026.",
   "whatsUnsolved": "Helping brand new companies. Small firms still won $179 billion in fiscal 2025, about 28% of federal contract money, so the money is going to fewer companies.",
-  "howAIIsUsed": "AI finds government contracts that fit a small business, reads the long requests and drafts the bid.",
+  "howAIIsUsed": "AI finds government contracts that fit a company, reads the long requests and drafts the bid. Some tools mainly help sales teams spot what states, cities and schools are about to buy.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These tools are new. The number of small firms winning federal contracts kept falling in 2025.",
+  "whyThatAnswer": "We found no outside test of whether small firms win more contracts with these tools. The win numbers come from the companies.",
   "startups": [
    {
     "name": "GovDash",
@@ -31285,7 +31285,7 @@
      "leadInvestor": "Craft Ventures",
      "otherInvestors": "Owl Ventures, CommonWeal Ventures, Autotech Ventures",
      "date": "Oct 22, 2025",
-     "source": "https://techstartups.com/2025/10/22/top-startup-and-tech-funding-news-october-22-2025/",
+     "source": "https://techcrunch.com/2025/10/22/david-sacks-craft-leads-42-million-series-a-in-govtech-startup-starbridge",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -31342,8 +31342,8 @@
    },
    {
     "supports": "Starbridge: source for its funding, $42 million",
-    "publisher": "Tech Startups",
-    "link": "https://techstartups.com/2025/10/22/top-startup-and-tech-funding-news-october-22-2025/",
+    "publisher": "TechCrunch",
+    "link": "https://techcrunch.com/2025/10/22/david-sacks-craft-leads-42-million-series-a-in-govtech-startup-starbridge",
     "date": "Oct 22, 2025",
     "type": "News"
    }
@@ -31611,8 +31611,8 @@
   "whyNow": "Call centers are trying AI. Motorola bought Hyper, a startup that answers non-emergency calls, in April 2026.",
   "whatsUnsolved": "Safety. An AI must know when a 'non-emergency' call is really an emergency. We found no independent study of how often it gets this wrong.",
   "howAIIsUsed": "AI voice agents answer non-emergency calls, like noise complaints, take simple reports, and send any call that sounds like an emergency to a dispatcher.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "A federal report says AI cut non-emergency calls by about a third at two centers, but it doesn't explain how that was measured, and we found no published count of mishandled emergencies.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "By their own counts, two 911 centers cut the non-emergency calls reaching staff by about a third. But we found no published rate of missed emergencies, and nobody has shown that it fills empty jobs.",
   "startups": [
    {
     "name": "Aurelian",
@@ -31653,10 +31653,10 @@
    },
    {
     "supports": "Motorola bought Hyper",
-    "publisher": "The Globe and Mail",
-    "link": "https://www.theglobeandmail.com/business/article-motorola-acquires-canadian-startup-hyper-known-for-ai-tech-that/",
+    "publisher": "Motorola Solutions",
+    "link": "https://www.motorolasolutions.com/newsroom/press-releases/hyper-acquisition-and-new-agentic-assist-agents.html",
     "date": "Apr 9, 2026",
-    "type": "News"
+    "type": "Company announcement"
    },
    {
     "supports": "Non-emergency calls can be over 60% of calls at some centers",
@@ -31666,7 +31666,7 @@
     "type": "News"
    },
    {
-    "supports": "AI check: AI cut non-emergency calls handled by staff by up to 40% at two centers",
+    "supports": "AI check: non-emergency calls handled by staff fell by about a third at two centers (up to 40% at first)",
     "publisher": "National Telecommunications and Information Administration",
     "link": "https://www.ntia.gov/other-publication/2025/ai-driven-transformation-9-1-1-operations",
     "date": "2025",
@@ -31908,15 +31908,15 @@
   "topic": "Public safety AI",
   "rankInTopic": 4,
   "problem": "Police spend a lot of time writing reports",
-  "whoHasIt": "Police officers and the towns that pay them. In a 2024 study of 85 officers, each report took nearly an hour.",
+  "whoHasIt": "Police officers and the towns that pay them. At one New Hampshire department, a report had been taking about 55 minutes on average.",
   "rootCause": "Reports can be used in court, so details matter. Officers often write them after a call, using their notes and body camera video.",
   "currentSolutions": "Report templates, dictation, and AI that writes a first draft from body camera audio or video.",
   "whyTheyFallShort": "AI has not been shown to save time. The same study, a controlled trial of 755 reports, found no clear time savings from an AI tool.",
   "whyNow": "AI reports are spreading anyway. Axon, a large police technology company, sells a tool that drafts reports from body camera audio.",
-  "whatsUnsolved": "Accuracy. In 2026, Forbes found that officers in one Indiana city said an AI form often got names and license plates wrong. The startups here still need their own outside tests.",
-  "howAIIsUsed": "AI writes a first draft of the police report from body camera audio, and the officer checks and signs it.",
+  "whatsUnsolved": "Accuracy. In a Tasmania Police trial, supervisors found a serious error or something important missing in 6% of 51 finished reports. The startups here still need their own outside tests.",
+  "howAIIsUsed": "AI writes a first draft of the police report from body camera sound, and some tools use the video too. The officer checks it, adds what the camera missed and signs it.",
   "isItWorking": "Not working yet",
-  "whyThatAnswer": "A controlled trial of 755 reports found no clear time savings, and public records show some AI-drafted reports got facts wrong.",
+  "whyThatAnswer": "A controlled trial of 755 reports found no clear time savings. A police trial in Australia found big ones, but officers timed themselves, and nobody worked without the tool at the same time to compare. Some AI drafts got facts wrong.",
   "startups": [
    {
     "name": "Code Four",
@@ -31938,12 +31938,12 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": 5000000,
-     "round": "Total raised so far",
-     "leadInvestor": null,
-     "otherInvestors": "Y Combinator",
-     "date": "Reported Jul 22, 2026",
-     "source": "https://www.forbes.com/sites/thomasbrewster/2026/07/22/axon-says-ai-police-reports-save-time-public-records-show-they-get-facts-wrong/",
-     "whatTheFigureIs": "Total raised, not one round"
+     "round": "Seed",
+     "leadInvestor": "Day One Ventures",
+     "otherInvestors": "Long Journey Ventures, Y Combinator",
+     "date": "Oct 17, 2024",
+     "source": "https://techcrunch.com/2024/10/17/from-elon-musk-to-cop-car-chases-how-a-software-engineer-launched-a-police-ai-startup/",
+     "whatTheFigureIs": "Latest round"
     }
    }
   ],
@@ -31970,11 +31970,11 @@
     "type": "News"
    },
    {
-    "supports": "Spread of AI reports, and mistakes",
-    "publisher": "Forbes",
-    "link": "https://www.forbes.com/sites/thomasbrewster/2026/07/22/axon-says-ai-police-reports-save-time-public-records-show-they-get-facts-wrong/",
-    "date": "Jul 22, 2026",
-    "type": "News"
+    "supports": "AI check: a police force's own trial of AI reports, and mistakes",
+    "publisher": "Tasmania Police (evaluation of Draft One)",
+    "link": "https://www.police.tas.gov.au/uploads/RTI-55726-IN-SCOPE-DOCUMENTS-with-redactions.pdf",
+    "date": "Dec 16, 2025",
+    "type": "Government"
    },
    {
     "supports": "Sworn police staffing was 5.2% lower on Jan 1, 2025 than on Jan 1, 2020",

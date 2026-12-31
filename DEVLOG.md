@@ -415,3 +415,15 @@ P133 is written, which finishes the field. It changed from "Not proven yet" to "
 **What settled it:** the paper's results table. Two of the eight are marked as failed, and the text calls a third, the dice roller, non-compliant. The chip matched the simulations, mistakes included.
 
 **Lesson:** matching a simulation isn't the same as doing the job. Look up each item in the results table.
+
+## 2026-12-30: last five stories in Government
+
+P059, P060, P061, P062 and P064 are written, which finishes the field. P059 changed from "Not proven yet" to "Needs improvement". 77 of 271 stories are done.
+
+**What broke:** a P059 draft said the calls that staff had to answer rose 25% in the month a 911 center's bot was switched off, and offered it as the best clue that the bot works.
+
+**First diagnosis:** a clean on/off test. The second rater, the writer and the main session all read the 25% in the center's report and accepted it.
+
+**What settled it:** the fact checker redid the sum from the table in the same report. Calls went from 26,800 in August to 30,000 in September, which is 16% more a day. The report never says what the 25% is compared with.
+
+**Lesson:** three people reading the same sentence isn't three checks. Redo the number from the table.

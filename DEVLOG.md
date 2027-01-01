@@ -863,3 +863,7 @@ Not a defect. On Arya's go, P123 now lists "Current (formerly Crete Professional
 ## 2027-01-01: six sensitive details settled
 
 Not a defect. Arya decided all six. P234 no longer links the GitHub profile of the person whose code had a security hole, though it still links the public code page. P185 now warns in its first paragraph that some linked news reports describe disturbing content. Four stories didn't change: P067 gets no crisis line note, P274 and P138 keep the names of people who spoke to reporters, including the son's name in P274, and P278 still leaves out the charges against Govini's founder.
+
+## 2027-01-01: the About page names Claude
+
+Not a defect. On Arya's go, the About page now says the AI used for research and writing was mainly Claude, that Anthropic makes it, and that some of the studies tested Claude models or had Anthropic staff among their authors. The stories stay as they are.

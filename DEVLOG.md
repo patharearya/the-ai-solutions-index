@@ -641,3 +641,15 @@ P038, P103, P237, P030, P159 and P094 are written. P030 changed from "Not proven
 **What settled it:** the checker read the paper's methods. The car's own software never changed. The team trained a separate add-on that takes over only near danger, and compared the same car with it and without it.
 
 **Lesson:** before writing what a test shows, write down what was trained, what was added and what the two sides of the comparison were.
+
+## 2026-12-31: fifth batch in Health & biotech
+
+P006, P022, P068, P073, P223 and P235 are written. Three labels changed: P073 and P235 up to Needs improvement, and P068 down to Not proven yet. 202 of 271 stories are done.
+
+**What broke:** the P006 draft said AI picked drug targets that worked in 2 of 3 tries, and gave no comparison with people.
+
+**First diagnosis:** the second rater said the same paper tested a scientist's two picks and both failed. The writer looked, couldn't find it, and recorded that the paper didn't say so.
+
+**What settled it:** the checker opened the paper and found "inhibitors of the scientist selected targets ... did not reduce fibrosis". The editor confirmed it there.
+
+**Lesson:** "I couldn't find it" from one reader isn't proof that it's missing. When two agents disagree about what a page says, search the page for the words.

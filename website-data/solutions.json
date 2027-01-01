@@ -14,7 +14,7 @@
   "whatsUnsolved": "Proof that AI understands biology. In a 2025 Nature Methods study, seven AI models did not beat simple math at predicting what happens when genes are changed.",
   "howAIIsUsed": "AI reads scientific papers and lab data to suggest which part of the body a new drug should target, and predicts how cells will react.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Drugs from AI-first companies passed early trials more often (74% vs 52% in Phase I), but the sample is small. A 2025 study found some AI models did no better than simple math.",
+  "whyThatAnswer": "Some partial tests favor AI and others don't. In one 2025 study, seven AI models did no better than simple math at predicting how cells react. Nobody we found has followed AI-chosen and human-chosen targets into patients.",
   "startups": [
    {
     "name": "Edison Scientific",
@@ -1349,9 +1349,9 @@
   "whyTheyFallShort": "Fixing a denied claim often does not bring back all the money. Only 30% of providers recover 80% or more of denied revenue, and 53% say errors in their claims are rising.",
   "whyNow": "Denials stay high: 40% of providers have at least 10% of claims denied, about the same as 2025 and up from 31% in 2022. Only 9% use AI for claims, but 64% plan to invest in it.",
   "whatsUnsolved": "Knowing why claims are denied. The most common reason insurers report is simply \"other\" (36%). Patients appeal fewer than 1% of denials.",
-  "howAIIsUsed": "AI checks claims for mistakes before they are sent, and writes appeals when an insurer says no.",
+  "howAIIsUsed": "AI checks claims for mistakes before they are sent, points out which denials to chase, and helps prepare appeals or corrected claims.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Many billing teams now use AI, but 53% say claim errors are rising and only 30% recover most denied money.",
+  "whyThatAnswer": "We found no outside test showing that these tools get more claims paid than billing staff do. A hospital system's own tool came with more overturned denials, but rules and processes changed at the same time.",
   "startups": [
    {
     "name": "Candid Health",
@@ -1630,9 +1630,9 @@
   "whyTheyFallShort": "The strain is growing. In 2026, 41% of sites named complexity as their top problem, up from 35% a year before.",
   "whyNow": "Few sites have tools yet. Only 16% have started using AI or automation, so there is room for new products.",
   "whatsUnsolved": "Simpler trials. Better tools can speed up the work, but drug companies decide how complex each trial is.",
-  "howAIIsUsed": "AI tools take on routine site work, like copying data from health records and screening patients. Much of the strain comes from staffing and complex trials, which AI doesn't fix.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "These tools are new, and 41% of sites named trial complexity as their top problem in 2026.",
+  "howAIIsUsed": "AI reads patients' medical records against a trial's rules to find people who may qualify, contacts them and books visits. It can also score colonoscopy videos. Much of the strain comes from staffing and complex trials, which AI doesn't fix.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one hospital system's trial, AI helped staff find more eligible patients in the same hours. Another test found no time saved, and none showed that a site could run more trials.",
   "startups": [
    {
     "name": "Iterative Health",
@@ -2427,9 +2427,9 @@
   "whyTheyFallShort": "Gaps persist even as testing grows. An ASCO study found only 39.5% of community-practice patients were tested for all 13 recommended biomarkers.",
   "whyNow": "Sequencing costs fell and more targeted drugs exist, so finding the right mutation matters more than ever.",
   "whatsUnsolved": "Whether AI-made tumor reports lead to better treatment choices and longer survival in trials.",
-  "howAIIsUsed": "AI models combine a tumor's DNA and RNA data with immune measurements to flag actionable mutations and rank likely treatments for the oncologist.",
+  "howAIIsUsed": "Some AI reads a picture of the tumor tissue and predicts a mutation before the genetic test is done. Other AI works on a finished test: it estimates which immune cells are in the tumor and suggests matching treatments and trials (BostonGene).",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Evidence comes mainly from company-backed studies. AI does not fix the biggest gaps, such as tests never ordered or too little tissue.",
+  "whyThatAnswer": "AI can often guess a mutation from a tissue slide, and it can help read a finished test. We found no test showing that either one gets more lung cancer patients the right drug.",
   "startups": [
    {
     "name": "BostonGene",
@@ -2625,9 +2625,9 @@
   "whyTheyFallShort": "Posted prices can be incomplete. A federal watchdog said in 2024 that the government did not know if hospital price data was complete or correct.",
   "whyNow": "New rules started in 2026 and ask for more detail. Enforcement is still light. One hospital was fined in the first half of the year.",
   "whatsUnsolved": "Prices patients can really use. KFF, a health research group, said in October 2026 that problems in how hospitals report still make prices hard to compare.",
-  "howAIIsUsed": "Machine learning cleans up and matches the messy price files hospitals and insurers post, so people can search and compare them.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "AI can organize the files, but a federal watchdog says the posted prices themselves may be incomplete or wrong.",
+  "howAIIsUsed": "Machine learning sorts out the insurer and plan names in the messy price files that hospitals and insurers post, so prices can be searched and compared (Turquoise). Handl's public pages say little about whether AI does its cleaning.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "AI can clean up price files and answer questions from them, but we found no outside test of whether that gets people closer to what they will really pay.",
   "startups": [
    {
     "name": "Turquoise Health",
@@ -2650,8 +2650,8 @@
     "latestKnownRound": {
      "amountUSD": 14200000,
      "round": "Series A",
-     "leadInvestor": null,
-     "otherInvestors": "Arthur Ventures, Syndra Capital Partners, Mucker Capital, Riverfront Ventures, Digital Health Venture Partners, Boutique Venture Partners",
+     "leadInvestor": "Arthur Ventures",
+     "otherInvestors": "Syndra Capital Partners, Mucker Capital, Riverfront Ventures, Digital Health Venture Partners, Boutique Venture Partners",
      "date": "Jan 13, 2026",
      "source": "https://www.cbinsights.com/company/handl-health/financials",
      "whatTheFigureIs": "Latest round"
@@ -2707,6 +2707,13 @@
     "link": "https://www.leadersedge.com/wp-content/uploads/2023/08/0923_Feature_Corralling-Health-Pricing-Data_Chart-2.pdf",
     "date": "Sep 2023",
     "type": "Industry survey"
+   },
+   {
+    "supports": "Handl Health's $14.2 million Series A, led by Arthur Ventures",
+    "publisher": "HIT Consultant",
+    "link": "https://hitconsultant.net/2026/02/27/handl-health-raises-14m-series-a-employer-sponsored-insurance/",
+    "date": "Feb 27, 2026",
+    "type": "News"
    }
   ],
   "dealroomMaps": [
@@ -4289,9 +4296,9 @@
   "whyTheyFallShort": "Implant infections often need repeat surgeries, and the antibiotic pipeline is thin because new antibiotics earn little money.",
   "whyNow": "AI can now design and screen huge numbers of peptide variants on a computer, and nonprofit funders like CARB-X back new antibiotics.",
   "whatsUnsolved": "Whether AI-designed peptide antibiotics succeed in large pivotal trials.",
-  "howAIIsUsed": "Machine learning predicts which engineered peptide sequences will kill resistant bacteria and break through biofilms while staying safe, so fewer candidates need lab testing.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Peptilogics' lead drug is in a Phase 2/3 trial; the 13 of 14 patient early result is company reported, from a small study.",
+  "howAIIsUsed": "AI designs new peptides, or ranks which ones and which ordinary chemicals to test first, so fewer need lab testing. ArrePath ranks small molecules. Peptilogics has an AI platform, but its lead drug came before it.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI-designed peptides killed resistant bacteria in dishes and mice, in tests by the labs that built the tools. None has been shown to cure a patient, and the implant drug furthest along wasn't shown to be designed by AI.",
   "startups": [
    {
     "name": "Peptilogics",

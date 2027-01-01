@@ -9150,7 +9150,7 @@
   "whatsUnsolved": "Independent proof. Startups say they catch most design errors, but we have not found an outside study confirming it. Estimates of the total cost also vary widely between studies.",
   "howAIIsUsed": "AI checks building drawings for missing details, clashes and code problems before construction starts.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "There are no outside studies yet showing fewer costly changes, and 80% of contractors in 2026 said drawings are getting worse.",
+  "whyThatAnswer": "The catch rates come from the companies, with no method given. We found no outside test of either product, and nobody has shown fewer costly changes on buildings checked this way.",
   "startups": [
    {
     "name": "LightTable",
@@ -10185,9 +10185,9 @@
   "whyTheyFallShort": "Empty miles went up in 2024 and were still high in 2025, even though load matching apps have been around for years.",
   "whyNow": "Waste hurts more when costs rise. Running a truck cost a record $2.336 per mile in 2025, up 3.4% from the year before.",
   "whatsUnsolved": "Filling trucks that are only partly full. Empty mile counts miss these trips, and we found no strong public data on how common they are.",
-  "howAIIsUsed": "AI agents talk to carriers by phone, email and text, learn where trucks are headed and match them with loads.",
+  "howAIIsUsed": "AI agents talk to carriers by phone, email and text, learn where trucks are headed and match them with loads. Other AI pools shipments to fill trailers that are only partly full.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "AI agents now handle tens of thousands of loads a day, but empty miles stayed high in 2025.",
+  "whyThatAnswer": "FleetWorks says its AI agents handle more than 30,000 loads a day, but that doesn't count loads booked or empty miles saved. We found no outside test of empty miles for either startup.",
   "startups": [
    {
     "name": "Flock Freight",
@@ -10890,7 +10890,7 @@
   "whatsUnsolved": "Independent proof that AI driver scoring and feedback cut crashes, not just risky behaviors measured by the app.",
   "howAIIsUsed": "AI reads motion sensors in phones, cars and dashcams to detect phone handling, hard braking and speeding, then scores drivers and sends feedback and rewards to change habits.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Programs are widely used by insurers, but the 35% drop in phone distraction and crashes-prevented estimates come from Cambridge Mobile Telematics, not independent studies.",
+  "whyThatAnswer": "In two randomized trials, feedback with goals or money cut handheld phone use by about 15% to 28%. A third trial, on Cambridge Mobile Telematics' platform, found no change in handheld use. None of them measured crashes.",
   "startups": [
    {
     "name": "Cambridge Mobile Telematics",
@@ -11066,7 +11066,7 @@
   "topic": "Self-driving and mobility",
   "rankInTopic": 1,
   "problem": "Self-driving cars get confused by rare situations",
-  "whoHasIt": "Riders, families and other people on the road. In Austin, Texas, 19 cases were recorded of Waymo cars illegally passing stopped school buses.",
+  "whoHasIt": "Riders, families and other people on the road. Austin's school district alleged at least 19 cases of Waymo cars illegally passing stopped school buses.",
   "rootCause": "Roads have endless unusual situations, like school buses, floods and building work. Cars can't practice every one on real streets.",
   "currentSolutions": "Test driving, computer simulations, software updates, safety recalls, and people who help cars from far away.",
   "whyTheyFallShort": "A fix may not work the first time. Most of the recorded school bus cases happened after Waymo said it had fixed the problem.",
@@ -11074,7 +11074,7 @@
   "whatsUnsolved": "Proving a car is safe in situations nobody has tested. Many people are not convinced: in 2025, only 13% of US drivers trusted self-driving cars.",
   "howAIIsUsed": "AI simulation tools create millions of rare and dangerous situations, like school buses or odd road layouts, to train and test self-driving software safely.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Waymo cars kept illegally passing stopped school buses in Austin even after the company said it fixed the problem, and federal investigators opened a review.",
+  "whyThatAnswer": "Teams testing their own methods found that training in simulation made driving software safer, mostly on computers or a test track. We found no outside test of Applied Intuition's or Zeromatter's tools, and little proof from public roads.",
   "startups": [
    {
     "name": "Applied Intuition",
@@ -11617,9 +11617,9 @@
   "whyTheyFallShort": "The switch is slow. Ships able to use cleaner fuels made up only 9.4% of the world fleet by size in 2026, and being able to use them does not mean they do.",
   "whyNow": "Global rules keep slipping. In December 2026, countries again failed to adopt a plan to limit and charge for ship emissions. They now aim to adopt one in October 2027.",
   "whatsUnsolved": "Which fuel will win. Without clear rules, companies are unsure what to buy. Cleaner-fuel ships fell from about 50% of new order tonnage in 2024 and 2025 to about 46% in 2026.",
-  "howAIIsUsed": "AI learns how each ship burns fuel and suggests the best route and speed for the weather, which cuts fuel and emissions. Cleaner fuels and electric ships don't use AI.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The accuracy and savings numbers come from the companies, not outside studies.",
+  "howAIIsUsed": "AI learns how each ship burns fuel and suggests the best route and speed for the weather, which cuts fuel and emissions. Cleaner fuels and batteries cut emissions without AI.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "A small trial on one ferry, run by the tool's own builders, measured real fuel savings. It tested an engine power setting, not route or speed advice. We found no outside check of fuel saved by Bearing.ai or Fleetzero.",
   "startups": [
    {
     "name": "Fleetzero",
@@ -11920,7 +11920,7 @@
   "whatsUnsolved": "Independent proof that AI agents improve renter service and don't make it harder to reach a person, plus fair-housing checks on AI answers.",
   "howAIIsUsed": "AI agents answer renter calls, texts and emails, book tours, handle renewals and log maintenance requests in the property system, passing hard cases to staff.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Claims of 40% fewer leasing hours come from EliseAI. We found no independent study of AI leasing agents.",
+  "whyThatAnswer": "The results come from EliseAI and its partners, and renters chose for themselves whether to use the AI. We found no independent study of AI agents that answer renters.",
   "startups": [
    {
     "name": "EliseAI",
@@ -11929,8 +11929,8 @@
     "latestKnownRound": {
      "amountUSD": 350000000,
      "round": null,
-     "leadInvestor": "Andreessen Horowitz, Bessemer Venture Partners and Ontario Teachers' Pension Plan (co-led)",
-     "otherInvestors": "Sapphire Ventures, Navitas Capital, others",
+     "leadInvestor": "Andreessen Horowitz and Bessemer Venture Partners (co-led)",
+     "otherInvestors": "Ontario Teachers' Pension Plan, Sapphire Ventures, Navitas Capital, others",
      "date": "Sep 29, 2026",
      "source": "https://fortune.com/2026/09/29/elise-ai-4-billion-valuation-funding-round-housing-unicorn-andreessen-bessemer/",
      "whatTheFigureIs": "Latest round"

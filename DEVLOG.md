@@ -629,3 +629,15 @@ P149, P256, P121, P135, P285 and P160 are written. P256 and P160 changed from "N
 **What settled it:** the checker read the researcher's own later account. The lawyers sometimes remembered more documents than the search had found, and still finished believing they had 75%.
 
 **Lesson:** a wrong estimate doesn't show what people felt. Look for what they said.
+
+## 2026-12-31: first new batch in Construction, real estate & logistics
+
+P038, P103, P237, P030, P159 and P094 are written. P030 changed from "Not proven yet" to "Needs improvement". 196 of 271 stories are done.
+
+**What broke:** the P094 draft said simulation training cut a self-driving car's estimated crash rate by 90.1% "compared with the same car's software before training".
+
+**First diagnosis:** the draft took the paper's with-and-without comparison as before-and-after training of the car's own software.
+
+**What settled it:** the checker read the paper's methods. The car's own software never changed. The team trained a separate add-on that takes over only near danger, and compared the same car with it and without it.
+
+**Lesson:** before writing what a test shows, write down what was trained, what was added and what the two sides of the comparison were.

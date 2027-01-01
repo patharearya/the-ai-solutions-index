@@ -795,3 +795,15 @@ P246, P016, P273, P115, P141 and P283 are written. P273 and P283 changed from "N
 **Lesson:** before writing "nothing compares", reread the sources already in the story for the other half of the comparison.
 
 **Also fixed:** `blind_entry.py` refused P283 because a source's web address contains the word "supports". It now looks for field names only, and it still stops a real leak.
+
+## 2027-01-01: the last three stories from Energy, climate & materials
+
+P019, P153 and P138 are written. P138 changed from "Not proven yet" to "Needs improvement". 269 of 271 stories are done, and the other two (P196 and P287) were skipped earlier.
+
+**What broke:** the P138 draft opened on a PG&E email about sparking the day before the Camp Fire, and left the utility's denial standing as one side's word.
+
+**First diagnosis:** a fair account of a dispute, since the first-day reports had both sides.
+
+**What settled it:** a newspaper report from days later that had the email itself. It was about a different line from the one linked to the fire, as PG&E had said.
+
+**Lesson:** when a story rests on a disputed claim, search for later reporting before presenting it as open.

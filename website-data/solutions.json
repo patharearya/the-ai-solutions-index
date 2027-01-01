@@ -13687,7 +13687,7 @@
   "whatsUnsolved": "Getting fixes done. In the same 151 buildings, only 69 made some or all of the suggested changes. Typical savings were 12% a year.",
   "howAIIsUsed": "AI learns how a building heats and cools and adjusts the system on its own, and spots broken equipment.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In an Oak Ridge lab field test, AI control used 21% less heating and cooling energy than the best standard control. But a 2011 government page said 87% of smaller buildings lacked the control systems AI needs.",
+  "whyThatAnswer": "In the more reliable field tests, smart controls, not all of them AI, saved about 15% of energy on average. Savings varied a lot, and in one government test, comfort complaints rose. We found no outside test of these two startups.",
   "startups": [
    {
     "name": "Runwise",
@@ -14733,7 +14733,7 @@
   "whatsUnsolved": "Field proof at commercial scale that AI-guided bioleaching raises copper recovery enough to pay off.",
   "howAIIsUsed": "AI models use ore and site data to choose and tune microbe mixes that pull copper out of low-grade rock, and adjust them as conditions change.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results so far are lab tests with BHP and early field trials. We found no independent study of commercial-scale results.",
+  "whyThatAnswer": "Results so far are the company's own lab tests with BHP's ore. A first test at a mine had begun by December 2026, and we found no results from it.",
   "startups": [
    {
     "name": "Endolith",
@@ -15716,9 +15716,9 @@
   "whyTheyFallShort": "Burying lines costs a lot and takes years. Power shutoffs leave people without electricity. Crews can't check every pole often enough.",
   "whyNow": "Low-cost sensors with AI built in can now sit on each pole and report problems in seconds. Fire seasons are longer and utilities face huge lawsuits.",
   "whatsUnsolved": "Outside proof that sensors prevent fires, not just find faults, and money to put them on enough poles to matter.",
-  "howAIIsUsed": "AI in sensors on each pole learns the normal sound and motion of the lines, then spots sparks, broken parts or tree contact and tells the utility right away.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results come from Gridware and its utility customers. We found no independent study showing fewer fires.",
+  "howAIIsUsed": "AI in sensors on each pole watches sound and movement for anything unusual, such as a branch on the line, and alerts the utility. Other AI reviews inspection photos for damaged parts.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Sensors on poles have caught real hazards. PG&E credits them with stopping very few fires, and the one study that compared fires was paid for by Gridware.",
   "startups": [
    {
     "name": "Gridware",

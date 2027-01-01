@@ -5684,15 +5684,15 @@
   "topic": "CFO and accounting software",
   "rankInTopic": 4,
   "problem": "Budgets and forecasts go out of date quickly",
-  "whoHasIt": "Finance teams and the leaders who rely on them. In a 2026 survey of 475 finance workers, only 29% felt confident planning more than six months ahead, down from 39%.",
+  "whoHasIt": "Finance teams and the leaders who rely on them. In a 2026 survey of 475 finance workers, only 29% could plan with high confidence more than six months ahead, down from 39%.",
   "rootCause": "The data is scattered and often poor. Only 11% of teams can see key data in real time or close to it.",
   "currentSolutions": "Spreadsheets, planning software, forecasts updated through the year, and AI that pulls data together and builds forecasts.",
   "whyTheyFallShort": "Most time goes to preparing data. Teams spend 47% of their time on work like collecting and checking it, and 32% on advice and insight.",
   "whyNow": "Conditions change faster than budgets. A separate survey found that a budget still takes 8.7 weeks on average, about the same as three years before.",
   "whatsUnsolved": "Good data comes first. Only 12% of teams use machine learning to forecast, and just 19% rate their data as advanced or better.",
   "howAIIsUsed": "AI agents connect to a company's finance systems, collect the data and build forecasts and reports from plain-English questions.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Large companies use these tools, but there is no outside data yet on whether forecasts get more accurate.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Microsoft's own older machine learning often beat its finance team's forecasts, but other studies favored people or simpler methods. We found no outside test of Aleph, Concourse or other current budgeting agents.",
   "startups": [
    {
     "name": "Aleph",
@@ -6500,6 +6500,13 @@
     "link": "https://www.businesswire.com/news/home/20260319361833/en",
     "date": "Mar 19, 2026",
     "type": "Company announcement"
+   },
+   {
+    "supports": "The FTC received over 2.6 million Do Not Call complaints in fiscal 2025",
+    "publisher": "Federal Trade Commission",
+    "link": "https://www.ftc.gov/reports/national-do-not-call-registry-data-book-fiscal-year-2025",
+    "date": "Dec 2025",
+    "type": "Government"
    }
   ],
   "dealroomMaps": []
@@ -7263,8 +7270,8 @@
   "whyNow": "Machine learning can use more data with explanation tools, and credit unions are adopting AI underwriting.",
   "whatsUnsolved": "Independent evidence that AI models approve more qualified minority borrowers without raising defaults.",
   "howAIIsUsed": "Machine learning models weigh many more credit factors than a standard score, while built-in tools measure how each factor affects approval gaps between groups so lenders can reduce bias.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Approval gains and fairness results are reported by Zest AI and its lender clients; we found no independent study.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "On saved records, machine learning approved more Black and Hispanic applicants, but the gap with White applicants shrank only about 1 point. We found no independent test of Zest AI by name.",
   "startups": [
    {
     "name": "Zest AI",
@@ -7289,8 +7296,8 @@
      "round": null,
      "leadInvestor": "Truist Ventures, Zeal Capital Partners",
      "otherInvestors": "Mendon Venture Partners, The 98, FIS",
-     "date": "Apr 19, 2023",
-     "source": "https://www.bankingdive.com/news/fintech-stratyfy-10m-ai-bias-fair-lending-truist-ventures/648110/",
+     "date": "Mar 29, 2023",
+     "source": "https://www.prnewswire.com/news-releases/stratyfy-raises-10-million-to-advance-ai-driven-lending-solutions-301784178.html",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -7353,9 +7360,9 @@
     "type": "News"
    },
    {
-    "supports": "Zest AI closed another round in November 2025, led by credit unions that are its customers, with no amount given",
+    "supports": "Zest AI closed another round in November 2025, led by four credit unions and Citi, with no amount given",
     "publisher": "Zest AI",
-    "link": "https://www.zest.ai/?p=3493",
+    "link": "https://www.zest.ai/press-room/zest-ai-secures-strategic-investment-from-customers-in-oversubscribed-round",
     "date": "Nov 4, 2025",
     "type": "Company announcement"
    },
@@ -11533,15 +11540,15 @@
   "topic": "Self-driving and mobility",
   "rankInTopic": 4,
   "problem": "Bad weather makes it hard for cars to see",
-  "whoHasIt": "Everyone on the road. Bad weather or wet and icy roads play a part in about 12% of US crashes, and about 3,800 deaths a year.",
+  "whoHasIt": "Everyone on the road. Rain, snow, fog and other bad weather are present in about 12% of US crashes, and about 3,800 deaths a year.",
   "rootCause": "Each sensor has a weak spot.",
   "currentSolutions": "Using several kinds of sensors together, weather alerts, slowing down, and pausing service when storms come.",
   "whyTheyFallShort": "Pausing leaves riders without a ride. Waymo stopped service in six cities in May 2026 after storms and floods.",
   "whyNow": "Regulators are watching. Waymo recalled nearly 3,800 cars in 2026 after one drove into flood water in San Antonio.",
   "whatsUnsolved": "Sensors that see clearly in any weather at a low price. Even then, a car has to know when a road is not safe to drive on.",
-  "howAIIsUsed": "AI combines radar, cameras and lidar so the car gets a fuller picture, and new AI radar helps tell objects apart.",
+  "howAIIsUsed": "AI combines radar, cameras and lidar so the car gets a fuller picture, and can learn to pick out objects from raw radar signals.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Each sensor still has weak spots, and Waymo paused service in six cities in May 2026 after storms and floods.",
+  "whyThatAnswer": "On recorded drives, adding radar or combining sensors with AI often finds more cars in snow and rain, but gains in fog are small and nobody has shown safer driving on the road.",
   "startups": [
    {
     "name": "Teradar",
@@ -11563,18 +11570,18 @@
     "foundOnDealroomMap": true,
     "latestKnownRound": {
      "amountUSD": null,
-     "round": "Series B",
+     "round": "Investment from NXP",
      "leadInvestor": null,
-     "otherInvestors": "Hyundai Mobis",
-     "date": "Jan 27, 2022",
-     "source": "https://prnewswire.co.uk/news-releases/automotive-industry-endorsement-for-zendar-s-software-defined-radar-as-hyundai-mobis-joins-start-up-s-series-b-funding-round-832965557.html",
+     "otherInvestors": "NXP Semiconductors",
+     "date": "Nov 2, 2023",
+     "source": "https://www.eenewseurope.com/en/nxp-backs-zendar-for-4d-radar/",
      "whatTheFigureIs": "Not disclosed"
     }
    }
   ],
   "keyFindings": [
    {
-    "finding": "Bad weather or wet and icy roads play a part in about 12% of US crashes and 3,800 deaths a year",
+    "finding": "Rain, snow, fog and other bad weather are present in about 12% of US crashes and 3,800 deaths a year",
     "publisher": "Federal Highway Administration",
     "link": "https://ops.fhwa.dot.gov/weather/roadimpact.htm"
    }
@@ -11614,6 +11621,13 @@
     "link": "https://www.abiresearch.com/research-highlight/imaging-radar-potential-to-undercut-lidar-for-autonomous-driving",
     "date": null,
     "type": "Research"
+   },
+   {
+    "supports": "NXP invested in Zendar, amount not disclosed",
+    "publisher": "eeNews Europe",
+    "link": "https://www.eenewseurope.com/en/nxp-backs-zendar-for-4d-radar/",
+    "date": "Nov 2, 2023",
+    "type": "News"
    }
   ],
   "dealroomMaps": [
@@ -15104,8 +15118,8 @@
   "whyNow": "US demand for low-carbon aluminum is rising, and AI can now identify alloys from sensor data at high speed.",
   "whatsUnsolved": "Independent data on sorting accuracy at full scale, and how much US scrap is kept from export.",
   "howAIIsUsed": "AI models read data from cameras, lasers and X-ray sensors to identify each scrap piece's alloy and direct machines to sort it at high speed.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Sortera is expanding, but its accuracy figures come from the company. We found no independent test at full scale.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one small outside test, machine learning sorted mixed scrap into three groups and two met every target once melted. We found no outside test of Sortera, whose accuracy figures are its own.",
   "startups": [
    {
     "name": "Sortera",
@@ -15254,7 +15268,7 @@
   "rankInTopic": 2,
   "problem": "Millions of US water service lines are still lead or of unknown material, and finding them means costly digging at each home",
   "whoHasIt": "Families served by older water systems and the utilities that must replace lead pipes. EPA estimates about 4 million lead service lines, and over 24 million lines are of unknown material.",
-  "rootCause": "Records of what pipe was laid to each home decades ago are missing or wrong, and the only sure check is to dig it up.",
+  "rootCause": "Records of what pipe was laid to each home decades ago are missing or wrong, and the surest check is to see the pipe itself, which usually means digging.",
   "currentSolutions": "Digging test pits at homes, records searches, door-to-door checks, and machine learning that predicts which unknown lines are likely lead.",
   "whyTheyFallShort": "Digging everywhere is slow and expensive, and utilities face federal deadlines to find and replace lead lines.",
   "whyNow": "EPA lets utilities use approved predictive models in their inventories, and new federal rules require replacing lead lines.",

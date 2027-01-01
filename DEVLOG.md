@@ -729,3 +729,15 @@ P265 is written, and its label stays "Not proven yet". 227 of 271 stories are do
 **Lesson:** read a report's method note before using its headline number.
 
 233 of 271 stories are done.
+
+## 2027-01-01: a mixed batch from Finance, Construction and Energy
+
+P098, P184, P282, P044, P294 and P241 are written. P184, P044 and P241 changed from "Not proven yet" to "Needs improvement". 239 of 271 stories are done.
+
+**What broke:** the P282 draft said a Flint model missed 27% of dangerous pipes, and both raters had used the same number.
+
+**First diagnosis:** a plain reading of the paper, which prints "a false-negative rate of 27%".
+
+**What settled it:** the paper also gives 91.6% accuracy, a 97% true positive rate and 81% of homes flagged. Those agree only if about 3% of dangerous lines were missed and about 27% of safe ones were wrongly flagged. Read as printed, only about 19% of homes would have been flagged.
+
+**Lesson:** work a study's error rates through against its own accuracy and counts before quoting one. Two raters agreeing doesn't help when they read the same line.

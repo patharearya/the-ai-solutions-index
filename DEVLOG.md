@@ -741,3 +741,7 @@ P098, P184, P282, P044, P294 and P241 are written. P184, P044 and P241 changed f
 **What settled it:** the paper also gives 91.6% accuracy, a 97% true positive rate and 81% of homes flagged. Those agree only if about 3% of dangerous lines were missed and about 27% of safe ones were wrongly flagged. Read as printed, only about 19% of homes would have been flagged.
 
 **Lesson:** work a study's error rates through against its own accuracy and counts before quoting one. Two raters agreeing doesn't help when they read the same line.
+
+## 2027-01-01: the last three stories in AI agents & business software
+
+P163, P286 and P161 are written, and all three labels went from "Not proven yet" to "Needs improvement". 242 of 271 stories are done.

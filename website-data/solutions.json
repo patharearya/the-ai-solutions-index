@@ -20896,9 +20896,9 @@
   "whyTheyFallShort": "Robo-advisors only handle investing, not taxes or estates. Flat-fee planners are hard to find. Asset-based fees price out many households.",
   "whyNow": "AI can now analyze a household's taxes, cash flow and investments and answer planning questions in seconds, cutting the human hours each client needs.",
   "whatsUnsolved": "Independent proof that AI-assisted advice is accurate and leaves clients better off, plus clear rules on AI advice from regulators.",
-  "howAIIsUsed": "AI analyzes a household's taxes, cash flow, investments and estate plans and answers questions, while certified planners review the advice, so one firm can serve more households for a flat fee.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Range's growth figures are its own. We found no independent study showing AI-assisted planning gives advice as good as a traditional adviser.",
+  "howAIIsUsed": "AI analyzes a household's spending, investments, taxes and goals and answers questions. Some answers reach the customer without a professional checking them first. Human planners are included at Range and cost extra at Origin.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests with made-up clients and simulations, general AI models gave mostly suitable advice but leaned too hard on stated risk tolerance. No study followed real households to see if they ended up better off. We found no outside test of Range or Origin.",
   "startups": [
    {
     "name": "Range",
@@ -20964,6 +20964,13 @@
     "link": "https://www.investmentnews.com/advisor-tech/origin-debuts-low-fee-ai-robo-planner-that-still-wont-threaten-human-advisors/264739",
     "date": "Jan 7, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Following an AI model's advice would move people toward what economists usually recommend, in a simulation",
+    "publisher": "arXiv (Choukhmane and others)",
+    "link": "https://arxiv.org/abs/2608.01607",
+    "date": "2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -21903,20 +21910,20 @@
   "whyNow": "Language models trained on patents can now draft claims, search millions of documents and map them to products.",
   "whatsUnsolved": "Whether AI drafting improves patent quality or just adds more applications. It doesn't cut the patent office's own backlog, where a first decision takes over 20 months.",
   "howAIIsUsed": "AI drafts patent applications, searches prior art and checks products against patent claims for attorneys; it speeds the applicant's side but does not cut the patent office backlog.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Early product; we found no independent study of quality or time saved.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one trial, patent lawyers using a tool Google built wrote better test drafts, but the time saved was small and self-timed. We found no good independent proof that AI saves time on searching, and no outside test of Patlytics or Solve Intelligence.",
   "startups": [
    {
     "name": "Patlytics",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 14000000,
-     "round": "Series A",
-     "leadInvestor": "Next47",
-     "otherInvestors": "Gradient Ventures, 8VC, Alumni Ventures, Liquid 2 Ventures, Myriad Venture Partners",
-     "date": "Feb 24, 2025",
-     "source": "https://techcrunch.com/2025/02/24/patlytics-raises-14m-series-a-funding-for-its-patent-analytics-platform",
+     "amountUSD": 40000000,
+     "round": "Series B",
+     "leadInvestor": "SignalFire",
+     "otherInvestors": null,
+     "date": "Apr 8, 2026",
+     "source": "https://www.patlytics.ai/news/patlytics-raises-40-million-series-b",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -21977,6 +21984,20 @@
     "link": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/solve-intelligence-raises-40m-series-b-to-transform-the-200b-pat-1117878",
     "date": "Dec 2025",
     "type": "Company announcement"
+   },
+   {
+    "supports": "Patlytics: $40M Series B led by SignalFire",
+    "publisher": "Patlytics",
+    "link": "https://www.patlytics.ai/news/patlytics-raises-40-million-series-b",
+    "date": "Apr 8, 2026",
+    "type": "Company announcement"
+   },
+   {
+    "supports": "Patent lawyers using a Google-built AI tool wrote better test drafts in a randomized trial of 133 lawyers; small, self-timed time saving",
+    "publisher": "MIT Economics (Autor and others)",
+    "link": "https://economics.mit.edu/sites/default/files/2026-10/Does%20AI%20Assistance%20Enhance%20or%20Erode%20Expertise%20Evidence%20from%20a%20Three-Month%20Field%20Experiment%20in%20Patent%20Drafting.pdf",
+    "date": "Oct 7, 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -22236,8 +22257,8 @@
   "whyNow": "AI voice cloning and lip-sync can now turn one video into many languages in minutes while keeping the speaker's own voice.",
   "whatsUnsolved": "Independent tests of AI translation quality, proof it lifts sales, and clear consent rules for cloning a person's voice and face.",
   "howAIIsUsed": "AI translates what a speaker says, clones their voice in the new language, and changes their lip movements to match, turning one marketing video into many languages.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Adoption is large, but we found no independent study showing AI-translated videos raise sales. Voice cloning also raises consent and deepfake concerns.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In small tests, AI cut voice-over time sharply when people checked the work, but viewers found HeyGen's versions less natural than human ones. We found no independent test of sales, and no outside test of Captions.",
   "startups": [
    {
     "name": "HeyGen",
@@ -22310,6 +22331,20 @@
     "link": "https://techcrunch.com/2026/03/24/mirage-raises-75m-to-continue-building-models-for-its-ai-video-editing-app-captions/",
     "date": "Mar 24, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Viewers found HeyGen's translated videos less natural than human versions in two online experiments",
+    "publisher": "Journal of International Marketing (Wahid and others)",
+    "link": "https://jyx.jyu.fi/bitstreams/b03f9f1f-cc05-4832-a1bd-fffd97a25148/download",
+    "date": "Dec 2025",
+    "type": "Research"
+   },
+   {
+    "supports": "Voice-over took 27 hours per language by hand and 7 on one AI platform with people checking",
+    "publisher": "MT Summit 2025 (Mondello and others)",
+    "link": "https://aclanthology.org/2025.mtsummit-2.1.pdf",
+    "date": "2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [

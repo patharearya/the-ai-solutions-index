@@ -9373,7 +9373,7 @@
   "whatsUnsolved": "Seeing everything. Researchers say camera systems still struggle when objects block the view, and still need manual work.",
   "howAIIsUsed": "360-degree cameras record the site, and AI compares the photos to the plans to show what is done and what is behind.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Studies note camera systems still miss things hidden from view, and most progress checks are still done by hand.",
+  "whyThatAnswer": "In research tests on a few sites, software measured outside walls and large surfaces closely but missed nearly all the pipes in one. None of them tested OpenSpace or Track3D, and we found no study showing fewer delays.",
   "startups": [
    {
     "name": "OpenSpace",
@@ -10409,13 +10409,13 @@
   "topic": "Logistics and supply chain",
   "rankInTopic": 4,
   "problem": "Online returns cost stores a lot of money",
-  "whoHasIt": "Stores, online sellers and the warehouses that handle returns. US retailers expected $849.9 billion of goods to come back in 2025, or 15.8% of sales.",
+  "whoHasIt": "Stores, online sellers and the warehouses that handle returns. US retailers expected $849.9 billion of goods, bought in stores and online, to come back in 2025, or 15.8% of sales.",
   "rootCause": "Shoppers can't try items before they buy online, and 82% say free returns matter when they shop. About 19.3% of online sales were expected to come back.",
   "currentSolutions": "Return portals, drop-off counters, return fees, software that checks returned items, and AI that looks for fraud.",
   "whyTheyFallShort": "Some returns are dishonest. Retailers said about 9% of all returns were fraud, even though 85% said they use AI to fight it.",
   "whyNow": "Stores want to fix this. In the 2025 survey, 64% of sellers said improving returns in the next six months was a priority.",
   "whatsUnsolved": "Stopping returns before they happen. Both startups mostly make returns easier to handle after a shopper decides to send something back.",
-  "howAIIsUsed": "AI checks returned items and flags returns that look like fraud.",
+  "howAIIsUsed": "AI scores return requests for signs of fraud before a store approves them, so staff can take a closer look at the risky ones.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "The only results come from sellers and one customer. We found no outside test comparing AI return checks with the usual checks.",
   "startups": [
@@ -11002,21 +11002,21 @@
   "whyNow": "Cities already have many traffic cameras, AI can now detect road users in video, and USDOT is funding intersection safety systems.",
   "whatsUnsolved": "Whether AI near-miss data leads to fixes that measurably cut crashes, shown in independent before-and-after studies.",
   "howAIIsUsed": "AI analyzes video from existing traffic cameras to detect cars, people and bikes, flag near misses and red-light running, and predict conflicts so agencies can act.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Derq won a USDOT challenge and contract, but we found no published study showing fewer crashes after deployment.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside reviews, people confirmed from about 6% to under half of the software's near-miss flags. A Nevada agency testing Derq and others reported nearly all were right. We found no study showing fewer crashes or injuries.",
   "startups": [
    {
     "name": "Derq",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 1500000,
-     "round": "Seed",
+     "amountUSD": null,
+     "round": "Strategic investment",
      "leadInvestor": null,
-     "otherInvestors": "Techstars (accelerator)",
-     "date": "Oct 24, 2017",
-     "source": "https://techcrunch.com/?p=1558655",
-     "whatTheFigureIs": "Latest round"
+     "otherInvestors": "e& capital, AT&T Ventures",
+     "date": "Oct 28, 2024",
+     "source": "https://en.derq.com/press-coverage/2024/10/27/derq-secures-strategic-investments-from-eamp-capital-and-att-ventures",
+     "whatTheFigureIs": "Not disclosed"
     }
    }
   ],
@@ -11054,6 +11054,13 @@
     "publisher": "Derq",
     "link": "https://en.derq.com/press-coverage",
     "date": "2026",
+    "type": "Company announcement"
+   },
+   {
+    "supports": "Derq: source for its latest investment, amount not disclosed",
+    "publisher": "Derq",
+    "link": "https://en.derq.com/press-coverage/2024/10/27/derq-secures-strategic-investments-from-eamp-capital-and-att-ventures",
+    "date": "Oct 28, 2024",
     "type": "Company announcement"
    }
   ],
@@ -11257,15 +11264,15 @@
   "topic": "Self-driving and mobility",
   "rankInTopic": 2,
   "problem": "Long-haul truck driving is hard to staff",
-  "whoHasIt": "Trucking companies, stores and drivers. At large long-haul companies, yearly driver turnover can top 90%.",
+  "whoHasIt": "Trucking companies, stores and drivers. A driver group says yearly driver turnover often tops 90% at major long-haul companies. An industry research group put it at 70.7% in 2025 for truckload companies with more than 1,000 trucks.",
   "rootCause": "Companies compete on price, so pay stays low, and drivers have no federal right to overtime pay. A driver group says quitting is the real issue, not a lack of drivers.",
   "currentSolutions": "Higher pay, bonuses, driver schools, shorter routes, and driverless trucks on some routes.",
   "whyTheyFallShort": "New drivers often quit. Only about half of new driving school graduates make it past six months.",
-  "whyNow": "Driver shortage returned to the trucking industry's top 10 worries in 2026. In December 2026, a driverless truck hauled goods for Ikea between Dallas and Houston.",
+  "whyNow": "Driver shortage returned to the trucking industry's top 10 worries in 2026. In December 2026, driverless trucks began daily runs for Ikea between Dallas and Houston.",
   "whatsUnsolved": "Better jobs for drivers. Driverless trucks run only on certain routes, and they raise questions about safety and lost jobs.",
   "howAIIsUsed": "Driverless trucks, run by AI, handle some long or repeated routes, so fewer human drivers are needed for those trips.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Driverless trucks run on only a few routes so far, so it's too early to tell how much they ease the driver shortage.",
+  "whyThatAnswer": "Driverless trucks are hauling real freight, but on a few set routes, and the results come from the companies. We found no outside comparison with human drivers, and nothing showing that the trucks make driving jobs easier to fill.",
   "startups": [
    {
     "name": "Gatik",
@@ -11290,7 +11297,7 @@
      "round": "Pre-Series A",
      "leadInvestor": null,
      "otherInvestors": "Brightway Future Capital, Cherubic Ventures, EnvisionX Capital, First Star Ventures, Linear Capital, M31 Capital, Taihill Venture, Uphonest Capital, Welight Capital",
-     "date": "Sep 26, 2024",
+     "date": "Sep 27, 2024",
      "source": "https://www.businesswire.com/news/home/20240926127309/en",
      "whatTheFigureIs": "Latest round"
     }
@@ -11336,7 +11343,14 @@
     "supports": "Bot Auto: source for its funding, $20 million",
     "publisher": "Business Wire",
     "link": "https://www.businesswire.com/news/home/20240926127309/en",
-    "date": "Sep 26, 2024",
+    "date": "Sep 27, 2024",
+    "type": "News"
+   },
+   {
+    "supports": "Driverless trucks' daily Ikea runs",
+    "publisher": "Dallas Innovates",
+    "link": "https://dallasinnovates.com/kodiak-ai-starts-daily-driverless-ikea-runs-between-dallas-and-houston/",
+    "date": "Dec 16, 2026",
     "type": "News"
    }
   ],
@@ -11814,9 +11828,9 @@
   "whyTheyFallShort": "Rest records are often wrong. In a World Maritime University survey of 6,304 seafarers, 64.3% said they change their records when they work too many hours.",
   "whyNow": "The gap will grow. The industry will need about 22,750 more officers each year until 2030.",
   "whatsUnsolved": "Agreeing on how many people a ship needs. Companies scored themselves 88% on crew levels in a 2026 report, but only 49% of seafarers said their last ship had enough people to work safely.",
-  "howAIIsUsed": "AI cameras watch the bridge, deck and engine room and alert the crew and office to unsafe situations, like an extra pair of eyes for a short-staffed crew.",
+  "howAIIsUsed": "AI cameras watch the bridge, deck and engine room and alert the crew and office to unsafe situations. Other AI reads crew records and points out missing rest-hour logs and contracts ending with no replacement.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "We found no independent data on fewer incidents, and it also doesn't fix the officer shortage itself.",
+  "whyThatAnswer": "Flagged rule-breaking fell sharply on ships with ShipIn's cameras, but ShipIn did the counting and no similar ships were compared. Nothing we found shows less tired crews or fewer officers needed.",
   "startups": [
    {
     "name": "ShipIn",
@@ -11827,7 +11841,7 @@
      "round": "Series B",
      "leadInvestor": null,
      "otherInvestors": "Proofpoint Capital, HighSage Ventures, Bling Ventures, Framework Venture Partners, Tokio Marine Future Fund, Zeev Ventures, Munich Re, Hyperplane, Atinc",
-     "date": "Aug 20, 2026",
+     "date": "Aug 13, 2026",
      "source": "https://www.hyperplane.vc/insights/shipin-raises-52m-to-scale-the-ai-operating-system-for-commercial-shipping",
      "whatTheFigureIs": "Latest round"
     }
@@ -11878,7 +11892,7 @@
     "supports": "Crew levels: companies and seafarers disagree",
     "publisher": "Splash247",
     "link": "https://splash247.com/only-half-of-seafarers-say-ships-have-enough-crew/",
-    "date": "Sep 22, 2026",
+    "date": "Sep 23, 2026",
     "type": "News"
    },
    {
@@ -12280,22 +12294,22 @@
   "whyTheyFallShort": "After-hours calls often go to voicemail, and turnover is costly; RentCafe found only about 63% of renters renewed in 2025.",
   "whyNow": "AI voice agents can now handle routine calls, ask troubleshooting questions, and flag true emergencies for people.",
   "whatsUnsolved": "Independent proof that AI triage speeds repairs and improves renewals.",
-  "howAIIsUsed": "An AI maintenance engine and call center take resident calls and requests 24/7, judge how urgent each one is, help with simple fixes, and route the rest to vendors and staff.",
+  "howAIIsUsed": "An AI maintenance engine and call center take resident requests by phone, text and online at all hours, judge how urgent each one is, help with simple fixes and line up vendors. Staff handle the hard cases and approve many of the steps.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Latchel reports strong ratings across its work orders, but those are company figures and we found no independent results.",
+  "whyThatAnswer": "The results come from the companies and their customers, with no comparison group. We found no outside test of Latchel or Lula, and none of a similar tool that measured faster repairs or fewer move-outs.",
   "startups": [
    {
     "name": "Latchel",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 16700000,
+     "amountUSD": null,
      "round": null,
-     "leadInvestor": "F-Prime Capital",
-     "otherInvestors": "RiverPark Ventures, MetaProp, Bain Capital Ventures, 1984 Ventures, Hack VC",
-     "date": "Jul 27, 2022",
-     "source": "https://www.geekwire.com/2022/seattle-startup-making-it-easier-to-manage-single-family-rental-properties-raises-16-7m/",
-     "whatTheFigureIs": "Latest round"
+     "leadInvestor": null,
+     "otherInvestors": "Allegion Ventures",
+     "date": "Mar 10, 2023",
+     "source": "https://www.geekwire.com/2023/security-hardware-giant-allegion-backs-latchel-a-platform-to-manage-single-family-rental-properties/",
+     "whatTheFigureIs": "Not disclosed"
     }
    },
    {
@@ -12362,6 +12376,13 @@
     "link": "https://www.cbinsights.com/company/lula",
     "date": null,
     "type": "Company database or review site"
+   },
+   {
+    "supports": "Latchel: source for its latest investment, amount not disclosed",
+    "publisher": "GeekWire",
+    "link": "https://www.geekwire.com/2023/security-hardware-giant-allegion-backs-latchel-a-platform-to-manage-single-family-rental-properties/",
+    "date": "Mar 10, 2023",
+    "type": "News"
    }
   ],
   "dealroomMaps": [

@@ -689,3 +689,15 @@ P007, P023, P070, P074, P236 and P270 are written. One label changed: P270 went 
 **What settled it:** the fixer opened the paper. Its table says 0.57 and its text says 0.54 for the same measure, so the paper disagrees with itself. The editor confirmed both. The story now says only that this version "did worse", which is true either way.
 
 **Lesson:** a checker's replacement number needs the same check as the draft's. When a paper contradicts itself, use wording that holds under both.
+
+## 2026-12-31: second new batch in Construction, real estate & logistics
+
+P050, P105, P238, P095, P032 and P250 are written. P238 changed from "Not proven yet" to "Needs improvement". 226 of 271 stories are done.
+
+**What broke:** the P238 draft used early slides from a Nevada agency as the only outside check of Derq's near-miss software.
+
+**First diagnosis:** the writer's search found nothing newer, so the draft said "the one outside check of Derq that we found".
+
+**What settled it:** the slides themselves said a final report was coming. The checker searched the federal transport library and found a 2025 record of the same agency's next project, with 97.6% of flags right. It doesn't name the vendor or the method, and it points the other way from the Seattle and Pennsylvania results, so the story now gives both.
+
+**Lesson:** when a source says more results are coming, search for them by the agency's name, not only the company's.

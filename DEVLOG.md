@@ -887,3 +887,17 @@ On Arya's go, P266 went from "Needs improvement" to "Not proven yet", and its st
 **What settled it:** the results pages of the team's free 2023 paper. One worker in one supermarket took just under an hour, the robot took about 7 minutes, and the comparison doesn't say how many gaps each one found. Their 2026 paper is behind a human check, so it's still read only as a summary.
 
 **Lesson:** look for an earlier free paper by the same team before resting a label on a summary.
+
+## 2027-01-01: four stories corrected after opening their source pages
+
+On Arya's go, P238, P237, P223 and P001 were updated. No label changed.
+
+**What broke:** P238 said the Las Vegas report didn't name its vendor or say how events were checked. P001's data used a NIOSH study of loading cabinets at one factory without saying so.
+
+**First diagnosis:** the facts weren't published (P238), and the PDF couldn't be read (P001).
+
+**What settled it:** opening the full documents in Chrome. The agency's full report names Derq and says people checked recorded video. NIOSH's report describes workers loading trailers at a cabinet company.
+
+**Also changed:** P237 now uses the road safety agency's own 2024 phone count (437 of 3,208 deaths), and P223 says who funded its testing study.
+
+**Lesson:** "the summary doesn't say" is a reason to look for the full report, not a finding.

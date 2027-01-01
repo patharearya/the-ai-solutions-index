@@ -867,3 +867,7 @@ Not a defect. Arya decided all six. P234 no longer links the GitHub profile of t
 ## 2027-01-01: the About page names Claude
 
 Not a defect. On Arya's go, the About page now says the AI used for research and writing was mainly Claude, that Anthropic makes it, and that some of the studies tested Claude models or had Anthropic staff among their authors. The stories stay as they are.
+
+## 2027-01-01: four source questions settled
+
+Not a defect. Arya decided all four. P083 now says its April 2026 news about Live Oak Bank comes from an American Banker article that Casca reposted. P283 keeps the Dibble test page that Copilot helped draft, which the story already said. P201 still leaves out the reported funding talks. Open-access papers may be read through Europe PMC when PubMed Central refuses a script, as was done for P235.

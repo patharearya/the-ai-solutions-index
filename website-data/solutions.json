@@ -148,9 +148,9 @@
   "whyTheyFallShort": "There is little data to learn from. One of the largest public lists of drugs rated for liver risk had only 1,279 drugs in 2021. A 2025 review by university and FDA scientists says missing information can still make AI models less accurate.",
   "whyNow": "The FDA is moving away from animal testing. It published its plan in April 2025 and draft rules for testing new methods in March 2026.",
   "whatsUnsolved": "Replacing animal tests for long-term harm and harm to unborn babies. The FDA says proven alternatives exist only for some kinds of tests.",
-  "howAIIsUsed": "AI predicts whether a drug might harm the liver, heart or other organs before it is tested in people.",
+  "howAIIsUsed": "AI predicts whether a drug might harm people before they take it, either from the molecule's structure or from tests on human liver cells. Scientists then decide whether to change or drop it.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "There is little data to train on, and a 2025 review by university and FDA scientists says missing information can still make AI models less accurate.",
+  "whyThatAnswer": "In outside tests, AI beat chance at flagging drugs that harm the liver, but only modestly. Better scores come from companies testing their own tools, and nobody we found has checked a prediction made before people took the drug.",
   "startups": [
    {
     "name": "Axiom Bio",
@@ -1467,8 +1467,8 @@
   "whyNow": "AI models can now analyze speech from a short recording, and payers want measured behavioral health care.",
   "whatsUnsolved": "Independent proof that voice AI screening is accurate across groups and leads to treatment.",
   "howAIIsUsed": "AI analyzes the sound and words of a short voice sample to estimate depression and anxiety levels, flagging patients for clinicians to follow up.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Reporters note the accuracy of voice-based depression detection is still unsettled, and we found no independent validation of Ellipsis Health.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI can pick out likely depression from voice or words better than chance, but it misses many people and raises false alarms. No study we found shows that more patients get diagnosed or treated.",
   "startups": [
    {
     "name": "Ellipsis Health",
@@ -1713,11 +1713,11 @@
   "rootCause": "Plans are written with too many tests and rules, and problems are found late. A federal study found 45% of changes could have been avoided, at least in part.",
   "currentSolutions": "Review panels, asking sites for advice early, computer models that test a plan first, and AI that checks plans for likely problems.",
   "whyTheyFallShort": "The number of changes keeps rising. The average plan had 3.3 changes, up from 2.1, and changes now take much longer to put in place.",
-  "whyNow": "One change to a large, late-stage trial can add about 3 months and up to $1 million. The US government said it wants fewer changes.",
+  "whyNow": "One change to a late-stage trial can add about 3 months and up to $1 million. The US government said it wants fewer changes.",
   "whatsUnsolved": "Catching problems before a trial starts. We found no outside study that shows AI tools lower the number of changes.",
-  "howAIIsUsed": "AI turns trial plans into structured data, compares them with past trials and flags steps likely to cause changes later.",
+  "howAIIsUsed": "AI helps turn a trial plan into organized data, shows how each choice affects cost and patients, and flags possible problems while the plan is still a draft. The study team decides what to change.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Large drug companies such as Bristol Myers Squibb have signed on, but there is no outside proof yet of fewer plan changes.",
+  "whyThatAnswer": "We found nothing showing that plans built with these tools get changed less often. In the one published example, the savings were estimates and the authors had ties to the seller or the drug company.",
   "startups": [
    {
     "name": "Faro",
@@ -2847,12 +2847,12 @@
   "whoHasIt": "Hospitals, clinics and the workers who choose codes. Every service needs the right code before an insurer will pay.",
   "rootCause": "Codes are detailed and rules change often, so coding takes trained people. Mistakes can lead to payments that are too high or too low.",
   "currentSolutions": "Trained coders, software that suggests codes, and newer AI that reads the notes and picks codes without a person.",
-  "whyTheyFallShort": "General AI tools did poorly. In a 2024 study, all four AI models tested matched the original codes less than half the time.",
+  "whyTheyFallShort": "General AI tools did poorly. In a 2024 study, four AI models were given each code's official description, and none returned the exact code even half the time.",
   "whyNow": "Use is growing. The share of doctors and other clinicians using AI for notes or coding rose from 21% to 28% between 2024 and 2026.",
   "whatsUnsolved": "Proof. A federal watchdog said in July 2026 that there are few independent studies of these tools, and that AI could raise health costs if it bills for more.",
-  "howAIIsUsed": "AI reads the doctor's notes and suggests billing codes, and newer tools pick codes with no person involved.",
+  "howAIIsUsed": "AI reads the patient's record and picks billing codes. Charts it isn't sure about go to human coders, and the rest can go straight to billing.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "A federal watchdog found few independent studies of accuracy in 2026, and a 2024 Mount Sinai test found general AI models matched the right codes less than half the time.",
+  "whyThatAnswer": "In small tests, AI helped people code faster or closer to what experts chose, but it also made mistakes. A federal watchdog found few independent studies, and we found none that measured these two startups' accuracy.",
   "startups": [
    {
     "name": "Arintra",
@@ -2863,7 +2863,7 @@
      "round": "Series B",
      "leadInvestor": "Define Ventures",
      "otherInvestors": "Peak XV Partners, Yale New Haven Health, Endeavor Health Ventures, Y Combinator, Counterpart Ventures, Ten13, Spider Capital",
-     "date": "Aug 27, 2026",
+     "date": "Aug 26, 2026",
      "source": "https://www.mobihealthnews.com/news/arintra-raises-25m-ai-revenue-assurance-platform",
      "whatTheFigureIs": "Latest round"
     }
@@ -3444,7 +3444,7 @@
   "topic": "Hospital and clinic operations",
   "rankInTopic": 2,
   "problem": "Patients struggle to reach a doctor's office",
-  "whoHasIt": "Patients trying to book care. When consultants at ECG called 3,712 practices in 11 US metro areas for a 2024 report, nearly 1 in 5 practices were a dead end: no answer, a long hold or no call back.",
+  "whoHasIt": "Patients trying to book care. When consultants at ECG called 3,712 practices in 23 US metro areas for a 2024 report, nearly 1 in 5 practices were a dead end: no answer, a long hold or no call back.",
   "rootCause": "Too few staff and open appointments. Phone staff also handle insurance checks, bookings and refills. The US was short about 64,580 full-time doctors in 2024.",
   "currentSolutions": "Front desk staff, call centers, voicemail, online booking, and AI agents that answer calls and book visits.",
   "whyTheyFallShort": "Online booking is not widely used: 71% of medical groups said fewer than 1 in 4 patients schedule digitally. In a 2026 survey, 36% of practices said at least 11% of calls go unanswered or to voicemail at busy times.",
@@ -3452,7 +3452,7 @@
   "whatsUnsolved": "Answering the phone does not create more appointments. The government projects a shortage of about 208,000 full-time doctors by 2039, with rural areas hit hardest.",
   "howAIIsUsed": "AI voice agents answer patient calls at any hour, book and change visits, and pass hard calls to staff.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results so far come from the companies selling these tools. In 2026, 36% of practices still missed at least 11% of calls at busy times.",
+  "whyThatAnswer": "We found no outside test showing that AI phone agents get more patients through, or seen sooner, than office staff do. The results so far come mostly from the companies selling them.",
   "startups": [
    {
     "name": "Assort Health",
@@ -3485,7 +3485,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Nearly 1 in 5 medical practices called in 11 US metro areas could not give callers an appointment time",
+    "finding": "Nearly 1 in 5 medical practices called in 23 US metro areas could not give callers an appointment time",
     "publisher": "Becker's Hospital Review",
     "link": "https://www.beckershospitalreview.com/strategy/the-38-day-delay-what-the-wait-time-average-says-about-healthcare-access.html"
    }
@@ -4415,9 +4415,9 @@
   "whyTheyFallShort": "Many known disease drivers remain untreated, and peptide drugs are usually injected and break down quickly.",
   "whyNow": "AI-guided design plus fast parallel chemistry can now make and test huge libraries of ring-shaped peptides, and big drug makers are signing deals.",
   "whatsUnsolved": "Whether AI-designed oral macrocycles reach patients and work in clinical trials.",
-  "howAIIsUsed": "AI models design ring-shaped peptides predicted to bind difficult protein targets and survive as pills. Scientists then make and test the best ones in a lab.",
+  "howAIIsUsed": "AI predicts which small molecules will stick to proteins with no fixed shape (Talus Bio), or designs ring-shaped molecules to fit a target (Vilya). Scientists then make and test the best ones in a lab.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "We found no results from tests in people for either startup.",
+  "whyThatAnswer": "Some AI-picked molecules stick to hard-to-reach proteins in lab tests, but we found no trial in people for either startup.",
   "startups": [
    {
     "name": "Talus Bio",
@@ -4440,8 +4440,8 @@
     "latestKnownRound": {
      "amountUSD": 71000000,
      "round": "Series A, expanded",
-     "leadInvestor": null,
-     "otherInvestors": "ARCH Venture Partners, Madrona, Nvidia",
+     "leadInvestor": "ARCH Venture Partners",
+     "otherInvestors": "Nvidia, Menlo Ventures, Madrona, Lifeforce Capital, Altitude Life Science Ventures",
      "date": "Jun 4, 2024",
      "source": "https://geekwire.com/2024/nvidia-and-top-vc-firms-invest-in-vilya-a-biotech-spinout-from-seattles-institute-for-protein-design",
      "whatTheFigureIs": "Known round, may not be the latest"

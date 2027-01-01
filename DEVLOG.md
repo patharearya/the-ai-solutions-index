@@ -677,3 +677,15 @@ P234, P164, P158, P213, P284 and P162 are written. All but P162 changed from "No
 **What settled it:** the checker read the regulator's 2007 decision. It used the French version of the contract and said it didn't need to decide on punctuation at all.
 
 **Lesson:** for who won and why, read the decision itself. Accounts of a famous case keep the famous detail.
+
+## 2026-12-31: sixth batch in Health & biotech
+
+P007, P023, P070, P074, P236 and P270 are written. One label changed: P270 went up from Not proven yet to Needs improvement. Two stories from the batch before, P006 and P068, got short updates. 220 of 271 stories are done.
+
+**What broke:** the P007 draft compared three scores for a liver-safety model, and the comparison didn't add up.
+
+**First diagnosis:** the checker said the chemical-structure score belonged to a different measure, and gave 0.57 from the paper's table as the right one.
+
+**What settled it:** the fixer opened the paper. Its table says 0.57 and its text says 0.54 for the same measure, so the paper disagrees with itself. The editor confirmed both. The story now says only that this version "did worse", which is true either way.
+
+**Lesson:** a checker's replacement number needs the same check as the draft's. When a paper contradicts itself, use wording that holds under both.

@@ -823,3 +823,13 @@ P196 (drones near airports) is written. Its label stays "Not proven yet". 270 of
 ## 2027-01-01: P287 removed, 270 stories, all written
 
 Not a defect. A safety filter stopped P287's second rater twice, so it never got a full story, and Arya had it removed. `REMOVED` in `tools/build_data.py` keeps it out of every rebuild, and its workbook rows are kept. The site now has 270 solutions, each with a full story. Its old address no longer works.
+
+## 2027-01-01: 14 page titles changed before launch
+
+Arya approved new titles for P009, P018, P039, P045, P046, P102, P107, P127, P152, P163, P207, P235, P236 and P246. Their page addresses changed, and the old ones no longer work.
+
+**What broke:** P163's title said AI plans were "checked by experts", but some answers go out with no professional check first. The others overstated something or fit only one of their startups.
+
+**First diagnosis:** the review notes said the problem lines ("headlines") set the web addresses, so those were left alone as locked.
+
+**What settled it:** `slugOf` in `src/lib/site.js` uses only `titles.json`. The problem lines can be changed at any time.

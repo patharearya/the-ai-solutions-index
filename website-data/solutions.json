@@ -26674,8 +26674,8 @@
   "whyNow": "Computer vision can now recognize thousands of products and prices from shelf images.",
   "whatsUnsolved": "Independent proof that shelf-scanning robots raise sales after their cost.",
   "howAIIsUsed": "An autonomous robot drives the aisles several times a day, and computer vision identifies each product to flag empty, misplaced or mispriced items for staff.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a test by its own makers, a shelf robot in one Italian supermarket found missing items eight times faster than a person. We found no outside test of the robots and cameras on sale, or of whether shelves stayed fuller.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no fair outside test. In one by its own makers, a shelf robot got around an Italian supermarket in about 7 minutes, against just under an hour for one worker, but the comparison didn't say how many gaps each one found. Nothing we found shows whether shelves stayed fuller.",
   "startups": [
    {
     "name": "Simbe Robotics",

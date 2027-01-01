@@ -875,3 +875,15 @@ Not a defect. Arya decided all four. P083 now says its April 2026 news about Liv
 ## 2027-01-01: no market map entries
 
 Not a defect. Arya dropped the idea of short entries about the Dealroom market maps. The credit on the About page stays as it is.
+
+## 2027-01-01: P266 lowered to "Not proven yet"
+
+On Arya's go, P266 went from "Needs improvement" to "Not proven yet", and its story now describes the test.
+
+**What broke:** the label rested on one speed test, a shelf robot eight times faster than a person, that we had read only in summaries.
+
+**First diagnosis:** a test by the robot's own makers still counts with a warning, so the higher label held.
+
+**What settled it:** the results pages of the team's free 2023 paper. One worker in one supermarket took just under an hour, the robot took about 7 minutes, and the comparison doesn't say how many gaps each one found. Their 2026 paper is behind a human check, so it's still read only as a summary.
+
+**Lesson:** look for an earlier free paper by the same team before resting a label on a summary.

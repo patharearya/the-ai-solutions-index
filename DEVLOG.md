@@ -901,3 +901,15 @@ On Arya's go, P238, P237, P223 and P001 were updated. No label changed.
 **Also changed:** P237 now uses the road safety agency's own 2024 phone count (437 of 3,208 deaths), and P223 says who funded its testing study.
 
 **Lesson:** "the summary doesn't say" is a reason to look for the full report, not a finding.
+
+## 2027-01-01: court news checked, two stories updated
+
+On Arya's go, P071 and P145 were updated. No label changed.
+
+**What broke:** P071 said only that lawsuits over the Medicaid work rules were still open. Judges had struck down parts of the rules on October 29 and December 28, 2026. P145 said a union "sued" when it had filed an objection in a bankruptcy case.
+
+**First diagnosis:** the launch list named nine stories with court cases to recheck, and neither of these was on it.
+
+**What settled it:** searching every story for court words found 40 that mention a case. News searches on the 28 that could still move turned up the rulings. Court dockets weren't opened.
+
+**Lesson:** build a recheck list by searching the stories, not from notes.

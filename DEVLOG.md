@@ -653,3 +653,15 @@ P006, P022, P068, P073, P223 and P235 are written. Three labels changed: P073 an
 **What settled it:** the checker opened the paper and found "inhibitors of the scientist selected targets ... did not reduce fibrosis". The editor confirmed it there.
 
 **Lesson:** "I couldn't find it" from one reader isn't proof that it's missing. When two agents disagree about what a page says, search the page for the words.
+
+## 2026-12-31: last batch in Education & jobs
+
+P292, P221, P052, P190, P110 and P181 are written. P292, P190 and P181 changed from "Not proven yet" to "Needs improvement". 208 of 271 stories are done.
+
+**What broke:** the P052 draft said nobody had timed the teachers in a Gallup poll, then set that poll against two English trials with "measured" savings.
+
+**First diagnosis:** the writer took the trials' minutes as timed, because they were randomized trials with exact figures.
+
+**What settled it:** the checker looked for how each trial recorded time. In both, teachers wrote down their own time in weekly diaries. What the trials add is a comparison group picked by chance.
+
+**Lesson:** a randomized trial can still rest on people's own reports. Say how each number was recorded before comparing two of them.

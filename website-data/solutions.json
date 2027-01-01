@@ -22465,11 +22465,11 @@
   "rootCause": "Students struggle with money, work, family and coursework, and colleges often see the warning signs too late, spread across separate systems.",
   "currentSolutions": "Advisors, early-alert systems, tutoring, emergency grants, and AI that combines student data to flag who is at risk.",
   "whyTheyFallShort": "Warning signs sit in many separate systems, and advisors handle large caseloads.",
-  "whyNow": "AI can now pull data from many campus systems and flag students at risk early, and colleges are testing it at scale.",
+  "whyNow": "AI can now pull data from many campus systems and flag students at risk early, and colleges are starting to use it.",
   "whatsUnsolved": "Whether AI flags lead to help that actually keeps students enrolled.",
   "howAIIsUsed": "AI pulls together data from campus systems to spot students at risk of leaving and points advisors to who needs help first.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Straia is early stage; colleges are testing it, but there is no public evidence yet that it raises retention.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "The larger independent trials of alerts and chatbots found no overall gain in students staying enrolled. A university's trial of EdSights, written up by the company, found a small gain over one term. We found no trial of Straia.",
   "startups": [
    {
     "name": "Straia",
@@ -22481,7 +22481,7 @@
      "leadInvestor": "Speedrun (Andreessen Horowitz)",
      "otherInvestors": null,
      "date": "Oct 20, 2026",
-     "source": "https://news.bgov.com/private-equity/higher-ed-startup-uses-ai-to-help-colleges-prevent-dropouts",
+     "source": "https://www.straia.io/newsdesk/annoucing-our-seed-round",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -22524,10 +22524,10 @@
    },
    {
     "supports": "Straia, a higher education data startup, raised $3.1 million in a seed round led by Speedrun to help schools tackle student retention",
-    "publisher": "Bloomberg Government",
-    "link": "https://news.bgov.com/private-equity/higher-ed-startup-uses-ai-to-help-colleges-prevent-dropouts",
+    "publisher": "Straia",
+    "link": "https://www.straia.io/newsdesk/annoucing-our-seed-round",
     "date": "Oct 20, 2026",
-    "type": "News"
+    "type": "Company announcement"
    },
    {
     "supports": "For prediction compare Civitas Learning and Watermark",
@@ -23049,7 +23049,7 @@
   "topic": "HR and recruiting",
   "rankInTopic": 5,
   "problem": "Job seekers send out huge numbers of applications and most never hear back",
-  "whoHasIt": "People looking for work. In a Greenhouse survey, 81% of job seekers said a company never replied to them at least once in the past year.",
+  "whoHasIt": "People looking for work. In a 2026 Greenhouse survey, 81% of US candidates said they had been rejected in the past year without ever speaking to anyone at the company.",
   "rootCause": "Online applications are easy to send, so each opening draws a flood. Employers screen with software and many never answer, which pushes seekers to apply even more.",
   "currentSolutions": "Job boards, referrals, career coaches, and AI agents that find openings, tailor resumes and submit applications for the seeker.",
   "whyTheyFallShort": "More applications mean more noise. Criteria found 53% of job seekers were ghosted in the past year, a three-year high it links to AI-driven application volume.",
@@ -23057,7 +23057,7 @@
   "whatsUnsolved": "Whether AI agents help seekers get hired faster without making the flood worse for everyone.",
   "howAIIsUsed": "An AI agent scans job listings, matches them to the seeker's skills, rewrites the resume for each role, and can submit applications on the seeker's behalf.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Jobright saves seekers time, but surveys link the surge of AI-made applications to record ghosting, so the overall problem is getting worse. Interview gains are company claims.",
+  "whyThatAnswer": "Tests of narrower AI help with matching and writing found small gains in getting hired. We found no test of an agent that applies by itself, and Jobright's results are its own claims.",
   "startups": [
    {
     "name": "Jobright",
@@ -23097,11 +23097,11 @@
   ],
   "sources": [
    {
-    "supports": "81% of job seekers never heard back from a company at least once in the past year, per a Greenhouse survey",
-    "publisher": "Fast Company",
-    "link": "https://fastcompany.com/91629911/at-this-point-80-of-jobseekers-apply-and-hear-nothing",
-    "date": "Oct 27, 2026",
-    "type": "News"
+    "supports": "81% of US candidates were rejected from a job in the past year without ever speaking to anyone at the company",
+    "publisher": "Greenhouse (its own survey)",
+    "link": "https://www.greenhouse.com/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search",
+    "date": "Oct 20, 2026",
+    "type": "Industry survey"
    },
    {
     "supports": "53% of job seekers were ghosted in the past year, a three-year high, as AI tools drive up application volume",
@@ -23295,7 +23295,7 @@
   "whatsUnsolved": "Proof that the saved time is real, because the 5.9 hours is teachers' own estimate. AI also does not fix pay. Stress is easing, though, down from 78% in 2021 to 55% in 2026.",
   "howAIIsUsed": "AI tools draft lesson plans, worksheets, quizzes and feedback, so teachers spend less time on paperwork.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Teachers who use AI weekly say it saves them hours, but 57% of teachers were still burned out in 2026.",
+  "whyThatAnswer": "In two randomized trials in England, teachers using AI reported about 25 and 49 fewer minutes a week preparing lessons. A trial in Peru found no time saved, and we found no test showing less burnout.",
   "startups": [
    {
     "name": "MagicSchool",
@@ -23663,8 +23663,8 @@
   "whyNow": "Student AI use jumped within a year, and schools need safe tools before habits set in.",
   "whatsUnsolved": "Whether teacher-guided classroom AI improves learning, not just engagement.",
   "howAIIsUsed": "Teachers create AI tutors and activities for their class. Students chat with them, and teachers can read the chats and get alerts about students who struggle.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Use is wide, but we found no independent study showing better learning results.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Trials of similar teacher-guided chatbots found small or mixed learning gains. We found no independent test of learning with SchoolAI's or MagicSchool's student chats.",
   "startups": [
    {
     "name": "SchoolAI",
@@ -24467,8 +24467,8 @@
   "whyNow": "AI tutors can now explain, quiz and review work for each learner at low cost, around the clock.",
   "whatsUnsolved": "Independent proof that AI tutors build job skills as well as human teachers, measured on the job.",
   "howAIIsUsed": "AI tutors guide each learner through hands-on practice, answer questions, review their work and adjust lessons to their gaps.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "AI tutoring for work skills is new, and we found no independent study of results on the job.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "A few workplace trials of AI coaching or adaptive lessons found gains for some workers. None retrained people for new work, and we found no outside test of CodeSignal.",
   "startups": [
    {
     "name": "CodeSignal",

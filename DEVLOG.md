@@ -745,3 +745,15 @@ P098, P184, P282, P044, P294 and P241 are written. P184, P044 and P241 changed f
 ## 2027-01-01: the last three stories in AI agents & business software
 
 P163, P286 and P161 are written, and all three labels went from "Not proven yet" to "Needs improvement". 242 of 271 stories are done.
+
+## 2027-01-01: the last batch from Health & biotech
+
+P009, P010, P048, P075, P072 and P274 are written, and the field is finished. P009 and P048 changed from "Not proven yet" to "Needs improvement". P010 and P274 changed from "Needs improvement" to "Not proven yet". 248 of 271 stories are done.
+
+**What broke:** the P075 draft ended on trial monitors who "missed" four patients who shouldn't have been in a cancer trial, as proof that checking doesn't catch every copying mistake.
+
+**First diagnosis:** a plain reading of the paper, which says the check "failed to identify" the four.
+
+**What settled it:** the sentence before it. The original data had already marked all four as not eligible. The check didn't miss a copying mistake. It lost something that was right.
+
+**Lesson:** when a source says a check failed to find something, look at what the unchecked version said.

@@ -405,9 +405,9 @@
   "whyTheyFallShort": "Scattered sources are still the top barrier to finding evidence (42%). Managers may not see it: 74% of leaders say combining data is easy, versus 54% of researchers.",
   "whyNow": "AI needs clean data. In the Elsevier survey, 86% said their organization uses or is testing AI, but 70% in the Zifo survey had trouble getting the data AI needs.",
   "whatsUnsolved": "Agreeing on shared standards, and trusting AI results. About half of research staff (52%) say building trust in AI is a priority for the next five years.",
-  "howAIIsUsed": "AI pulls scattered lab data into one place, and AI-run lab robots design experiments, run them and record results.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Drug companies such as Genentech are testing these tools, but there are no outside studies of results yet.",
+  "howAIIsUsed": "TetraScience's AI writes the code that turns files from lab machines into one standard format. Medra's AI plans experiments, has robots run them and records the results.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside tests, AI made messy public research records easier to find, but it missed some details and sometimes changed correct ones. We found no test on a drug company's private data, or of Medra or TetraScience.",
   "startups": [
    {
     "name": "Medra",
@@ -502,15 +502,15 @@
   "topic": "AI drug discovery",
   "rankInTopic": 5,
   "problem": "Drug approval paperwork takes too long",
-  "whoHasIt": "Drug companies and patients waiting for new medicines. McKinsey estimates that filing 12 weeks sooner is worth about $180 million for a drug with $1 billion in peak yearly sales.",
+  "whoHasIt": "Drug companies and patients waiting for new medicines. McKinsey estimates that filing within 8 to 12 weeks of a trial's data being final is worth about $180 million for a drug with $1 billion in peak yearly sales.",
   "rootCause": "Companies must turn trial results into long, detailed documents. Much of the work is still done by hand, and only 13% of companies automate the formatting of tables and figures at scale.",
   "currentSolutions": "Medical writers, consultants, document software, and AI that writes first drafts for people to check.",
   "whyTheyFallShort": "A fast draft is not a finished document. AI drafts can look polished but use the wrong patient group or mix up the order of events, so experts must still check them.",
   "whyNow": "AI writing is showing early results. One tool built by McKinsey and Merck cut first drafts of trial reports from 180 hours to 80. The FDA also began publishing its rejection letters in 2025.",
   "whatsUnsolved": "Paperwork is not the main reason drugs are rejected. More than half of published FDA rejection letters cite manufacturing problems, which better writing cannot fix.",
   "howAIIsUsed": "AI writes first drafts of the long documents drug companies send to the FDA, and experts check and fix them.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "McKinsey reports faster filings with AI, but experts warn drafts can look polished while getting key facts wrong.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "The makers report much faster first drafts. We found no independent test that timed a finished, checked document against writers working the usual way, and nothing showing faster approvals.",
   "startups": [
    {
     "name": "Collate",
@@ -620,9 +620,9 @@
   "whyTheyFallShort": "Many trials stop for other reasons. Of 3,180 drug trials that ended early from 2013 to 2023, 24% stopped because the drug did not work.",
   "whyNow": "More patient data is available to train AI, and companies are raising money to use it. Formation Bio set up a $600 million drug development fund in October 2026.",
   "whatsUnsolved": "Proof. Trials that chose patients using a biological marker did better, but the study could not show that this was the cause.",
-  "howAIIsUsed": "AI studies past trial data to predict which patients will respond, and helps plan and run trials faster.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Companies say AI speeds up trials, but there is no outside proof yet that it makes late-stage cancer trials succeed more often.",
+  "howAIIsUsed": "Valinor's AI learns from patient samples to predict who will respond to a drug. Formation Bio's AI forecasts whether a trial will meet its goal and helps with tasks such as finding volunteers.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Looking back at finished trials, AI could sometimes tell which patients a treatment helped. No test we found shows that fewer late-stage trials fail, and none covered these two startups.",
   "startups": [
    {
     "name": "Formation Bio",
@@ -634,7 +634,7 @@
      "leadInvestor": "Andreessen Horowitz",
      "otherInvestors": "Sanofi, Sequoia, Thrive, Emerson Collective, SV Angel Growth, FPV Ventures and others",
      "date": "Jun 26, 2024",
-     "source": "https://ca.finance.yahoo.com/news/formation-bio-raises-372m-boost-144936771.html",
+     "source": "https://techcrunch.com/2024/06/26/formation-bio-raises-372m-to-boost-drug-development-with-ai/",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -1830,11 +1830,11 @@
   "rootCause": "Hospital record systems and trial systems were built separately, and each drug company may use a different one.",
   "currentSolutions": "Typing by hand, people who double-check entries, tools that link the two systems, and AI that reads records and fills in forms.",
   "whyTheyFallShort": "Copying leads to mistakes. A review of studies put the error rate for pulling data from medical records by hand at about 6.6%.",
-  "whyNow": "Sites want this fixed. In a 2026 survey, 35% said ending double data entry is where AI could help the most.",
+  "whyNow": "Sites want this fixed. In a 2026 survey, 35% of sites named linked systems that end double data entry as having great potential, just behind AI help with finding patients (36%).",
   "whatsUnsolved": "Proof in large trials. Harbor is new and was used in only six studies when it raised money in December 2026.",
-  "howAIIsUsed": "AI reads patient health records and doctors' notes and fills in the trial forms, so staff check data instead of retyping it.",
+  "howAIIsUsed": "AI reads patient records and pulls out the facts a form or dataset needs. At trial sites using Harbor, staff check each value instead of typing it. Century Health builds research datasets.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Automatic transfer cut data entry time by more than half at Mount Sinai, but only about 70% of the data filled in on its own. AI for messy notes is newer and less tested.",
+  "whyThatAnswer": "In small outside tests, AI that reads records cut staff time, but it made more mistakes than people until someone checked its work. We found no test in a running trial, or of these two startups.",
   "startups": [
    {
     "name": "Harbor",
@@ -3059,7 +3059,7 @@
   "topic": "Healthcare billing",
   "rankInTopic": 6,
   "problem": "New doctors wait months before they can bill insurers",
-  "whoHasIt": "Doctors, clinics and their patients. Insurers often take 90 to 120 days to approve a new doctor.",
+  "whoHasIt": "Doctors, clinics and their patients. Insurers can take 90 to 120 days to approve a new doctor.",
   "rootCause": "Insurers must check training, licenses and work history, and each one does it separately. Missing or old information can restart the process.",
   "currentSolutions": "Staff who track forms by hand, shared databases, outside services, and software that checks records and fills in applications.",
   "whyTheyFallShort": "Delays cost money. In a January 2026 survey by Medallion, more than half of health care leaders reported lost or late income because of them.",
@@ -3067,7 +3067,7 @@
   "whatsUnsolved": "One check that every insurer accepts. Companies have announced shared programs, but insurers have to join. A 2025 poll found that 65% of medical groups were on time.",
   "howAIIsUsed": "AI agents fill out and submit doctors' applications to many insurers at once, check records and follow up by phone and email.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Speed claims come from the companies. Insurers still often take 90 to 120 days, and some states passed laws in 2026 to force faster approvals.",
+  "whyThatAnswer": "The speed claims come from the companies. We found no outside test showing that AI gets a new doctor approved sooner, and the insurer still makes the decision.",
   "startups": [
    {
     "name": "Medallion",
@@ -3100,7 +3100,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Insurers often take 90 to 120 days to approve a new doctor",
+    "finding": "Insurers can take 90 to 120 days to approve a new doctor",
     "publisher": "Medical Economics",
     "link": "https://www.medicaleconomics.com/view/new-state-laws-aim-to-reduce-credentialing-delays"
    }
@@ -3189,8 +3189,8 @@
   "whyNow": "AI voice agents can now handle billing calls around the clock, check coverage and explain balances in plain language.",
   "whatsUnsolved": "Whether AI helps patients get financial help, or mainly speeds up collections.",
   "howAIIsUsed": "An AI voice agent trained on billing data answers patient billing calls, explains balances, checks insurance, sets up payment plans and points to financial help, passing hard cases to staff.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Cedar reports hundreds of thousands of calls handled with many resolved without staff, but figures are its own and health care debt remains widespread.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "The numbers on calls handled come from the companies. We found no outside test showing that patients understand their bills better, get financial help or owe less.",
   "startups": [
    {
     "name": "Cedar",

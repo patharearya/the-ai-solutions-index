@@ -701,3 +701,13 @@ P050, P105, P238, P095, P032 and P250 are written. P238 changed from "Not proven
 **What settled it:** the slides themselves said a final report was coming. The checker searched the federal transport library and found a 2025 record of the same agency's next project, with 97.6% of flags right. It doesn't name the vendor or the method, and it points the other way from the Seattle and Pennsylvania results, so the story now gives both.
 
 **Lesson:** when a source says more results are coming, search for them by the agency's name, not only the company's.
+
+## 2026-12-31: search box covered field names in the city
+
+**What broke:** on a wide, short window (1440 by 667), the search box covered the names of Cybersecurity & AI safety and Health & biotech.
+
+**First diagnosis:** the Cybersecurity district was in the wrong place, hidden behind the search box.
+
+**What settled it:** measuring the gap between the search box and the names under it. At 1440 by 667 they overlapped by 34 px. At 1920 by 950 and 2560 by 1300 the same layout was clear. The city scales with the window's height, but the words above it didn't shrink enough.
+
+**Fix:** on wide windows up to 860 px tall, the headline, its spacing and the search box take less room (`index.astro`). The gap at 1440 by 667 is now 43 px. The first version also applied to squarer windows and made the box touch "AI agents & business software" at 1024 by 768, so it only applies from a 3:2 shape up.

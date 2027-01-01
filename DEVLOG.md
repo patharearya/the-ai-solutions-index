@@ -711,3 +711,7 @@ P050, P105, P238, P095, P032 and P250 are written. P238 changed from "Not proven
 **What settled it:** measuring the gap between the search box and the names under it. At 1440 by 667 they overlapped by 34 px. At 1920 by 950 and 2560 by 1300 the same layout was clear. The city scales with the window's height, but the words above it didn't shrink enough.
 
 **Fix:** on wide windows up to 860 px tall, the headline, its spacing and the search box take less room (`index.astro`). The gap at 1440 by 667 is now 43 px. The first version also applied to squarer windows and made the box touch "AI agents & business software" at 1024 by 768, so it only applies from a 3:2 shape up.
+
+## 2026-12-31: the last story in Robotics & physical AI
+
+P265 is written, and its label stays "Not proven yet". 227 of 271 stories are done.

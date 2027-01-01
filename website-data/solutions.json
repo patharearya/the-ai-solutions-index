@@ -26281,7 +26281,7 @@
   "topic": "Robots for hard manual jobs",
   "rankInTopic": 7,
   "problem": "Navy submarines and ships lose thousands of days to maintenance delays, partly because inspection work is slow and manual",
-  "whoHasIt": "The US Navy, shipyards and taxpayers. GAO found attack submarines lost over 15,000 operational days and about $3.4 billion to maintenance delays over 10 years.",
+  "whoHasIt": "The US Navy, shipyards and taxpayers. GAO found attack submarines lost over 15,000 operational days and about $3.4 billion to maintenance delays and waiting for a shipyard over 10 years.",
   "rootCause": "Inspectors check steel thickness and corrosion by hand, often needing scaffolding, so problems are found late and add unplanned work.",
   "currentSolutions": "Manual inspections, more shipyard workers, maintenance planning reforms, and climbing robots with sensors plus AI that map hull condition.",
   "whyTheyFallShort": "Unplanned work found during repairs keeps stretching schedules, and CBO also reports long delays for conventional ships.",
@@ -26289,7 +26289,7 @@
   "whatsUnsolved": "Independent proof that robot inspections shorten Navy maintenance periods.",
   "howAIIsUsed": "Climbing robots scan hulls, tanks and boilers with ultrasound and other sensors, and AI software turns the readings into 3D maps that flag problem areas before repairs start.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The Navy is a customer, but we found no independent data showing shorter maintenance periods.",
+  "whyThatAnswer": "The Navy is a customer and tested one robot's scans on a ship in November 2026, but its comparison with the usual method isn't out. We found no independent data showing shorter maintenance periods.",
   "startups": [
    {
     "name": "Gecko Robotics",
@@ -26308,7 +26308,7 @@
   ],
   "keyFindings": [
    {
-    "finding": "Attack submarines lost over 15,000 operational days to maintenance delays over 10 years",
+    "finding": "Attack submarines lost over 15,000 operational days to maintenance delays and waiting for a shipyard over 10 years",
     "publisher": "US Government Accountability Office",
     "link": "https://www.gao.gov/products/gao-26-109256"
    }

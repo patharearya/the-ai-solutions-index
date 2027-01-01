@@ -702,13 +702,12 @@
  {
   "name": "Defense & space",
   "slug": "defense-and-space",
-  "problemCount": 13,
+  "problemCount": 12,
   "topics": [
    {
     "name": "Autonomous military systems",
     "slug": "autonomous-military-systems",
     "problems": [
-     "P287",
      "P288",
      "P289"
     ]

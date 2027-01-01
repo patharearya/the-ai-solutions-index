@@ -1,4 +1,4 @@
-// The night city: 13 districts (fields), 271 lit windows (problems).
+// The night city: 13 districts (fields), one lit window per problem.
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 
@@ -59,7 +59,7 @@ export function createCity(canvas, { fields, problems, reduced, onFrame }) {
   renderer.shadowMap.type = THREE.PCFShadowMap;
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(38, 1, 1, 900);
-  const rand = rng(271);
+  const rand = rng(271); // just a seed: changing it rearranges the city
 
   // ---------- shared look
   const time = { value: 0 };
@@ -419,7 +419,7 @@ export function createCity(canvas, { fields, problems, reduced, onFrame }) {
   for (const d of districts) details[d.slug]?.(d.x, d.z);
   live.forEach((f) => f(0));
 
-  // ---------- the 271 windows
+  // ---------- the lit windows
   const HOME = { pos: new THREE.Vector3(0, 50, 135), at: new THREE.Vector3(0, 30.5, 0) };
   // where the camera stands when one field is chosen: a little toward the middle, so inner side walls show too
   function fieldView(d, narrow) {

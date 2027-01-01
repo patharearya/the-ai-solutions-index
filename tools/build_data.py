@@ -41,6 +41,9 @@ KEEP_SLUG = {
     "P139": "honey-bee-colonies-are-dying-at-record-rates-putting-crops-at-risk",
 }
 
+# Taken off the site by Arya. Their rows stay in the workbook.
+REMOVED = {"P287"}
+
 def expand(text):
     """'P009, P011-P013' -> P009, P011, P012, P013"""
     out = []
@@ -92,6 +95,7 @@ NOT_A_DESCRIPTION = re.compile(r"(source (for|on)\b|raised\b|\$|its (newest|only
 problems, notes = [], {}
 for r, _ in rows("Problems"):
     pid = r["Problem ID"]
+    if pid in REMOVED: continue
     startups = []
     for name in [s.strip() for s in re.split(r",\s*(?![^()]*\))", str(r["Startups"]))]:
         f = funding.get(name)

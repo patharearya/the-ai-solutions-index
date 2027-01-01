@@ -109,7 +109,7 @@ The site's look, written down so new pages match the old ones. The values above 
 
 **The idea: a city at night, and the problems are the lit windows.**
 
-The site has two halves. The home page is a 3D city for exploring: 13 districts are fields, 271 lit windows are problems, and scrolling turns night into morning. Every other page is for reading: soft white, plain and quiet, under a header in the city's night colors.
+The site has two halves. The home page is a 3D city for exploring: 13 districts are fields, 270 lit windows are problems, and scrolling turns night into morning. Every other page is for reading: soft white, plain and quiet, under a header in the city's night colors.
 
 It should feel modern, not like Wikipedia. The city can be rich. The reading pages stay simple, because the information has to be easy to read.
 

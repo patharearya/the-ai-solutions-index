@@ -819,3 +819,7 @@ P196 (drones near airports) is written. Its label stays "Not proven yet". 270 of
 **What settled it:** the newspaper article the story opens with. A military system was working by about 10 p.m. on the second evening and picked up nothing, though an official report lists sightings after that.
 
 **Lesson:** before a story asks "what if", check whether its own sources already say what happened.
+
+## 2027-01-01: P287 removed, 270 stories, all written
+
+Not a defect. A safety filter stopped P287's second rater twice, so it never got a full story, and Arya had it removed. `REMOVED` in `tools/build_data.py` keeps it out of every rebuild, and its workbook rows are kept. The site now has 270 solutions, each with a full story. Its old address no longer works.

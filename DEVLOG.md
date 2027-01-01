@@ -715,3 +715,17 @@ P050, P105, P238, P095, P032 and P250 are written. P238 changed from "Not proven
 ## 2026-12-31: the last story in Robotics & physical AI
 
 P265 is written, and its label stays "Not proven yet". 227 of 271 stories are done.
+
+## 2027-01-01: a figure for the busiest fifth, given to everybody
+
+**What broke:** the data for P216 said the average office worker is interrupted about every two minutes. The headline says the same about office workers in general.
+
+**First diagnosis:** none. The line had passed every earlier check, because Microsoft's own report says "employees are interrupted every two minutes".
+
+**What settled it:** the method note at the end of that report. The figure covers the top 20% of users by messages received, in an eight-hour day.
+
+**Fix:** "Who has it", the key finding and the source note now say so. The headline sets the web address, so it waits for the final review.
+
+**Lesson:** read a report's method note before using its headline number.
+
+233 of 271 stories are done.

@@ -19821,19 +19821,19 @@
   "whatsUnsolved": "Clear proof of when AI coding speeds work up or slows it down, and ways to check AI code for bugs and security holes.",
   "howAIIsUsed": "AI coding tools suggest code as developers type, and AI agents take a task, write the code, run tests and propose the fix for a developer to review.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Trials disagree. Across 4,867 developers at three companies, AI tools raised completed tasks 26%. But in a 2025 trial, experienced developers on familiar code were 19% slower.",
+  "whyThatAnswer": "Across 4,867 developers at three companies, an AI tool raised completed tasks about 26%. But studies of newer AI agents found much bigger gains in code written than in finished work, and some found more code problems. Devin's command-line version passed 71.7% of 200 tasks at ServiceNow, with no human score. We found no fair outside test of Factory.",
   "startups": [
    {
     "name": "Cognition",
-    "whatItDoes": null,
+    "whatItDoes": "over $3 billion at a $78 billion valuation",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 2000000000,
-     "round": "Series E",
-     "leadInvestor": "Andreessen Horowitz and Accel (co-led)",
+     "amountUSD": 3000000000,
+     "round": null,
+     "leadInvestor": "Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir",
      "otherInvestors": null,
-     "date": "Sep 8, 2026",
-     "source": "https://siliconangle.com/?p=846143",
+     "date": "Dec 3, 2026",
+     "source": "https://cognition.com/blog/cognition-at-78b",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -19901,6 +19901,20 @@
     "link": "https://siliconangle.com/?p=846143",
     "date": "Sep 8, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Cognition: over $3 billion at a $78 billion valuation",
+    "publisher": "Cognition",
+    "link": "https://cognition.com/blog/cognition-at-78b",
+    "date": "Dec 3, 2026",
+    "type": "Company announcement"
+   },
+   {
+    "supports": "Devin's command-line version passed 71.7% of 200 tasks, a statistical tie with six other setups; no human score",
+    "publisher": "ServiceNow (developer blog)",
+    "link": "https://www.servicenow.com/community/developer-blog/benchmarking-coding-agents-on-the-now-platform-codebase/ba-p/3617861",
+    "date": "2026",
+    "type": "Company or trade blog"
    }
   ],
   "dealroomMaps": [
@@ -20522,15 +20536,15 @@
   "topic": "AI services and rollups",
   "rankInTopic": 1,
   "problem": "Small accounting firms can't find enough accountants",
-  "whoHasIt": "Local and regional accounting firms and their small business clients. Bachelor's degrees in accounting fell 10.3% in 2022-23, then another 3.3% in 2023-24.",
+  "whoHasIt": "Local and regional accounting firms and their small business clients. Bachelor's degrees in accounting fell 10.3% in 2022-23 and 3.3% in 2023-24, then rose 8.5% in 2024-25.",
   "rootCause": "Many senior accountants are retiring, and fewer young people choose the field because of long hours, the extra school needed for a CPA license, and pay.",
   "currentSolutions": "Hiring overseas staff, outsourcing, raising pay, easier paths to a CPA license, private equity buying firms, and AI tools for tax, audit and bookkeeping work.",
   "whyTheyFallShort": "Pay and outsourcing raise costs, and new license paths take years to help. Small firms rarely have money or skills to build AI tools themselves.",
   "whyNow": "Venture-backed groups now buy accounting firms and add AI built with labs like OpenAI. One plans to spend over $500 million buying US firms.",
   "whatsUnsolved": "Proof that AI-run firms keep quality and client trust, and what happens to training junior accountants when AI does their first-year work.",
   "howAIIsUsed": "Groups buy local accounting firms and give them AI tools for data entry, audit testing, tax prep and memo writing, so each accountant can handle more clients.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Time savings come from the firms themselves. Analysts say it will take time to see whether AI roll-ups really work better.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one field study, books closed about 7.5 days sooner with an AI bookkeeping tool, but accountants' total number of clients didn't grow. Results for Basis and Crete come from the companies. We found no outside test of either.",
   "startups": [
    {
     "name": "Crete Professionals Alliance",
@@ -20603,6 +20617,20 @@
     "link": "https://www.cfodive.com/news/us-accounting-degree-graduates-drop-talent-shortage/803914/",
     "date": "Oct 27, 2025",
     "type": "News"
+   },
+   {
+    "supports": "Accounting bachelor's degrees rose 8.5% in 2024-25",
+    "publisher": "AICPA (2026 Trends report)",
+    "link": "https://www.aicpa-cima.com/resources/article/2026-trends-a-report-on-accounting-education-the-cpa-exam-and-public-accounting-firms-hiring-of-recent-graduates",
+    "date": "Nov 4, 2026",
+    "type": "Industry survey"
+   },
+   {
+    "supports": "Books closed about 7.5 days sooner with an AI bookkeeping tool; total clients didn't rise",
+    "publisher": "Journal of Accounting Research (Choi and Xie)",
+    "link": "https://onlinelibrary.wiley.com/doi/10.1111/1475-679x.70052",
+    "date": "Jun 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -20966,7 +20994,7 @@
   "whatsUnsolved": "Proof that AI agents solve problems customers rate as fixed, and an easy way to reach a human when the AI can't help.",
   "howAIIsUsed": "AI agents talk with customers by chat or phone, look up their account, answer questions and complete tasks like returns or plan changes, then pass hard cases to a person.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Many big companies use these agents, but in a Gartner survey 64% of customers preferred no AI in service, mainly fearing it is harder to reach a person.",
+  "whyThatAnswer": "In one randomized test at Alibaba, AI handled simple chats faster and customers came back about as often, but they rated it lower. Only 5.8% of chats were simple enough, and people took over most of those. We found no outside test of Sierra or Decagon.",
   "startups": [
    {
     "name": "Sierra",
@@ -21032,6 +21060,13 @@
     "link": "https://siliconangle.com/2026/01/28/decagon-ai-raises-250m-4-5b-valuation-scale-ai-concierge",
     "date": "Jan 28, 2026",
     "type": "News"
+   },
+   {
+    "supports": "AI handled simple chats faster, with lower ratings, in a randomized test at Alibaba",
+    "publisher": "arXiv (Wang, Zhu, Feng, Lu and Jia)",
+    "link": "https://arxiv.org/abs/2605.14830",
+    "date": "May 2026",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -21387,28 +21422,28 @@
   "topic": "Enterprise AI software",
   "rankInTopic": 4,
   "problem": "Office workers are flooded with email and messages, and get interrupted about every two minutes",
-  "whoHasIt": "Office workers everywhere. Microsoft's 2025 data from its work apps shows the average worker gets 117 emails and 153 Teams messages a day and is interrupted about every 2 minutes.",
+  "whoHasIt": "Office workers everywhere. Microsoft's 2025 data from its work apps shows the average worker gets 117 emails and 153 Teams messages a day. The busiest 20% of users get a meeting invite, email or chat about every 2 minutes.",
   "rootCause": "Email is cheap to send, so volume keeps rising. Important messages are mixed in with newsletters, notifications and long threads.",
   "currentSolutions": "Filters and folders, inbox rules, priority tabs, and AI email assistants that sort, summarize and draft replies.",
   "whyTheyFallShort": "Rules and filters break as senders change. Built-in tools only sort mail; people still read and reply to most of it themselves.",
   "whyNow": "AI models can now read long email threads, pull out what matters and write replies in a person's style.",
   "whatsUnsolved": "Independent evidence that AI email tools save real time without people missing important messages.",
   "howAIIsUsed": "AI reads incoming email, groups and summarizes threads, answers questions about past messages, and drafts replies or follow-ups for the user to approve.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Time-saving claims come from the companies, and email giants now offer similar features. We found no independent study.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a large randomized trial by Microsoft and Harvard researchers, workers offered Microsoft's Copilot spent 12% less time on email. The study couldn't see the replies to check their quality, and we found no good test of Shortwave or Serif.",
   "startups": [
    {
     "name": "Shortwave",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": null,
+     "amountUSD": 9000000,
      "round": "Series A",
-     "leadInvestor": null,
-     "otherInvestors": null,
-     "date": "2020",
-     "source": "https://lsvp.com/company/shortwave/",
-     "whatTheFigureIs": "Not disclosed"
+     "leadInvestor": "Union Square Ventures and Lightspeed (co-led)",
+     "otherInvestors": "Flybridge Capital, Afore Capital, founders, angel investors",
+     "date": "Feb 15, 2022",
+     "source": "https://techcrunch.com/2022/02/15/shortwave-gets-9m-to-bring-back-google-inbox/",
+     "whatTheFigureIs": "Latest round"
     }
    },
    {
@@ -21418,8 +21453,8 @@
     "latestKnownRound": {
      "amountUSD": 6500000,
      "round": null,
-     "leadInvestor": "General Catalyst",
-     "otherInvestors": "Angel investors",
+     "leadInvestor": null,
+     "otherInvestors": "General Catalyst and angel investors",
      "date": "Jul 5, 2026",
      "source": "https://www.accountingweb.co.uk/node/231126",
      "whatTheFigureIs": "Total raised, not one round"
@@ -21428,14 +21463,14 @@
   ],
   "keyFindings": [
    {
-    "finding": "Microsoft data shows the average worker gets 117 emails a day and is interrupted about every 2 minutes",
+    "finding": "In Microsoft's data, the average worker gets 117 emails a day, and the busiest 20% of users get a meeting invite, email or chat about every 2 minutes",
     "publisher": "Microsoft Work Trend Index",
     "link": "https://microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday"
    }
   ],
   "sources": [
    {
-    "supports": "The average worker receives 117 emails daily, is interrupted 275 times a day, about every 2 minutes, by a meeting, email or notification",
+    "supports": "The average worker receives 117 emails daily. The top 20% of users by pings get a meeting invite, email or chat about every 2 minutes",
     "publisher": "Microsoft Work Trend Index",
     "link": "https://microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday",
     "date": "Jun 2025",
@@ -21454,6 +21489,13 @@
     "link": "https://www.accountingweb.co.uk/node/231126",
     "date": "Jul 5, 2026",
     "type": "News"
+   },
+   {
+    "supports": "Workers offered Copilot spent 1.4 fewer hours a week on email (12%) in a randomized trial",
+    "publisher": "arXiv (Microsoft Research and Harvard Business School)",
+    "link": "https://arxiv.org/abs/2504.11436",
+    "date": "Nov 17, 2025",
+    "type": "Research"
    }
   ],
   "dealroomMaps": [
@@ -21492,7 +21534,7 @@
   "whatsUnsolved": "Proof that faster legal work lowers prices for clients, and AI research tools that stop making up sources.",
   "howAIIsUsed": "AI searches case law and a firm's own files, reviews large sets of documents, and drafts memos, letters and contracts for lawyers to check and finish.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a trial with 127 law students, AI raised work quality and sped up 5 of 6 tasks. But leading legal research tools made things up in 17% to 33% of questions.",
+  "whyThatAnswer": "In trials, AI raised quality and saved some time for law students and patent lawyers on set tasks. In 2024, leading legal research tools made things up in 17% to 33% of questions. We found no test of lower bills or more people helped.",
   "startups": [
    {
     "name": "Harvey",

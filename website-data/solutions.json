@@ -9716,8 +9716,8 @@
   "whyNow": "Need is growing. Factories and similar industries may have to fill 2.3 million technician jobs from 2025 to 2030.",
   "whatsUnsolved": "Proof that AI guides train people well. We found no outside study comparing them with learning from an experienced coworker.",
   "howAIIsUsed": "Some AI turns videos of experts doing a job into step-by-step guides on a phone and answers workers' questions. Other AI learns from how the best operators run machines and helps adjust them.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In one small test, technicians gave better written answers with an AI chatbot, but only 4 of the 19 worked without it, and it searched existing documents. We found no outside test showing that guides made from an expert's video help workers do real factory jobs better.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no fair outside test. In one small one, technicians gave better written answers with an AI chatbot, but only 4 of the 19 worked without it, and it searched existing documents. Nothing we found shows that guides made from an expert's video help workers do real factory jobs better.",
   "startups": [
    {
     "name": "Squint",
@@ -12101,8 +12101,8 @@
   "whyNow": "AI voice models now sound natural and can book jobs straight into scheduling software.",
   "whatsUnsolved": "Fair tests of AI against voicemail or an answering service, which is what a small company often uses at night.",
   "howAIIsUsed": "AI voice agents answer calls and texts at any hour, find out what the customer needs, book the job in the company's software, and pass hard calls to staff.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In comparisons published by a co-founder of a call-tracking company, one AI product booked more calls than staff, and the others ranged from close to far behind. Calls weren't assigned at random, and neither listed startup was named.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "We found no fair outside test. In comparisons published by a co-founder of a call-tracking company, one AI product booked more calls than staff, and the others ranged from close to far behind. Calls weren't assigned at random, and neither listed startup was named.",
   "startups": [
    {
     "name": "Avoca",

@@ -833,3 +833,13 @@ Arya approved new titles for P009, P018, P039, P045, P046, P102, P107, P127, P15
 **First diagnosis:** the review notes said the problem lines ("headlines") set the web addresses, so those were left alone as locked.
 
 **What settled it:** `slugOf` in `src/lib/site.js` uses only `titles.json`. The problem lines can be changed at any time.
+
+## 2027-01-01: two labels lowered, six kept
+
+Arya settled the last eight label questions. P107 and P199 went from "Needs improvement" to "Not proven yet". P024, P027, P133, P177 and P231 stay "Needs improvement", and P236 stays "Not proven yet".
+
+**What broke:** P107 and P199 had the higher label because their raters disagreed, but neither deciding test was a fair comparison. P107's had 4 of 19 people working without the AI. P199's came from a call-tracking company's co-founder, and staff and AI may have been sent different calls.
+
+**First diagnosis:** the higher-label rule settled both.
+
+**What settled it:** `RATING.md` asks first whether a fair outside test exists. P236 had already been kept down for the same reason, so the three are now treated alike.

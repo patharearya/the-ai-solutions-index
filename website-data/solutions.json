@@ -30120,12 +30120,12 @@
   "whoHasIt": "Airports, airlines and passengers. The FAA gets more than 100 reports of drones near airports each month, and reported 601 sightings in the second quarter of 2026.",
   "rootCause": "Drones are cheap, small and hard to see. Most reports come from pilots looking out the window, and most airports have no system to track drones or find operators.",
   "currentSolutions": "Pilot and public reports, no-drone zones, police response, and radar and radio sensor networks that use AI to detect, classify and track drones.",
-  "whyTheyFallShort": "Visual reports are often unconfirmed. Only some federal agencies may disable drones. Radio detection misses drones that don't transmit.",
+  "whyTheyFallShort": "Visual reports are often unconfirmed. Only federal agencies and specially certified state and local police may stop drones. Radio detection misses drones that don't transmit.",
   "whyNow": "A JetBlue pilot reported hitting a drone near JFK in 2026, and new detection networks are being tried at airports.",
   "whatsUnsolved": "Who may stop drones near airports, and real-world data on detection accuracy at busy airports.",
   "howAIIsUsed": "AI radar and sensor software sorts drones from birds and planes, tracks them in 3D and helps find operators. Some systems can also launch interceptor drones.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Systems are in use at some sites, but we found no public data on how well they work at major airports.",
+  "whyThatAnswer": "In a 2021 test at Oslo Airport, radars spotted staged drones but also gave false alarms, and the report doesn't mention AI. We found no outside test comparing today's AI systems with people's eyes at an airport.",
   "startups": [
    {
     "name": "Fortem Technologies",

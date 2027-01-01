@@ -807,3 +807,15 @@ P019, P153 and P138 are written. P138 changed from "Not proven yet" to "Needs im
 **What settled it:** a newspaper report from days later that had the email itself. It was about a different line from the one linked to the fire, as PG&E had said.
 
 **Lesson:** when a story rests on a disputed claim, search for later reporting before presenting it as open.
+
+## 2027-01-01: P196, one of the two skipped stories
+
+P196 (drones near airports) is written. Its label stays "Not proven yet". 270 of 271 stories are done. P287 was tried once more, and a safety filter stopped its second rater again, so it stays skipped.
+
+**What broke:** the P196 draft ended by wondering what a good sensor might have shown at Gatwick Airport in 2018.
+
+**First diagnosis:** a fair closing thought, since the story had no mention of a detector there.
+
+**What settled it:** the newspaper article the story opens with. A military system was working by about 10 p.m. on the second evening and picked up nothing, though an official report lists sightings after that.
+
+**Lesson:** before a story asks "what if", check whether its own sources already say what happened.

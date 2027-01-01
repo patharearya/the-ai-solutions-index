@@ -617,3 +617,15 @@ P291, P087, P191 and P055 are written. P191 changed from "Not proven yet" to "Ne
 **What settled it:** the checker searched Korean sources and found a 2022 trial of an AI speaking app with 50 university students. Its summary doesn't name the app, so the story now says we found no study we could confirm tested Speak.
 
 **Lesson:** before writing "no study", search in the country and language where the product is most used.
+
+## 2026-12-31: first batch in AI agents & business software
+
+P149, P256, P121, P135, P285 and P160 are written. P256 and P160 changed from "Not proven yet" to "Needs improvement". 190 of 271 stories are done.
+
+**What broke:** the P285 draft opened by saying "Nobody felt anything was missing" about lawyers who found only about 20% of the documents they needed.
+
+**First diagnosis:** they had said they were at least 75% done, so it seemed to follow that they noticed no gap.
+
+**What settled it:** the checker read the researcher's own later account. The lawyers sometimes remembered more documents than the search had found, and still finished believing they had 75%.
+
+**Lesson:** a wrong estimate doesn't show what people felt. Look for what they said.

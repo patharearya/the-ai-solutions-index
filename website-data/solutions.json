@@ -19515,10 +19515,10 @@
     "latestKnownRound": {
      "amountUSD": 250000000,
      "round": null,
-     "leadInvestor": "Thrive Capital, DST Global",
+     "leadInvestor": "Andreessen Horowitz, hospital systems",
      "otherInvestors": null,
-     "date": "Jan 21, 2026",
-     "source": "https://siliconangle.com/2026/01/21/healthcare-ai-startup-openevidence-raises-250m-12b-valuation/",
+     "date": "Sep 25, 2026",
+     "source": "https://refreshmiami.com/news/openevidence-hits-15b-valuation-as-its-ambitions-move-far-beyond-medical-search/",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -19531,8 +19531,8 @@
      "round": "Seed",
      "leadInvestor": "Initialized Capital",
      "otherInvestors": null,
-     "date": "Sep 8, 2023",
-     "source": "https://techcrunch.com/2023/09/08/glass-health-is-building-an-ai-for-suggesting-medical-diagnoses/",
+     "date": "Sep 11, 2023",
+     "source": "https://www.wilmerhale.com/en/insights/news/20231006-wilmerhale-advises-glass-health-in-5m-seed-round",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -19572,6 +19572,20 @@
     "link": "https://techcrunch.com/2023/09/08/glass-health-is-building-an-ai-for-suggesting-medical-diagnoses/",
     "date": "Sep 8, 2023",
     "type": "News"
+   },
+   {
+    "supports": "OpenEvidence reportedly raised another $250M at a $15B valuation",
+    "publisher": "Refresh Miami, citing Business Insider",
+    "link": "https://refreshmiami.com/news/openevidence-hits-15b-valuation-as-its-ambitions-move-far-beyond-medical-search/",
+    "date": "Sep 25, 2026",
+    "type": "News"
+   },
+   {
+    "supports": "Glass Health: $5M seed round led by Initialized Capital",
+    "publisher": "WilmerHale (Glass Health's law firm)",
+    "link": "https://www.wilmerhale.com/en/insights/news/20231006-wilmerhale-advises-glass-health-in-5m-seed-round",
+    "date": "Sep 11, 2023",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [
@@ -20023,9 +20037,9 @@
   "whyTheyFallShort": "Reruns hide the cause and slow builds, skipped tests let real bugs through, and fixing each flaky test by hand is slow because failures are hard to reproduce.",
   "whyNow": "AI coding agents can now read test logs and code and draft fixes, and AI-written code is raising the volume of tests teams must trust.",
   "whatsUnsolved": "Whether AI fixes truly remove the flakiness instead of masking it.",
-  "howAIIsUsed": "An AI agent reads a project's test history and code, spots tests that flip between pass and fail, works out the likely cause, tests a fix and opens a pull request for a developer to review.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "The agent is in beta and the only results we found are from CircleCI; no independent study yet.",
+  "howAIIsUsed": "An AI agent reads a project's test history and code, works out why a test flips between pass and fail, drafts a fix, reruns the test and opens a pull request for a developer to review. CircleCI supplies the agent. Trunk finds flaky tests with set rules, uses AI to group the failures, and hands the clues to the customer's own coding agent.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests by teams using their own tools, AI fixed about half of the flaky tests it could work on, and developers at Uber accepted 197 of its fixes. We found no test that compared it with developers or timed the savings, and no measured success rate from CircleCI or Trunk.",
   "startups": [
    {
     "name": "CircleCI",
@@ -20577,9 +20591,9 @@
   "whyTheyFallShort": "Brokers handle only part of the job, and many owners sell with no adviser at all.",
   "whyNow": "A huge wave of retirements is underway. AI agents can now scan thousands of websites and financial records to find buyers and draft sale papers fast.",
   "whatsUnsolved": "Proof that AI-led sales get owners better prices or keep more businesses open, and help for the smallest shops that even AI firms may skip.",
-  "howAIIsUsed": "AI agents study each business, build financial models and sale documents, and search thousands of companies to find likely buyers, while a human adviser leads the deal.",
+  "howAIIsUsed": "AI agents study each business, search for likely buyers and draft the sale documents, while a human adviser or broker leads the deal.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results so far come from OffDeal. We found no outside study of AI-led small business sales.",
+  "whyThatAnswer": "Results so far come from OffDeal and Iconic themselves. We found no outside study of whether AI gets more small businesses sold.",
   "startups": [
    {
     "name": "OffDeal",
@@ -22025,8 +22039,8 @@
   "whyNow": "AI agents can now hold real conversations about a product, check if a buyer fits, and book a meeting with a rep within minutes.",
   "whatsUnsolved": "Independent proof that instant AI replies raise sales, and that buyers don't mind talking to AI first. The main HBR data is from 2011.",
   "howAIIsUsed": "AI agents answer website visitors and new leads right away by chat, email or phone, answer product questions, check if they fit, and book meetings with sales reps.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Spara's results are its own. Research shows fast replies matter, but we found no independent study of AI agents doing this.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a randomized test at one online retailer, shoppers who got an instant AI answer bought more than shoppers told no help was available, but the AI alone did no better than human agents. The retailer was testing its own tool, and we found no outside test on business sales leads.",
   "startups": [
    {
     "name": "Spara",

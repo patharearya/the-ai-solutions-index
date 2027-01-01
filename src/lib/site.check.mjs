@@ -7,11 +7,13 @@ const expected = {
   "ASI (formerly Air Space Intelligence)": ["ASI", "formerly Air Space Intelligence"],
   "Air (formerly Govini)": ["Air", "formerly Govini"],
   "Character.ai (sold in bankruptcy, Dec 2026)": ["Character.ai", "sold in bankruptcy, Dec 2026"],
+  "Current (formerly Crete Professionals Alliance)": ["Current", "formerly Crete Professionals Alliance"],
+  "Hyphenate (formerly Maximor)": ["Hyphenate", "formerly Maximor"],
   "Scale AI (Physical AI Data Engine)": ["Scale AI", "Physical AI Data Engine"],
   "Vantaca (powered by HOAi)": ["Vantaca", "powered by HOAi"],
 };
 
-// Every bracketed name in the real data must be one of the five, and split as expected.
+// Every bracketed name in the real data must be one of these, and split as expected.
 const problems = JSON.parse(readFileSync(new URL("../../website-data/solutions.json", import.meta.url), "utf8"));
 const names = new Set(problems.flatMap((p) => p.startups.map((s) => s.name)));
 const bracketed = [...names].filter((n) => n.includes("("));

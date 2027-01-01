@@ -5285,7 +5285,7 @@
     }
    },
    {
-    "name": "Maximor",
+    "name": "Hyphenate (formerly Maximor)",
     "whatItDoes": "AI agents pull transactions from a company's systems to reconcile them and help close the books.",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
@@ -5329,7 +5329,7 @@
     "type": "News"
    },
    {
-    "supports": "Maximor: AI agents pull transactions from a company's systems to reconcile them and help close the books.",
+    "supports": "Hyphenate (formerly Maximor): AI agents pull transactions from a company's systems to reconcile them and help close the books.",
     "publisher": "TechCrunch",
     "link": "https://techcrunch.com/2025/09/29/former-microsoft-executives-launch-ai-agents-to-end-excel-driven-finance-for-mid-market-enterprise-businesses",
     "date": "Sep 29, 2025",
@@ -20533,7 +20533,7 @@
   "whyThatAnswer": "In one field study, books closed about 7.5 days sooner with an AI bookkeeping tool, but accountants' total number of clients didn't grow. Results for Basis and Crete come from the companies. We found no outside test of either.",
   "startups": [
    {
-    "name": "Crete Professionals Alliance",
+    "name": "Current (formerly Crete Professionals Alliance)",
     "whatItDoes": null,
     "foundOnDealroomMap": true,
     "latestKnownRound": {

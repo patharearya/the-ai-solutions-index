@@ -855,3 +855,7 @@ On Arya's go, Onyx came out of P125 (Zoom bought it) and Patronus AI out of P126
 **What settled it:** the fact check. A Zadar patent for a detector with the same name uses two cutoffs and needs no training, and in April 2026 the company published a video on why it walked away from cars. P098 was left unchanged.
 
 **Lesson:** "neural" on a product page isn't proof of AI. Check patents and the company's own videos before suggesting a startup.
+
+## 2027-01-01: two startups shown under their new names
+
+Not a defect. On Arya's go, P123 now lists "Current (formerly Crete Professionals Alliance)" and P222 lists "Hyphenate (formerly Maximor)". Both renamed themselves in 2026, and their stories already used the new names. Hyphenate was added to the list in `tools/build_data.py` of startups found on the maps under another name.

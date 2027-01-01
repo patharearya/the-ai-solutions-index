@@ -58,7 +58,7 @@ field_of = {r["Topic"]: r["Field"] for r, _ in rows("Topics")}
 norm = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", str(s).lower()))
 ON_A_MAP = {norm(r["Company"]) for r, _ in rows("Companies")}
 # Listed on the maps under a slightly different name
-ON_A_MAP |= {norm(s) for s in ("Antaris", "Avallon", "GetReal Security", "Ottonomy", "Prodigal", "Stuut")}
+ON_A_MAP |= {norm(s) for s in ("Antaris", "Avallon", "GetReal Security", "Hyphenate", "Ottonomy", "Prodigal", "Stuut")}
 funding = {r["Startup"]: r for r, _ in rows("Funding")}
 maps = {}
 for r, c in rows("Maps"):

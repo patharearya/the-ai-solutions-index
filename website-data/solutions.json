@@ -9267,9 +9267,9 @@
   "whyTheyFallShort": "88% of firms with craft openings say the jobs are as hard or harder to fill than a year ago.",
   "whyNow": "The industry needs about 349,000 more workers in 2026 and 456,000 in 2027. Data centers add to the competition for skilled workers.",
   "whatsUnsolved": "Making robots work on messy, changing sites at a price small contractors can pay. A 2026 review also found gaps in safety standards and unclear rules on who is responsible for accidents.",
-  "howAIIsUsed": "Self-driving digging machines and layout robots use AI to do some site work, so fewer skilled workers are needed for those jobs.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "A 2026 review found construction robots still have limits and new safety risks on busy job sites.",
+  "howAIIsUsed": "Bedrock's AI drives excavators with nobody in the cab, for jobs such as loading trucks. Civ's robots mark out building sites by satellite positioning. Its pages for those robots don't mention AI.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests by its builders, a self-driving digger moved about as much as an experienced operator, but another did worse at a harder job. We found no independent test of Bedrock or Civ, and nothing showing how much of the worker shortage these machines fill.",
   "startups": [
    {
     "name": "Bedrock Robotics",
@@ -9295,7 +9295,7 @@
      "leadInvestor": "AlleyCorp",
      "otherInvestors": "Bobcat Company, ff Venture Capital",
      "date": "Jul 1, 2025",
-     "source": "https://www.enr.com/articles/60976-automated-layout-startup-civ-robotics-secures-75m-series-a-funding-round",
+     "source": "https://solarbuildermag.com/projects/civ-robotics-secures-7-5m-to-modernize-renewable-energy-construction/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -9963,7 +9963,7 @@
   "whyTheyFallShort": "Training a skilled machinist takes years. Robots alone can't handle the many one-off parts small shops make. Small shops can rarely afford new tech.",
   "whyNow": "Defense and space demand is rising, and new US factories are being announced. AI can now read old engineering drawings and plan how to make parts.",
   "whatsUnsolved": "Proof that AI-run factories make good parts at lower cost, and ways for the many small machine shops to use the same tools.",
-  "howAIIsUsed": "AI software reads engineering drawings, writes the programs that run machines, plans production and helps check part quality, so one worker can run four to six machines.",
+  "howAIIsUsed": "Hadrian's software writes the programs that run cutting and inspection machines and helps plan production. In 2024 the company said this let one person run four to six machines. Interplay Learning uses an AI helper in training for other skilled trades.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Productivity gains come from the company. We found no outside study of AI-run machine shops.",
   "startups": [
@@ -10313,9 +10313,9 @@
   "whoHasIt": "US companies that buy goods from other countries. More than 330,000 importers paid tariffs that the Supreme Court struck down in February 2026.",
   "rootCause": "Tariffs changed quickly, and each shipment needs the right code, rate and paperwork. Small firms often have no customs expert on staff.",
   "currentSolutions": "Customs brokers, trade lawyers, the government's online refund system, and AI that fills out forms and tracks rule changes.",
-  "whyTheyFallShort": "Getting money back isn't automatic. In June 2026, the government said importers would have to sue for about $11 billion in refunds.",
+  "whyTheyFallShort": "Getting money back isn't automatic. In December 2026 a court let importers who hadn't sued ask for refunds on older shipments too, but they still have to file, and the government is appealing.",
   "whyNow": "Refunds are a huge job. Importers paid about $166 billion, and about $100 billion had been paid back by the latest count we found.",
-  "whatsUnsolved": "Help that small importers can afford. One small business had about $20,000 at stake and expected legal fees to cost more than that.",
+  "whatsUnsolved": "Help that small importers can afford, and proof that brokers using these tools file the right codes more often than brokers working alone.",
   "howAIIsUsed": "AI reads invoices and shipping papers, fills out customs forms, sorts goods into tariff codes and watches for rule changes.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "These tools are new. Experts say AI is good at clear-cut checks but still needs people for gray areas.",
@@ -11759,7 +11759,7 @@
   "whatsUnsolved": "Proof beyond one terminal's own numbers. Faster loading also doesn't stop ships from arriving early and waiting, which needs ports and ship owners to share arrival times.",
   "howAIIsUsed": "AI agents and forecasting models help port terminals predict congestion and plan container placement, equipment and loading, so ships are loaded and unloaded faster. It doesn't change when ships arrive.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Gains come from the company: one terminal says it loaded and unloaded ships 5% faster. Waiting at ports has still grown since 2019.",
+  "whyThatAnswer": "The speed gains come from the company: Nodal says one terminal it doesn't name loaded and unloaded ships 5% faster. We found no outside test showing that AI planning gets ships out of port sooner.",
   "startups": [
    {
     "name": "Nodal Networks",
@@ -11770,7 +11770,7 @@
      "round": "Seed",
      "leadInvestor": "Eniac Ventures",
      "otherInvestors": "NewRoad Capital Partners, Riot Ventures, Trail Mix Ventures, Liquid 2 Ventures",
-     "date": "Nov 20, 2026",
+     "date": "Nov 19, 2026",
      "source": "https://pulse2.com/nodal-networks-raises-11-3-million-for-ai-powered-freight-operations/",
      "whatTheFigureIs": "Latest round"
     }
@@ -12223,7 +12223,7 @@
   "whyTheyFallShort": "Training takes time and managers leave. Higher fees fall on homeowners. Older software still leaves most tasks manual.",
   "whyNow": "New housing is often built inside associations, and AI agents can now handle routine back-office and resident tasks.",
   "whatsUnsolved": "Independent data on whether AI lets each manager handle more communities without hurting service.",
-  "howAIIsUsed": "AI agents answer homeowner questions, approve and code invoices, update accounts, and draft budgets and board packets for managers to review.",
+  "howAIIsUsed": "AI agents answer homeowner questions, code invoices and move them through approval steps, update accounts, and draft budgets. Staff set the rules and review exceptions and larger bills.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Vantaca reports fast growth, but we found no independent study of time saved or service quality.",
   "startups": [
@@ -12421,7 +12421,7 @@
   "whyTheyFallShort": "Hiring can't keep up, and a poor match of technician to job means lost sales, repeat visits and long waits for customers.",
   "whyNow": "AI agents can now take calls, book jobs and weigh each technician's skills, location and track record in real time.",
   "whatsUnsolved": "Independent proof that AI dispatch raises jobs done per technician.",
-  "howAIIsUsed": "AI takes in calls and messages, books jobs, and assigns each one to the technician best suited by skills, location, availability and past results, reshuffling the schedule as the day changes.",
+  "howAIIsUsed": "Probook's AI assigns each job to the technician it rates the best fit, using skills, location, availability and past results, and reshuffles the schedule as the day changes. Avoca's AI mostly answers calls and messages and books jobs.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Large home service brands use Probook, but the results we found are customer and company claims, not independent studies.",
   "startups": [

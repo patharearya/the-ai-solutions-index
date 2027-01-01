@@ -769,3 +769,15 @@ P222, P218, P210, P242, P251 and P252 are written, and the field is finished. P2
 **What settled it:** Chainalysis's own blog, which the same batch's P242 already quoted. It says the company groups wallets with fixed rules, not machine learning. So the test had no AI in it. The label now rests on a different study, which its own builders ran.
 
 **Lesson:** before using a test as evidence for AI, check that the part tested is the part that uses AI. One checker reading both stories is what caught it.
+
+## 2027-01-01: the last batch from Construction, real estate & logistics
+
+P039, P140, P104, P031, P200 and P260 are written, and the field is finished. P039 changed from "Not proven yet" to "Needs improvement". 260 of 271 stories are done.
+
+**What broke:** the P140 draft said new workers trained in 30 days tend Hadrian's cutting machines, right beside its claim that one person runs four to six machines.
+
+**First diagnosis:** the draft's own source says the floor crew loads and watches the machines, so new hires were taken to be that crew.
+
+**What settled it:** the same article, further on. Entry technicians don't run the cutting machines. The next job up takes a year as a technician plus six months on computer-controlled machines.
+
+**Lesson:** before putting two claims about workers side by side, check that they're about the same workers.

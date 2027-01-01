@@ -665,3 +665,15 @@ P292, P221, P052, P190, P110 and P181 are written. P292, P190 and P181 changed f
 **What settled it:** the checker looked for how each trial recorded time. In both, teachers wrote down their own time in weekly diaries. What the trials add is a comparison group picked by chance.
 
 **Lesson:** a randomized trial can still rest on people's own reports. Say how each number was recorded before comparing two of them.
+
+## 2026-12-31: second batch in AI agents & business software
+
+P234, P164, P158, P213, P284 and P162 are written. All but P162 changed from "Not proven yet" to "Needs improvement". P285 now links RAND's own report. 214 of 271 stories are done.
+
+**What broke:** the P284 draft said Rogers "won on the comma" in its contract fight with Aliant, and ended on that line.
+
+**First diagnosis:** a law firm's article said Rogers won the battle over the comma, so the draft looked well sourced.
+
+**What settled it:** the checker read the regulator's 2007 decision. It used the French version of the contract and said it didn't need to decide on punctuation at all.
+
+**Lesson:** for who won and why, read the decision itself. Accounts of a famous case keep the famous detail.

@@ -19666,8 +19666,8 @@
   "whyNow": "AI agents can now read filings and data feeds and work inside Excel, PowerPoint and Word to draft the routine parts of deal work.",
   "whatsUnsolved": "Independent proof that AI cuts junior hours without errors in client work, and what it means for how juniors learn the job.",
   "howAIIsUsed": "AI agents read filings, data feeds and firm documents, then build comparable company tables, draft slides and memos, and answer research questions for bankers to check.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Usage and growth figures come from the company. We found no independent study showing AI has reduced junior banker hours.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI drafts quickly, but in the biggest test we found, the best model's work was nearly good enough to send only 16% of the time, and bankers said most drafts needed major rework or were unusable. We found no outside test of Rogo or Hebbia, and nothing showing shorter weeks.",
   "startups": [
    {
     "name": "Rogo",
@@ -19931,12 +19931,12 @@
   "whoHasIt": "Software teams. Google's 2025 DORA report, from nearly 5,000 tech workers, found AI adoption raises delivery speed but still increases delivery instability.",
   "rootCause": "Agents produce large changes quickly, but reviewers can't see the prompts and reasoning behind the code, and tools were built for human-written code.",
   "currentSolutions": "Manual code review, tests and checks before release, AI review bots, and new tools that record what agents did and why.",
-  "whyTheyFallShort": "Review and testing have become the bottleneck, and only about 3% of developers say they highly trust AI-made code.",
+  "whyTheyFallShort": "Review and testing have become the bottleneck, and in Google's 2025 survey only about a quarter of tech workers said they trust AI-made code a lot or a great deal.",
   "whyNow": "Most developers now use AI daily, and AI agents can write whole features, so code volume is surging.",
   "whatsUnsolved": "Whether tracking agent context and AI-assisted review actually lowers bugs and failed releases.",
-  "howAIIsUsed": "Tools save the prompts, reasoning and decisions behind each AI-written change alongside the code, so humans and other AI agents can review, search and audit it.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Entire launched in 2026 and its tools are early; we found no independent data showing fewer bugs or faster reviews.",
+  "howAIIsUsed": "CodeRabbit's AI reads each proposed change, searches the project for context and comments on likely problems. Entire saves the prompts and reasoning behind AI-written code, and runs its own AI reviewers. A team can require a person to approve each change.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests, AI reviewers found many real bugs, but developers turned down more of CodeRabbit's comments than they accepted, and no study proved that users meet fewer bugs. We found no outside test of Entire.",
   "startups": [
    {
     "name": "Entire",
@@ -19983,11 +19983,11 @@
     "type": "Industry survey"
    },
    {
-    "supports": "Only 3% of developers report high trust in AI-generated output",
-    "publisher": "InfoQ",
-    "link": "https://www.infoq.com/news/2025/09/dora-state-of-ai-in-dev-2025",
+    "supports": "4% of tech workers trust the quality of AI-made code a great deal, and 20% a lot",
+    "publisher": "Google DORA (2025 State of AI-assisted Software Development)",
+    "link": "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
     "date": "Sep 2025",
-    "type": "News"
+    "type": "Industry survey"
    },
    {
     "supports": "Former GitHub CEO Thomas Dohmke raised a $60 million seed for Entire, a tool to manage code written by AI agents",
@@ -20371,15 +20371,15 @@
   "topic": "AI phone agents and call centers",
   "rankInTopic": 3,
   "problem": "More car loans are going unpaid, and lenders struggle to handle borrower calls",
-  "whoHasIt": "Auto lenders and borrowers. The NY Fed says 3.02% of auto loan balances moved into serious delinquency (90+ days late) in the year to Q3 2026, the highest since 2010.",
+  "whoHasIt": "Auto lenders and borrowers. The NY Fed says 3.02% of auto loan balances moved into serious delinquency (90+ days late) in the year to Q3 2026, about the same as the year before.",
   "rootCause": "Higher car prices and loan rates strain borrowers. Each late loan needs calls about payments, payoffs and insurance, handled by call centers that must follow strict debt rules.",
   "currentSolutions": "Human call centers, letters, texts and auto-dialers, outsourced collectors, and AI voice agents that call borrowers and take payments while following the rules.",
   "whyTheyFallShort": "Call centers are costly and slow to staff up when late payments rise. Human agents make compliance mistakes. Borrowers often can't reach anyone after hours.",
   "whyNow": "AI voice agents can now hold natural phone calls, take payments and log every word for compliance checks, at any hour.",
   "whatsUnsolved": "Independent proof that AI collection calls treat borrowers fairly and follow debt laws, and clear rules from regulators on AI calls.",
   "howAIIsUsed": "AI voice agents call and answer borrowers, take payments, handle payoff and insurance questions, and record calls so compliance can be checked.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Claims of lower costs and better compliance come from Salient and its investors. We found no independent study of AI loan servicing calls.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a large study at a Chinese online lender, people collected more than AI callers did. In a smaller Chinese bank test, male-voiced bots did better than male human agents. We found no outside test on car loans, or of Salient or Prodigal.",
   "startups": [
    {
     "name": "Salient",
@@ -20391,7 +20391,7 @@
      "leadInvestor": "Andreessen Horowitz",
      "otherInvestors": "Y Combinator",
      "date": "Jul 28, 2025",
-     "source": "https://builtin.com/articles/salient-raises-60m-20250729",
+     "source": "https://www.cuinsight.com/press-release/salient-secures-60-million-dollars-to-expand-ai-powered-loan-servicing-platform/",
      "whatTheFigureIs": "Latest round"
     }
    },
@@ -20402,10 +20402,10 @@
     "latestKnownRound": {
      "amountUSD": 12000000,
      "round": "Series A",
-     "leadInvestor": "Accel, Menlo Ventures",
-     "otherInvestors": null,
-     "date": "Dec 2025",
-     "source": "https://yourstory.com/2025/12/prodigal-ai-debt-collection-loan-servicing-platform-funding",
+     "leadInvestor": "Menlo Ventures",
+     "otherInvestors": "Accel",
+     "date": "Jul 22, 2021",
+     "source": "https://menlovc.com/perspective/our-series-a-investment-in-prodigal-humanizing-the-lending-process-ecosystem/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -20445,6 +20445,20 @@
     "link": "https://yourstory.com/2025/12/prodigal-ai-debt-collection-loan-servicing-platform-funding",
     "date": "Dec 2025",
     "type": "News"
+   },
+   {
+    "supports": "Salient: $60M Series A led by Andreessen Horowitz",
+    "publisher": "Andreessen Horowitz",
+    "link": "https://a16z.com/announcement/investing-in-salient/",
+    "date": "Jul 28, 2025",
+    "type": "Company announcement"
+   },
+   {
+    "supports": "Prodigal: $12M Series A led by Menlo Ventures",
+    "publisher": "Menlo Ventures",
+    "link": "https://menlovc.com/perspective/our-series-a-investment-in-prodigal-humanizing-the-lending-process-ecosystem/",
+    "date": "Jul 22, 2021",
+    "type": "Company announcement"
    }
   ],
   "dealroomMaps": [
@@ -20708,13 +20722,13 @@
   "topic": "AI services and rollups",
   "rankInTopic": 3,
   "problem": "Financial advisors lose hours every week to prep, notes and follow-up around client meetings",
-  "whoHasIt": "Financial advisors and their clients. Kitces Research found advisors spend about 8.8 hours a week in client meetings, plus 5.3 hours preparing and more on follow-up.",
+  "whoHasIt": "Financial advisors and their clients. Kitces Research, in a survey published in 2019, found advisors spend about 8.8 hours a week in client meetings, plus 5.3 hours preparing and more on follow-up.",
   "rootCause": "Every meeting needs notes, compliance records, CRM updates, tasks and follow-up emails, mostly done by hand by the advisor or support staff.",
   "currentSolutions": "Paraplanners and assistants, CRM templates, typing notes by hand, and AI meeting assistants that record, summarize and file notes and tasks.",
   "whyTheyFallShort": "Support staff are costly. Hand notes are slow and uneven, which also creates compliance risk. Kitces found technology had not raised advisor productivity for years.",
   "whyNow": "AI can now turn a recorded meeting into notes, compliance records, CRM updates and draft emails in minutes.",
   "whatsUnsolved": "Independent measures of time saved and whether advisors serve more clients, plus privacy and recording-consent rules for client meetings.",
-  "howAIIsUsed": "AI records client meetings, writes notes and compliance records, updates the CRM, prepares briefs for the next meeting and drafts follow-up emails.",
+  "howAIIsUsed": "AI follows client meetings (some tools record them, others only transcribe), writes notes and compliance records, updates the CRM, prepares briefs for the next meeting and drafts follow-up emails.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "The claim of up to 20 hours saved a week comes from the company. We found no independent study of AI meeting assistants for advisors.",
   "startups": [
@@ -21240,8 +21254,8 @@
   "whyNow": "AI can now hold natural spoken interviews in many languages and analyze thousands of conversations quickly.",
   "whatsUnsolved": "Independent proof that AI-led interviews are as accurate as human ones, and that they keep fake respondents out.",
   "howAIIsUsed": "An AI interviewer holds voice or video interviews with many people at once, asks follow-up questions, and turns the answers into reports. Another approach builds AI stand-ins for real consumers and surveys them instead.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Large firms such as CVS Health use these tools, but we found no independent study comparing the results with human-led research. Critics doubt that AI stand-ins act like real people.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one study, AI interviewers found about as many customer needs as people did, and far more for a similar budget. AI stand-ins for real people have a weaker record. We found no independent study of Outset or Simile by name.",
   "startups": [
    {
     "name": "Outset",
@@ -21596,15 +21610,15 @@
   "topic": "Legal AI",
   "rankInTopic": 2,
   "problem": "Companies lose almost 9% of value each year through poorly managed contracts, and legal teams can't review every contract closely",
-  "whoHasIt": "Company legal, sales and procurement teams. World Commerce and Contracting finds the average business loses almost 9% of annual value through poor contract management.",
+  "whoHasIt": "Company legal, sales and procurement teams. World Commerce and Contracting says the average business loses almost 9% of value a year through poor contract management. It said its 2014 figure could not be scientifically validated, and a 2022 update put it at 8.6%.",
   "rootCause": "Contracts pile up in email and shared drives, reviews are manual, and teams miss renewal dates, obligations and risky terms.",
   "currentSolutions": "Lawyers reading contracts, templates and playbooks, contract management software, and AI that reviews terms and tracks obligations.",
   "whyTheyFallShort": "The least efficient teams spend over $10,000 just to review and process one contract, and missed terms cost money.",
   "whyNow": "AI language models can now read contracts, compare them to company rules and flag risky terms in minutes.",
   "whatsUnsolved": "Independent proof that AI review cuts value loss, not just review time.",
   "howAIIsUsed": "AI reads contracts, flags terms that break company rules, suggests edits, and pulls out dates and obligations so they are tracked.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Widely used, but value-loss figures come from industry groups and vendors, with no independent test of AI's effect.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In tests, AI was fast and sometimes judged contract terms about as well as junior lawyers. But lawyers did better at marking up contracts, and in one test most AI risk alerts were false. No test showed companies losing less money.",
   "startups": [
    {
     "name": "Ironclad",

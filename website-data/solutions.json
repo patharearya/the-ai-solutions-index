@@ -16662,7 +16662,7 @@
   "whatsUnsolved": "Answers that are always correct and current, and making sure AI never shows a worker files they should not see.",
   "howAIIsUsed": "AI connects to a company's apps, searches all of them at once, and writes a short answer with links to the source files, following each person's access rights.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "In a nine-person pilot at a Canadian utility, a search assistant cut the typical task from 14.2 to 8.3 minutes, but the team that built it ran the test. We found no outside test of Glean or Onyx, or of searching across several company apps.",
+  "whyThatAnswer": "In a nine-person pilot at a Canadian utility, a search assistant cut the typical task from 14.2 to 8.3 minutes, but the team that built it ran the test. We found no outside test of Glean, or of searching across several company apps.",
   "startups": [
    {
     "name": "Glean",
@@ -16675,20 +16675,6 @@
      "otherInvestors": null,
      "date": "Jun 10, 2025",
      "source": "https://techcrunch.com/2025/06/10/enterprise-ai-startup-glean-lands-a-7-2b-valuation",
-     "whatTheFigureIs": "Latest round"
-    }
-   },
-   {
-    "name": "Onyx",
-    "whatItDoes": "Search tool that connects to more than 40 company data sources so workers can find information. Based in San Francisco.",
-    "foundOnDealroomMap": true,
-    "latestKnownRound": {
-     "amountUSD": 10000000,
-     "round": "Seed",
-     "leadInvestor": "Khosla Ventures, First Round Capital",
-     "otherInvestors": "Y Combinator",
-     "date": "Mar 12, 2025",
-     "source": "https://techcrunch.com/2025/03/12/why-onyx-thinks-its-open-source-solution-will-win-enterprise-search/",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -16723,10 +16709,10 @@
     "type": "News"
    },
    {
-    "supports": "Onyx: Search tool that connects to more than 40 company data sources so workers can find information. Based in San Francisco.",
-    "publisher": "TechCrunch",
-    "link": "https://techcrunch.com/2025/03/12/why-onyx-thinks-its-open-source-solution-will-win-enterprise-search/",
-    "date": "Mar 12, 2025",
+    "supports": "Zoom bought Onyx, price not disclosed",
+    "publisher": "CXM World",
+    "link": "https://cxm.world/customer-experience/zoom-onyx-enterprise-ai-search/",
+    "date": "Sep 25, 2026",
     "type": "News"
    }
   ],
@@ -17235,20 +17221,6 @@
      "source": "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
      "whatTheFigureIs": "Latest round"
     }
-   },
-   {
-    "name": "Patronus AI",
-    "whatItDoes": "AI that tests other AI systems for errors",
-    "foundOnDealroomMap": true,
-    "latestKnownRound": {
-     "amountUSD": 50000000,
-     "round": "Series B",
-     "leadInvestor": "Greenfield Partners",
-     "otherInvestors": "Notable Capital, Lightspeed, Datadog, Samsung",
-     "date": "Jun 25, 2026",
-     "source": "https://techcrunch.com/2026/06/25/patronus-ai-lands-50m-to-build-digital-worlds-that-stress-test-ai-agents/",
-     "whatTheFigureIs": "Latest round"
-    }
    }
   ],
   "keyFindings": [
@@ -17281,11 +17253,11 @@
     "type": "News"
    },
    {
-    "supports": "Patronus AI: AI that tests other AI systems for errors",
-    "publisher": "TechCrunch",
-    "link": "https://techcrunch.com/2026/06/25/patronus-ai-lands-50m-to-build-digital-worlds-that-stress-test-ai-agents/",
-    "date": "Jun 25, 2026",
-    "type": "News"
+    "supports": "Patronus AI's judges, including Lynx, are retired",
+    "publisher": "Patronus AI",
+    "link": "https://docs.patronus.ai/docs",
+    "date": "Opened Jan 1, 2027",
+    "type": "Company or trade blog"
    }
   ],
   "dealroomMaps": [

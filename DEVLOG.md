@@ -843,3 +843,15 @@ Arya settled the last eight label questions. P107 and P199 went from "Needs impr
 **First diagnosis:** the higher-label rule settled both.
 
 **What settled it:** `RATING.md` asks first whether a fair outside test exists. P236 had already been kept down for the same reason, so the three are now treated alike.
+
+## 2027-01-01: two startups removed, and a replacement that didn't hold up
+
+On Arya's go, Onyx came out of P125 (Zoom bought it) and Patronus AI out of P126 (it retired its AI judges). Each story now has one startup. P165 now says Patronus AI sold testing tools "at the time". The site lists 481 startups.
+
+**What broke:** Zadar Labs was picked to replace both startups in P098, because its site says a "neural algorithm" finds real objects in radar signals and lists driver assistance as a use.
+
+**First diagnosis:** a good match on AI, cars and bad weather.
+
+**What settled it:** the fact check. A Zadar patent for a detector with the same name uses two cutoffs and needs no training, and in April 2026 the company published a video on why it walked away from cars. P098 was left unchanged.
+
+**Lesson:** "neural" on a product page isn't proof of AI. Check patents and the company's own videos before suggesting a startup.

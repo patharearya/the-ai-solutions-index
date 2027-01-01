@@ -5266,9 +5266,9 @@
   "whyTheyFallShort": "Gartner says finance technology has not delivered the hoped-for capacity gains, and errors can reach published financial statements.",
   "whyNow": "A shortage of accountants plus AI that can read contracts and invoices has led startups to build checking agents.",
   "whatsUnsolved": "Whether AI agents cut errors and restatements in audited results, not just hours spent.",
-  "howAIIsUsed": "AI agents read contracts, orders and invoices, compare them with billing and accounting systems around the clock, and flag mismatches before the books close.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Results such as hours saved come from the companies, and we found no independent study of error reduction.",
+  "howAIIsUsed": "AI suggests how to match bank records with the books, flags what doesn't fit and drafts explanations. At Numeric, people approve rules that ordinary software then applies.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In one outside test, AI suggestions helped accountants sort transactions more accurately. We found nothing showing that AI means fewer books corrected later, and no outside test of these two startups.",
   "startups": [
    {
     "name": "Numeric",
@@ -5289,12 +5289,12 @@
     "whatItDoes": "AI agents pull transactions from a company's systems to reconcile them and help close the books.",
     "foundOnDealroomMap": true,
     "latestKnownRound": {
-     "amountUSD": 9000000,
-     "round": "Seed",
-     "leadInvestor": "Foundation Capital",
-     "otherInvestors": "Gaia Ventures, Boldcap, Aravind Srinivas, others",
-     "date": "Sep 29, 2025",
-     "source": "https://techcrunch.com/2025/09/29/former-microsoft-executives-launch-ai-agents-to-end-excel-driven-finance-for-mid-market-enterprise-businesses",
+     "amountUSD": 45000000,
+     "round": "Series A",
+     "leadInvestor": "Nexus Venture Partners",
+     "otherInvestors": "B Capital, Foundation Capital, BoldCap, Gaia Ventures",
+     "date": "Oct 27, 2026",
+     "source": "https://hyphenate.ai/knowledge-hub/hyphenate-series-a-fundraise",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -7766,14 +7766,14 @@
   "rankInTopic": 1,
   "problem": "Private credit and private equity have grown huge, but their holdings are valued rarely and their data arrives in piles of PDFs",
   "whoHasIt": "Pension funds, insurers, wealthy investors and fund managers. A global regulators group put private credit at $1.5 trillion to $2 trillion at the end of 2024. The IMF warns its valuations are infrequent and hard to assess.",
-  "rootCause": "Private loans and company stakes rarely trade, so there is no market price. Updates come as quarterly reports, capital calls and statements in many formats, often by email or portal.",
+  "rootCause": "Private loans and company stakes rarely trade, so there is usually no public market price. Updates come as quarterly reports, capital calls and statements in many formats, often by email or portal.",
   "currentSolutions": "Spreadsheets, back-office teams and outsourced fund administrators, valuation advisers, and AI software that collects these documents, pulls out the numbers and checks valuations.",
   "whyTheyFallShort": "Manual work is slow and error-prone, so data is often weeks old. The IMF warns stale, subjective valuations could cause a loss of confidence in a downturn.",
   "whyNow": "Private markets keep growing and regulators want more transparency, while AI can now read financial documents in many formats.",
   "whatsUnsolved": "Whether AI-assisted valuations are more accurate and timely, judged by independent auditors or regulators.",
   "howAIIsUsed": "AI and machine learning gather fund documents from portals and inboxes, sort them, and pull out key figures.",
   "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Canoe, now owned by Bloomberg, says it processes over 25 million documents a year, but we found no independent study on accuracy or on whether valuations got more timely.",
+  "whyThatAnswer": "We found no outside test of AI reading real private fund reports against staff, and none showing that holdings are valued more fairly or sooner. In tests on similar documents, AI still made many mistakes.",
   "startups": [
    {
     "name": "Arch",
@@ -8322,8 +8322,8 @@
   "whyNow": "Generative AI helps fraudsters create convincing fake documents, while lenders can now link many data sources in real time.",
   "whatsUnsolved": "Industry-wide data on how much synthetic fraud scoring cuts losses, and how often real applicants are wrongly flagged.",
   "howAIIsUsed": "Machine learning models compare details on each application with many data sources and past fraud cases, and give lenders a real-time score for synthetic fraud or identity theft.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Over 100 banks use these scores, but lenders still had about $2.4 billion at risk in June 2026, and we found no independent study of accuracy.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "The success figures come from the sellers or from single credit unions that didn't explain how they measured. We found no outside test of caught fraud, money saved or real people wrongly turned away.",
   "startups": [
    {
     "name": "SentiLink",
@@ -8521,14 +8521,14 @@
   "rankInTopic": 1,
   "problem": "Americans lost a record $11.4 billion to crypto scams in 2025, and stolen funds move across blockchains faster than police can follow",
   "whoHasIt": "Crypto users, especially older adults, plus banks, exchanges and police. The FBI says crypto fraud losses rose from $9.3 billion in 2024, and $7.2 billion of the 2025 losses came from investment scams.",
-  "rootCause": "Scammers build trust online, then move victims' money through many wallets, chains and exchanges in minutes, and investigators trace by hand.",
+  "rootCause": "Scammers build trust online, then move victims' money through many wallets, chains and exchanges in minutes, and tracing by hand is often too slow.",
   "currentSolutions": "Exchange fraud checks, consumer warnings, police seizures, and blockchain analytics tools that use AI to link wallets and flag scam funds.",
   "whyTheyFallShort": "Losses keep breaking records, and manual tracing can't keep up with automated laundering across many blockchains.",
   "whyNow": "Stablecoins and crypto are moving into mainstream payments, and AI agents can now speed up blockchain investigations.",
   "whatsUnsolved": "Whether AI tracing measurably increases recovered funds and stops scams earlier.",
-  "howAIIsUsed": "AI and machine learning map links between wallets across many blockchains, flag addresses tied to scams and laundering, and AI agents help investigators follow money at scale.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Police and banks use these tools, but we found no independent data on how much they raise recovery or cut losses.",
+  "howAIIsUsed": "Software follows payments across blockchains and groups wallets. TRM Labs uses machine learning for the grouping. Chainalysis uses fixed rules there, and machine learning to suggest leads and spot scams.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In outside tests, tracing tools rarely named a wrong address but missed many right ones. We found no test showing that AI gets more money back or stops scams sooner.",
   "startups": [
    {
     "name": "TRM Labs",
@@ -8541,7 +8541,7 @@
      "otherInvestors": "CMT Digital, Goldman Sachs, Bessemer Venture Partners, Thoma Bravo",
      "date": "Feb 4, 2026",
      "source": "https://www.theblock.co/news/business/2026-02-04-crypto-analytics-firm-trm-labs-reaches-unicorn-status-following-70m-blockchain-capital-led-series-c-388456",
-     "whatTheFigureIs": "Latest round"
+     "whatTheFigureIs": "Last round with a known amount"
     }
    },
    {
@@ -8645,15 +8645,15 @@
   "topic": "Stablecoins and crypto",
   "rankInTopic": 2,
   "problem": "North Korean state hackers steal hundreds of millions to billions of dollars in crypto a year and launder it through thousands of wallets",
-  "whoHasIt": "Crypto exchanges, custodians, their customers, and governments enforcing sanctions. A US State Department official said North Korea likely stole more than $2 billion in 2025, up from at least $659 million in 2024.",
+  "whoHasIt": "Crypto exchanges, custodians, their customers, and governments enforcing sanctions. A US State Department official said North Korea likely stole more than $2 billion in 2025, up from at least $659 million in 2024. The Justice Department says more than $6 billion was stolen from Binance in October 2026.",
   "rootCause": "Hackers trick employees with fake job offers and malware, then split stolen funds across many wallets and blockchains to hide the trail.",
   "currentSolutions": "Exchange security teams, law enforcement, sanctions, and blockchain analytics tools that trace and flag stolen funds so exchanges can freeze them.",
-  "whyTheyFallShort": "Funds move in minutes while tracing takes days, and only a small share is ever frozen or recovered.",
-  "whyNow": "Thefts keep growing: the FBI tied the record $1.5 billion Bybit theft in February 2025 to North Korea.",
+  "whyTheyFallShort": "Funds can move in minutes. Bybit says about 5% of its stolen money had been frozen or recovered by August 2026, and coins with no issuer to lock them are the hardest to stop.",
+  "whyNow": "Thefts keep growing: the FBI tied the $1.5 billion Bybit theft in February 2025 to North Korea, and US officials blamed it for an even larger theft from Binance in October 2026.",
   "whatsUnsolved": "How much stolen crypto analytics tools help freeze or recover, measured independently.",
-  "howAIIsUsed": "Software uses data models and machine learning to group wallets that belong to the same actor, follow stolen funds across blockchains, and alert exchanges in near real time.",
+  "howAIIsUsed": "Software groups wallets that belong to the same hands, using fixed rules and, at TRM Labs, machine learning. It then follows stolen funds and alerts exchanges, where people decide whether to freeze them.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "Tracing helps the FBI name attackers and wallets, but thefts keep rising and most stolen funds are laundered before they can be frozen.",
+  "whyThatAnswer": "In one outside test, rule-based wallet links were rarely wrong but many were missed. AI grouped laundered money better in a test run by its own builders. Nobody has measured how much more gets frozen or returned.",
   "startups": [
    {
     "name": "Chainalysis",
@@ -8680,7 +8680,7 @@
      "otherInvestors": "CMT Digital, Goldman Sachs, Bessemer Venture Partners, Thoma Bravo",
      "date": "Feb 4, 2026",
      "source": "https://www.theblock.co/news/business/2026-02-04-crypto-analytics-firm-trm-labs-reaches-unicorn-status-following-70m-blockchain-capital-led-series-c-388456",
-     "whatTheFigureIs": "Latest round"
+     "whatTheFigureIs": "Last round with a known amount"
     }
    }
   ],
@@ -8777,8 +8777,8 @@
   "whyNow": "Generative AI tools keep improving and getting cheaper, and stablecoin and crypto growth brings more online sign-ups to verify.",
   "whatsUnsolved": "Whether AI detectors can keep up as fake media keeps improving.",
   "howAIIsUsed": "Machine learning models check ID images, selfies and device signals for signs of AI-made or edited media, and link related sign-ups to spot fraud rings.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Persona processed over 300 million verifications in 2024, but we found no independent test of how many deepfakes it catches.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "In a US government test, a few products caught fake ID cards well and others did badly. Those fakes weren't made with AI, and we found no outside test showing less fraud at banks or crypto firms.",
   "startups": [
    {
     "name": "Persona",

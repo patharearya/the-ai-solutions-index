@@ -757,3 +757,15 @@ P009, P010, P048, P075, P072 and P274 are written, and the field is finished. P0
 **What settled it:** the sentence before it. The original data had already marked all four as not eligible. The check didn't miss a copying mistake. It lost something that was right.
 
 **Lesson:** when a source says a check failed to find something, look at what the unchecked version said.
+
+## 2027-01-01: the last batch from Finance & insurance
+
+P222, P218, P210, P242, P251 and P252 are written, and the field is finished. P222, P242 and P252 changed from "Not proven yet" to "Needs improvement". P210 changed from "Needs improvement" to "Not proven yet". 254 of 271 stories are done.
+
+**What broke:** the P251 draft used a Delft University test of Chainalysis as its best evidence on AI that groups crypto wallets, and both raters had relied on the same test.
+
+**First diagnosis:** a fair outside test of a listed product, limited only because it "didn't isolate the AI parts".
+
+**What settled it:** Chainalysis's own blog, which the same batch's P242 already quoted. It says the company groups wallets with fixed rules, not machine learning. So the test had no AI in it. The label now rests on a different study, which its own builders ran.
+
+**Lesson:** before using a test as evidence for AI, check that the part tested is the part that uses AI. One checker reading both stories is what caught it.

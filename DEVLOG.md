@@ -781,3 +781,17 @@ P039, P140, P104, P031, P200 and P260 are written, and the field is finished. P0
 **What settled it:** the same article, further on. Entry technicians don't run the cutting machines. The next job up takes a year as a technician plus six months on computer-controlled machines.
 
 **Lesson:** before putting two claims about workers side by side, check that they're about the same workers.
+
+## 2027-01-01: six more stories from Energy, climate & materials
+
+P246, P016, P273, P115, P141 and P283 are written. P273 and P283 changed from "Not proven yet" to "Needs improvement". P016 changed from "Needs improvement" to "Not proven yet". 266 of 271 stories are done.
+
+**What broke:** the P273 draft gave National Grid's 30% drop in customers losing power and then said nothing we read compares AI-guided trimming with an ordinary schedule.
+
+**First diagnosis:** a fair reading, since the article calls the sample small and no separate test turned up in the search.
+
+**What settled it:** the sentence before the 30% in the same article. Trimming on a schedule usually brought an 8 to 11% drop, measured the same way. The utility had made the comparison, though it's small and uncontrolled.
+
+**Lesson:** before writing "nothing compares", reread the sources already in the story for the other half of the comparison.
+
+**Also fixed:** `blind_entry.py` refused P283 because a source's web address contains the word "supports". It now looks for field names only, and it still stops a real leak.

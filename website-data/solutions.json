@@ -13193,7 +13193,7 @@
   "whyTheyFallShort": "GAO found the US has only one foundry able to make large titanium castings for some key weapons, a single point of failure.",
   "whyNow": "War in Ukraine drained stockpiles, and AI generative design plus industrial 3D printing can now make strong metal structures quickly.",
   "whatsUnsolved": "Whether AI-designed 3D-printed structures can be certified and built at the volumes and costs weapons programs need.",
-  "howAIIsUsed": "AI generative design software works out the lightest strong shape for a structure, industrial 3D printers make it in metal, and robots assemble it without fixed tooling.",
+  "howAIIsUsed": "Divergent's AI works out the lightest strong shape for a part, printers make it in metal and robots join the pieces without custom tooling. Hadrian's software turns old drawings into instructions for automated machining.",
   "isItWorking": "Not proven yet",
   "whyThatAnswer": "Divergent's results are company claims, and we found no independent cost or speed data.",
   "startups": [
@@ -13298,9 +13298,9 @@
   "whyTheyFallShort": "Building is slow. Nearly 400 of about 900 planned transmission projects are behind their original dates. Imports supply 80% of US power transformers, and orders can take years.",
   "whyNow": "Summer peak demand in North America is forecast to grow by 224 GW over ten years, 69% more than the forecast made a year earlier.",
   "whatsUnsolved": "How big the gap will be. The grid reliability group NERC sees elevated or high risk in 13 of 23 areas. A review paid for by environmental groups says NERC is too pessimistic and data center growth may be overstated.",
-  "howAIIsUsed": "AI models study hourly power use on existing lines to find spare room, so new users like data centers can connect without waiting for new lines.",
-  "isItWorking": "Needs improvement",
-  "whyThatAnswer": "An Oregon utility used it to connect about 80 MW of data centers sooner, but the utility says this alone can't handle the largest data center plans.",
+  "howAIIsUsed": "GridCARE's AI searches possible sites and hours for spare room on existing lines, so new users like data centers can connect sooner. Splight's software watches lines in real time and can order users or wind farms to cut back if one fails.",
+  "isItWorking": "Not proven yet",
+  "whyThatAnswer": "An Oregon utility says the software uncovered more than 80 MW of room for data centers, but we found no count of how much is in use and no outside test against the usual way of planning.",
   "startups": [
    {
     "name": "GridCARE",
@@ -13812,8 +13812,8 @@
   "whyNow": "Frequent high-resolution satellite images and AI now let utilities check whole networks for tree risk.",
   "whatsUnsolved": "Independent proof of fewer outages from AI-planned trimming.",
   "howAIIsUsed": "AI scans satellite, drone and ground images of power networks to find trees growing toward or leaning over lines and ranks where crews should trim first.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "Several large utilities use these tools, but the claim of 15% fewer storm outages comes from AiDASH, which Schneider Electric is buying.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "AI maps of trees near power lines matched arborists' checks well. One utility reported bigger drops in outages than with ordinary trimming, but the sample was small and it wasn't a controlled test.",
   "startups": [
    {
     "name": "Treeswift",
@@ -14427,7 +14427,7 @@
   "whatsUnsolved": "Speed after a discovery. AI doesn't speed up permits, and a new US mine takes about 29 years on average to open. KoBold's biggest copper project is in Zambia, not the US.",
   "howAIIsUsed": "AI sifts huge amounts of map and rock data to predict where metals are hidden, so companies drill in better spots. It doesn't speed up permits.",
   "isItWorking": "Needs improvement",
-  "whyThatAnswer": "AI helped find a huge copper deposit in Zambia in 2024, but in the US, permits are the main cause of delays.",
+  "whyThatAnswer": "In studies, AI maps were better than older maps at picking out known deposits. We found no fair test showing that AI-picked drill holes find more new metal.",
   "startups": [
    {
     "name": "KoBold Metals",
@@ -14557,7 +14557,7 @@
      "leadInvestor": null,
      "otherInvestors": null,
      "date": "Nov 17, 2021",
-     "source": "https://www.cbinsights.com/compare/airzaar-vs-rockblast",
+     "source": "https://www.cbinsights.com/company/airzaar/financials",
      "whatTheFigureIs": "Latest round"
     }
    }
@@ -15345,8 +15345,8 @@
   "whyNow": "Computer vision trained on millions of feet of sewer video can now flag cracks, roots and breaks automatically.",
   "whatsUnsolved": "Whether AI coding is consistent enough to replace human coders for compliance reports.",
   "howAIIsUsed": "Computer vision reviews sewer inspection video, codes defects like cracks and roots, and helps plan which pipes to repair first.",
-  "isItWorking": "Not proven yet",
-  "whyThatAnswer": "SewerAI is used by large cities such as Houston, but accuracy and time savings are reported by SewerAI and its customers.",
+  "isItWorking": "Needs improvement",
+  "whyThatAnswer": "Outside tests show AI finds much of what is on real sewer video, but it scored below trained people in a Phoenix pilot, and none of the tests we found timed the work saved.",
   "startups": [
    {
     "name": "SewerAI",

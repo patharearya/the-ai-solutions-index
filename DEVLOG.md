@@ -859,3 +859,7 @@ On Arya's go, Onyx came out of P125 (Zoom bought it) and Patronus AI out of P126
 ## 2027-01-01: two startups shown under their new names
 
 Not a defect. On Arya's go, P123 now lists "Current (formerly Crete Professionals Alliance)" and P222 lists "Hyphenate (formerly Maximor)". Both renamed themselves in 2026, and their stories already used the new names. Hyphenate was added to the list in `tools/build_data.py` of startups found on the maps under another name.
+
+## 2027-01-01: six sensitive details settled
+
+Not a defect. Arya decided all six. P234 no longer links the GitHub profile of the person whose code had a security hole, though it still links the public code page. P185 now warns in its first paragraph that some linked news reports describe disturbing content. Four stories didn't change: P067 gets no crisis line note, P274 and P138 keep the names of people who spoke to reporters, including the son's name in P274, and P278 still leaves out the charges against Govini's founder.
